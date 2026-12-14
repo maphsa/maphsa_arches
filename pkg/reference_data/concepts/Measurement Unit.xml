@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/5f056a7a-c4fa-4d47-aa4b-3f9b00f0a8b4">
+        <skos:inScheme rdf:resource="http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897"/>
+        <skos:prefLabel xml:lang="en">{"id": "59c3a64e-c88f-4ead-bebf-2a034726f712", "value": "Centimeters (cm)"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "ab5d8d9c-b44b-46d3-9e25-e77a921076a0", "value": "http://localhost:8000/5f056a7a-c4fa-4d47-aa4b-3f9b00f0a8b4"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/33142f0b-a8c1-47b6-91fb-0123dae7e37c">
+        <dcterms:identifier xml:lang="en">{"id": "fc51f48e-e134-4b17-a651-fe8a5f41ca5d", "value": "http://localhost:8000/33142f0b-a8c1-47b6-91fb-0123dae7e37c"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897"/>
+        <skos:prefLabel xml:lang="en">{"id": "cd0d9e90-c0c8-443d-8922-6a8fe1119da3", "value": "Hectares (ha)"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/b4423f05-37a9-4823-8744-97044fed96a1">
+        <skos:prefLabel xml:lang="en">{"id": "2b81d77e-0172-4daa-9fdb-7bf24c655a9b", "value": "Square Kilometers (km2)"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "88f94fc5-c81c-4481-a516-0884cbcdac19", "value": "http://localhost:8000/b4423f05-37a9-4823-8744-97044fed96a1"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/de5a5d0f-cf9b-4857-a0ff-38393ddd85ed">
+        <skos:prefLabel xml:lang="en">{"id": "84b742f5-66f4-4554-ab3e-27b68468fe8f", "value": "Kilometers (km)"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897"/>
+        <dcterms:identifier xml:lang="en">{"id": "e8472bb8-b735-4ab8-9335-0e8b11423f29", "value": "http://localhost:8000/de5a5d0f-cf9b-4857-a0ff-38393ddd85ed"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "64907a59-c95e-4f17-8939-84b3f72db987", "value": "Measurement Unit"}</dcterms:title>
+    <dcterms:identifier xml:lang="en">{"id": "ce0b3bb9-8fc2-4aec-9389-e0800e49b8ea", "value": "http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897"}</dcterms:identifier>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/d1c0c1ca-776a-406d-89e7-a87180d7f6c7">
+        <dcterms:identifier xml:lang="en">{"id": "ad10f88b-3f60-4b26-908a-75cd2ba73a8c", "value": "http://localhost:8000/d1c0c1ca-776a-406d-89e7-a87180d7f6c7"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "ddfdd606-71a2-4362-a7a7-589295c88fc0", "value": "Square Meters (m2)"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/91b9063b-764e-4c13-810d-0b183c8e316f">
+        <skos:inScheme rdf:resource="http://localhost:8000/b6843b4a-5037-4273-8146-e750d6f09897"/>
+        <skos:prefLabel xml:lang="en">{"id": "a79486b3-7576-4a15-810f-520c64fdcfd6", "value": "Meters (m)"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "237578b3-2b45-4d13-abb8-af7a1c1c119b", "value": "http://localhost:8000/91b9063b-764e-4c13-810d-0b183c8e316f"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+</rdf:RDF>

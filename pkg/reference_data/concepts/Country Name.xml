@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/c099860b-9b7d-43f2-9382-e5cc444df3e7">
+        <dcterms:identifier xml:lang="en">{"id": "4319fae8-0e0c-4d49-9d9a-1ff5d36ee466", "value": "http://localhost:8000/c099860b-9b7d-43f2-9382-e5cc444df3e7"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <skos:prefLabel xml:lang="en">{"id": "f54f1c24-966d-420a-9894-de4f195c81a5", "value": "Uruguay"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/a4826d49-32ed-416b-9dfb-78f6f89d0400">
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <dcterms:identifier xml:lang="en">{"id": "ee19810a-5fe9-4058-b76d-c0df01c64716", "value": "http://localhost:8000/a4826d49-32ed-416b-9dfb-78f6f89d0400"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "589a5a5f-16eb-43c1-a798-8d15e4c4a3a7", "value": "French Guiana"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/e9b17399-e11d-4d39-91fc-f7c2c9d194dc">
+        <dcterms:identifier xml:lang="en">{"id": "7af0edba-607c-4fab-ac01-a6e78d38ad3c", "value": "http://localhost:8000/e9b17399-e11d-4d39-91fc-f7c2c9d194dc"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "da7a101f-d084-4314-b185-3860c6774382", "value": "Suriname"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/473b210a-21f8-4d00-b751-0dbe842d1ee8">
+        <skos:prefLabel xml:lang="en">{"id": "3199ec02-ae08-4b0a-9bdf-430d23934bfe", "value": "Brazil"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <dcterms:identifier xml:lang="en">{"id": "15d9a212-d57d-4570-be8d-9f74800f02ed", "value": "http://localhost:8000/473b210a-21f8-4d00-b751-0dbe842d1ee8"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/9acfb6ca-ceac-40b2-b78d-c7a9cac2198f">
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <dcterms:identifier xml:lang="en">{"id": "ab203216-932a-4ec8-9738-af2438f42b69", "value": "http://localhost:8000/9acfb6ca-ceac-40b2-b78d-c7a9cac2198f"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "dc91fcd0-7419-4a2c-bc53-46d87f7c047b", "value": "Argentina"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/2a817dd6-e2bc-448c-8ad7-98f5b516effe">
+        <dcterms:identifier xml:lang="en">{"id": "a0ab7af6-a90f-40e5-9a97-c566b9c1727f", "value": "http://localhost:8000/2a817dd6-e2bc-448c-8ad7-98f5b516effe"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <skos:prefLabel xml:lang="en">{"id": "fb1cabd2-1d04-4262-ab96-da4a9c41222f", "value": "Guyana"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "41b92e6d-233c-40be-b95d-c254227eb1cc", "value": "Country Name"}</dcterms:title>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/988cd4b5-7e52-4d39-9c1d-a359ff5a03ef">
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <dcterms:identifier xml:lang="en">{"id": "e8dbe46f-6c93-45b5-aa74-c33f4d082553", "value": "http://localhost:8000/988cd4b5-7e52-4d39-9c1d-a359ff5a03ef"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "15b25a88-982f-4dce-8a05-c9081b2a7185", "value": "Bolivia"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/b43c06f7-8a93-44b2-92ba-498833b3a875">
+        <dcterms:identifier xml:lang="en">{"id": "c84608a5-aee8-4ad7-a5b8-97f3a89dd0f9", "value": "http://localhost:8000/b43c06f7-8a93-44b2-92ba-498833b3a875"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "7c9a6d27-c68f-43dc-8cac-59b2e693f888", "value": "Peru"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/0ed729d8-00d6-4ce1-a089-720e28361a5b">
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <skos:prefLabel xml:lang="en">{"id": "463202d1-aac5-49e2-87e9-1f5683aded6d", "value": "Chile"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "5cbcb061-835d-4526-906f-f7af18b4af57", "value": "http://localhost:8000/0ed729d8-00d6-4ce1-a089-720e28361a5b"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/290e7d2d-d426-4225-9b11-972137fd68c0">
+        <dcterms:identifier xml:lang="en">{"id": "ad6526b0-8699-4296-93cc-0b17a2cebd80", "value": "http://localhost:8000/290e7d2d-d426-4225-9b11-972137fd68c0"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <skos:prefLabel xml:lang="en">{"id": "7c0cd79d-4652-4815-8a9a-4028648c0572", "value": "Ecuador"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/0a7109da-d435-4fab-a1fa-7bd1b878ef58">
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <skos:prefLabel xml:lang="en">{"id": "a8ce1873-3528-424b-8b34-52ca8ba7e80f", "value": "Paraguay"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "479fd9b8-ecc9-49f2-8218-c818095cfc8a", "value": "http://localhost:8000/0a7109da-d435-4fab-a1fa-7bd1b878ef58"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/43b9ab0d-490e-4f13-be9b-031d9b2f12fd">
+        <dcterms:identifier xml:lang="en">{"id": "559e3330-e0e0-4258-9a34-b337edb0f5a2", "value": "http://localhost:8000/43b9ab0d-490e-4f13-be9b-031d9b2f12fd"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "9d8ba3b9-d6c6-4b03-845e-5cfa90e293b7", "value": "Venezuela"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/4f5fd617-783d-41ec-b59a-8bc086876803">
+        <skos:prefLabel xml:lang="en">{"id": "8e6ba80b-e9fe-4b9d-b846-3f9b1b7bcc23", "value": "Colombia"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"/>
+        <dcterms:identifier xml:lang="en">{"id": "d4ca1a32-bb6b-4c05-9d75-5155392e2493", "value": "http://localhost:8000/4f5fd617-783d-41ec-b59a-8bc086876803"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:identifier xml:lang="en">{"id": "805829f1-0099-4c7b-9fba-8fc185560e97", "value": "http://localhost:8000/7f139537-972c-47a6-b33f-a96c7e8cffaf"}</dcterms:identifier>
+  </skos:ConceptScheme>
+</rdf:RDF>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/15d8ab69-b0f4-499d-80c8-5f8668dfde0b">
+    <skos:prefLabel xml:lang="en">{"id": "d15bbe71-d9a9-401c-baf8-52f7f6476bfe", "value": "Slope/Hillslope"}</skos:prefLabel>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b27cfda2-e9f7-4e51-85fe-fbb9e82d9d03"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3afffe72-106e-4b4e-b1ca-c998173e55ba"/>
+        <dcterms:title xml:lang="en">{"id": "d3e198db-9f5f-4799-b605-cc836ef7350e", "value": "Topography"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/26c1ed88-8e00-421f-b1d4-e00733c6e02f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/cb6ccf7c-25ff-4e85-8d8b-440f7bc4f180"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/42517578-a7b6-41c0-9bb8-312c93728c35"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6b02bf0b-dee1-4308-9bf3-42c39fc6eac3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8117f2f4-b8e1-4a42-9ec3-c3ae7e1af897"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/15d8ab69-b0f4-499d-80c8-5f8668dfde0b"/>
+        <dcterms:identifier xml:lang="en">{"id": "bd122c39-e978-49cd-8bd6-7712d057cb9d", "value": "http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/84bc4e4a-0b32-4dda-9f14-ffa8e7985eba"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f6f3e497-aee4-427e-9f54-4a8dde362c31"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1bd88fec-13c6-4453-8b22-6c6afffaef09"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/02fd80e9-0e39-4cbf-8743-8100c125923b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a0ec3bbc-2e76-4f69-bfa3-815e81d9a3f1"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "190166f1-5eb2-4a77-8b10-1478a1c6872d", "value": "http://localhost:8000/15d8ab69-b0f4-499d-80c8-5f8668dfde0b"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3afffe72-106e-4b4e-b1ca-c998173e55ba">
+    <dcterms:identifier xml:lang="en">{"id": "58eee977-7275-4e34-9041-d651eef04e14", "value": "http://localhost:8000/3afffe72-106e-4b4e-b1ca-c998173e55ba"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e7385d95-5708-48f8-be9c-5bc02193408d", "value": "Summit"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a0ec3bbc-2e76-4f69-bfa3-815e81d9a3f1">
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <skos:prefLabel xml:lang="en">{"id": "e50d275f-ee9c-4f61-94c0-2d151d678fd7", "value": "Cave"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "dbf066ed-485f-48b7-b3a8-a423df5498bd", "value": "http://localhost:8000/a0ec3bbc-2e76-4f69-bfa3-815e81d9a3f1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6b02bf0b-dee1-4308-9bf3-42c39fc6eac3">
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <skos:prefLabel xml:lang="en">{"id": "4c7d07f1-5300-496d-a110-3a4c89c66ff5", "value": "Plain/Plateau"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "04fe9e6f-7231-40c0-8d4d-53ea1ff526b1", "value": "http://localhost:8000/6b02bf0b-dee1-4308-9bf3-42c39fc6eac3"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8117f2f4-b8e1-4a42-9ec3-c3ae7e1af897">
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <skos:prefLabel xml:lang="en">{"id": "c493131d-5c72-4096-9229-54bbb70866a8", "value": "Other"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "3194e416-3d62-4620-bc1c-3a2cbe651a8d", "value": "http://localhost:8000/8117f2f4-b8e1-4a42-9ec3-c3ae7e1af897"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/26c1ed88-8e00-421f-b1d4-e00733c6e02f">
+    <dcterms:identifier xml:lang="en">{"id": "fa0f7e37-7bea-4a8c-a372-79ee7e549e19", "value": "http://localhost:8000/26c1ed88-8e00-421f-b1d4-e00733c6e02f"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "12e1861e-75a0-463d-aca8-ef94aefc78a1", "value": "Marine/Subtidal"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1bd88fec-13c6-4453-8b22-6c6afffaef09">
+    <dcterms:identifier xml:lang="en">{"id": "c70c59f0-8dd6-4056-aeac-524646f6135a", "value": "http://localhost:8000/1bd88fec-13c6-4453-8b22-6c6afffaef09"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <skos:prefLabel xml:lang="en">{"id": "b7e83bc0-0ce4-430a-9c8b-392d80dac3e9", "value": "Cliff/Bank"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/02fd80e9-0e39-4cbf-8743-8100c125923b">
+    <dcterms:identifier xml:lang="en">{"id": "39411aae-c214-4d83-bf44-63f160ee7e73", "value": "http://localhost:8000/02fd80e9-0e39-4cbf-8743-8100c125923b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "3f7cc361-e413-4f1f-b78e-9c17126def58", "value": "Lacustrine"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/cb6ccf7c-25ff-4e85-8d8b-440f7bc4f180">
+    <dcterms:identifier xml:lang="en">{"id": "f1829636-ce71-49aa-b1c8-49bb8ca3ea12", "value": "http://localhost:8000/cb6ccf7c-25ff-4e85-8d8b-440f7bc4f180"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <skos:prefLabel xml:lang="en">{"id": "2ea2715c-7a54-4ee9-a6d0-c8c70868a0ef", "value": "Outcrop"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b27cfda2-e9f7-4e51-85fe-fbb9e82d9d03">
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <dcterms:identifier xml:lang="en">{"id": "10f1ba8a-faf0-4da1-8247-899250b6a1fe", "value": "http://localhost:8000/b27cfda2-e9f7-4e51-85fe-fbb9e82d9d03"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "ac30f55a-7e63-43fa-8d0a-c70fc5407c50", "value": "Valley"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f6f3e497-aee4-427e-9f54-4a8dde362c31">
+    <skos:prefLabel xml:lang="en">{"id": "3db945b7-91fc-4a83-a1aa-2dbff71702a8", "value": "Fluvial"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "e445b26e-d815-4605-9e83-8b1886ed3fb4", "value": "http://localhost:8000/f6f3e497-aee4-427e-9f54-4a8dde362c31"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/42517578-a7b6-41c0-9bb8-312c93728c35">
+    <skos:prefLabel xml:lang="en">{"id": "9ec489c6-7faf-4416-afbf-5b1718177352", "value": "Coastal"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <dcterms:identifier xml:lang="en">{"id": "f3e4b06b-498d-4c53-ba0e-67b72aba3a5f", "value": "http://localhost:8000/42517578-a7b6-41c0-9bb8-312c93728c35"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/84bc4e4a-0b32-4dda-9f14-ffa8e7985eba">
+    <skos:inScheme rdf:resource="http://localhost:8000/1e59f1fe-e78c-4bcd-a9b4-53feb9ed0e28"/>
+    <skos:prefLabel xml:lang="en">{"id": "af80e50b-5651-4f31-96c2-2642ac9b1aef", "value": "Floodplain"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "29fde37a-d14a-4a30-bd9c-c064aa2e5994", "value": "http://localhost:8000/84bc4e4a-0b32-4dda-9f14-ffa8e7985eba"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

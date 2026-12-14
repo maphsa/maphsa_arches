@@ -1,0 +1,58 @@
+{
+    "resource_model_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+    "resource_model_name": "MAPHSA Person Organization Resource Model v2",
+    "nodes": [
+        {
+            "arches_nodeid": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+            "arches_node_name": "Actor Role Type",
+            "file_field_name": "Actor Role Type",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "7258f5e3-d97e-11ef-ac94-581122d0684f",
+            "arches_node_name": "Address",
+            "file_field_name": "Address",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "a65991a5-3d74-11f1-b7c6-581122d0684f",
+            "arches_node_name": "Affiliation",
+            "file_field_name": "Affiliation",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "28ea1c8a-3d72-11f1-a4b5-581122d0684f",
+            "arches_node_name": "Contact Information",
+            "file_field_name": "Contact Information",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "d716e869-3a48-11f1-878c-581122d0684f",
+            "arches_node_name": "Country",
+            "file_field_name": "Country",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "98045bb9-d97d-11ef-b249-581122d0684f",
+            "arches_node_name": "Name",
+            "file_field_name": "Name",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "af438f8b-d97d-11ef-86cf-581122d0684f",
+            "arches_node_name": "Person or Organization Category",
+            "file_field_name": "Person or Organization Category",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/93c40290-d981-41b0-ae08-b5138b479228">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9">
+        <dcterms:title xml:lang="en">{"id": "f1741c74-8a37-48eb-a792-c519f2ac0dd1", "value": "Heritage Location Type"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/99078fdc-9726-4608-8d41-327fe4988c8d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/93c40290-d981-41b0-ae08-b5138b479228"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/53a3f6a8-e768-4856-91d0-fcb3b10b4472"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/53204085-5245-4fe9-8057-e83f6e5f69c3"/>
+        <dcterms:identifier xml:lang="en">{"id": "c835666e-c326-409b-956f-50c31926c048", "value": "http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1006ef37-edb0-48fe-9cec-9f9f684ce5b8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2c649709-2556-41f6-9e18-bc31e1ad9cce"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8470f7d2-d8e5-4605-8263-a3391b61a3a4"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9a8e71b1-55c3-43fe-b29d-961256a4f8b5"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/66c6061b-7bc0-4f33-beaf-845f455d52d2"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "0c582a7d-1c2c-4e9e-8824-049438251045", "value": "http://localhost:8000/93c40290-d981-41b0-ae08-b5138b479228"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "b7abecc2-b74f-40ce-9e48-aa06b6e21459", "value": "Mine/Quarry"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1006ef37-edb0-48fe-9cec-9f9f684ce5b8">
+    <dcterms:identifier xml:lang="en">{"id": "f26919bd-6b18-48c7-8641-2794995d0fd3", "value": "http://localhost:8000/1006ef37-edb0-48fe-9cec-9f9f684ce5b8"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "3ab0c447-8b57-4a0e-a03d-8999eae22a52", "value": "Other"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/66c6061b-7bc0-4f33-beaf-845f455d52d2">
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+    <dcterms:identifier xml:lang="en">{"id": "b835dada-059b-40f7-a640-e40a259ea2a5", "value": "http://localhost:8000/66c6061b-7bc0-4f33-beaf-845f455d52d2"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "2586d16f-ae25-4da0-aa4d-45ab62384933", "value": "Infrastructure"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/53a3f6a8-e768-4856-91d0-fcb3b10b4472">
+    <dcterms:identifier xml:lang="en">{"id": "3177b1ba-5594-4354-adf7-727bfb3716d7", "value": "http://localhost:8000/53a3f6a8-e768-4856-91d0-fcb3b10b4472"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "89dcfc68-3fd6-4e58-9231-02cbcf4823cf", "value": "Earthwork"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8470f7d2-d8e5-4605-8263-a3391b61a3a4">
+    <skos:prefLabel xml:lang="en">{"id": "144bbdc5-4c6f-47d8-9eae-d8111716a8e9", "value": "Modified Rock"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+    <dcterms:identifier xml:lang="en">{"id": "04e8495f-28e8-4239-97cb-8c11c04203e9", "value": "http://localhost:8000/8470f7d2-d8e5-4605-8263-a3391b61a3a4"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/53204085-5245-4fe9-8057-e83f6e5f69c3">
+    <skos:prefLabel xml:lang="en">{"id": "1b4c9d16-9c66-4f87-886b-635c01666c87", "value": "Building"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+    <dcterms:identifier xml:lang="en">{"id": "cc491cfe-86ce-4242-97ed-436c9c3687a0", "value": "http://localhost:8000/53204085-5245-4fe9-8057-e83f6e5f69c3"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2c649709-2556-41f6-9e18-bc31e1ad9cce">
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+    <skos:prefLabel xml:lang="en">{"id": "5c2f53c7-2820-4f3f-baea-7867848d4aa4", "value": "Burial"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "412ade10-37b4-4fa0-8373-62ddf5605f51", "value": "http://localhost:8000/2c649709-2556-41f6-9e18-bc31e1ad9cce"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/99078fdc-9726-4608-8d41-327fe4988c8d">
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+    <dcterms:identifier xml:lang="en">{"id": "f93868e1-da30-46fa-b6d5-d2d7a0f28ee5", "value": "http://localhost:8000/99078fdc-9726-4608-8d41-327fe4988c8d"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "53566b0c-3397-49e8-abe8-576c19c5ec36", "value": "Anthropogenic Soil/Deposit"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9a8e71b1-55c3-43fe-b29d-961256a4f8b5">
+    <dcterms:identifier xml:lang="en">{"id": "d81add3b-a48b-4a06-90b2-65958942d1fc", "value": "http://localhost:8000/9a8e71b1-55c3-43fe-b29d-961256a4f8b5"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/d2ef5062-3c87-4d6d-872e-eaa2fa4ac2e9"/>
+    <skos:prefLabel xml:lang="en">{"id": "7da49a18-2622-4fa9-bc53-9c57cb87dc63", "value": "Cave/Rock Shelter"}</skos:prefLabel>
+  </skos:Concept>
+</rdf:RDF>

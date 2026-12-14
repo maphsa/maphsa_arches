@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/598c8e2e-e928-4474-aad6-13a172535a3f">
+    <dcterms:identifier xml:lang="en">{"id": "43925d19-17ed-4af5-99d9-9f34e850db61", "value": "http://localhost:8000/598c8e2e-e928-4474-aad6-13a172535a3f"}</dcterms:identifier>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7ae6d244-b86d-44e4-8d3c-f33fcd4f4ad8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f3d40c49-5e90-41d4-b981-39155c127436"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1e6a87b5-240e-404e-ae53-32cfa6413cae"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3fc94f1d-8efa-4c9f-9e3e-49b94046fee6"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4b8e94d8-b628-48a8-b43d-90a9645ea33e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b325cec6-fc71-42b1-8e54-1f5abd31f1d8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3b67c125-aeaf-4381-ab3c-2b59f6e34529"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bc27381c-abc1-48eb-84ab-2eedb0015207"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7ebcb189-12f1-4cc7-9424-ac9db4939852"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/fb93eb70-6889-428b-be9a-4badc96dab57"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/598c8e2e-e928-4474-aad6-13a172535a3f"/>
+        <dcterms:title xml:lang="en">{"id": "35eedf21-e16f-4858-8a5c-b95c03cef6c4", "value": "Bedrock Geology"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e1c52e72-c3ca-48d3-81bc-0d241a97c590"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/48334121-405e-42b8-8f99-90b128412e7f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/55b23a32-893f-4dc4-a71c-dc7d63a54f62"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/67e3a47f-6c90-4b1f-b399-6c90417b03ef"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/300ea28e-2e68-4e8c-954e-1770b4156f6f"/>
+        <dcterms:identifier xml:lang="en">{"id": "62eca243-7f81-49b4-bfa2-4d33e5c2855b", "value": "http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"}</dcterms:identifier>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">{"id": "af97b253-7f41-457d-8c74-f7585a28add1", "value": "Volcanic&gt;Undifferentiated"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1e6a87b5-240e-404e-ae53-32cfa6413cae">
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <dcterms:identifier xml:lang="en">{"id": "41d48493-60f9-4753-80e9-0b4c822c1916", "value": "http://localhost:8000/1e6a87b5-240e-404e-ae53-32cfa6413cae"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "da49137f-db77-458a-ac97-a5f5ce609731", "value": "Sedimentary&gt;Evaporitic"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/fb93eb70-6889-428b-be9a-4badc96dab57">
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <dcterms:identifier xml:lang="en">{"id": "47334bf4-6802-4786-9579-b72b59481dd8", "value": "http://localhost:8000/fb93eb70-6889-428b-be9a-4badc96dab57"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "c63a61e7-a534-41c4-93d8-d697a022a071", "value": "Plutonic&gt;Granitic"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3b67c125-aeaf-4381-ab3c-2b59f6e34529">
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <dcterms:identifier xml:lang="en">{"id": "b70dc0b9-903c-46c8-9658-20c9282d612b", "value": "http://localhost:8000/3b67c125-aeaf-4381-ab3c-2b59f6e34529"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "a633b3b2-ae04-4bcb-8a1c-90f6c8cf7693", "value": "Volcanic&gt;Basaltic"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7ae6d244-b86d-44e4-8d3c-f33fcd4f4ad8">
+    <skos:prefLabel xml:lang="en">{"id": "3d916e62-61fa-4c74-ad0b-be287200720a", "value": "Metamorphic&gt;Low to medium grade"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "0ea2ed8e-c17c-4673-bbe9-887fa266debd", "value": "http://localhost:8000/7ae6d244-b86d-44e4-8d3c-f33fcd4f4ad8"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f3d40c49-5e90-41d4-b981-39155c127436">
+    <skos:prefLabel xml:lang="en">{"id": "f0b46f24-609b-4631-8a33-2d6da67037f7", "value": "Volcanic&gt;Volcano-sedimentary"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "10abc7a7-862d-401d-9e4a-bcc9dece00ce", "value": "http://localhost:8000/f3d40c49-5e90-41d4-b981-39155c127436"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/67e3a47f-6c90-4b1f-b399-6c90417b03ef">
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <skos:prefLabel xml:lang="en">{"id": "96a73807-6358-4a46-94ec-a29f91e289cc", "value": "Sedimentary&gt;Undifferentiated"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "ff6adae2-9e57-4bac-9e9f-1c8a7bf49c15", "value": "http://localhost:8000/67e3a47f-6c90-4b1f-b399-6c90417b03ef"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e1c52e72-c3ca-48d3-81bc-0d241a97c590">
+    <dcterms:identifier xml:lang="en">{"id": "fccd3626-e1cf-44d0-861e-c417103b65bf", "value": "http://localhost:8000/e1c52e72-c3ca-48d3-81bc-0d241a97c590"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <skos:prefLabel xml:lang="en">{"id": "43dc27cd-b177-4d80-a981-5b36615b7792", "value": "Sedimentary&gt;Siliciclastic"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7ebcb189-12f1-4cc7-9424-ac9db4939852">
+    <skos:prefLabel xml:lang="en">{"id": "a7eab700-1526-4050-9c98-bd6ee87ae121", "value": "Metamorphic&gt;Medium to high grade"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "cfe50f1e-741b-41d6-b460-1ec468387c9d", "value": "http://localhost:8000/7ebcb189-12f1-4cc7-9424-ac9db4939852"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4b8e94d8-b628-48a8-b43d-90a9645ea33e">
+    <dcterms:identifier xml:lang="en">{"id": "08b54d01-dc8c-41ef-85fe-49ef56f59e82", "value": "http://localhost:8000/4b8e94d8-b628-48a8-b43d-90a9645ea33e"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "b666c89e-4fc1-4d06-8e59-48ee8b225964", "value": "Plutonic&gt;Gabbroic and Ultramafic"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/55b23a32-893f-4dc4-a71c-dc7d63a54f62">
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <skos:prefLabel xml:lang="en">{"id": "6e1a8be2-dbe0-4da7-88fd-502b1092e241", "value": "Volcanic&gt;Andesitic and related"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "123f66bc-2d71-47ac-a104-e5b1c1ca1f62", "value": "http://localhost:8000/55b23a32-893f-4dc4-a71c-dc7d63a54f62"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/48334121-405e-42b8-8f99-90b128412e7f">
+    <skos:prefLabel xml:lang="en">{"id": "08861ea5-d16b-4832-88b5-405328ac7753", "value": "Volcanic&gt;Alkaline"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <dcterms:identifier xml:lang="en">{"id": "4b2a0cd1-1e29-4661-8c87-e9f79e091195", "value": "http://localhost:8000/48334121-405e-42b8-8f99-90b128412e7f"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/300ea28e-2e68-4e8c-954e-1770b4156f6f">
+    <skos:prefLabel xml:lang="en">{"id": "80e93438-dd6f-4887-99a3-a238d89d2250", "value": "Plutonic&gt;Alkaline"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "8e0a978a-b0e0-461d-b7a1-28b012baa671", "value": "http://localhost:8000/300ea28e-2e68-4e8c-954e-1770b4156f6f"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b325cec6-fc71-42b1-8e54-1f5abd31f1d8">
+    <dcterms:identifier xml:lang="en">{"id": "05872431-317a-4231-a02e-35ebdff52bb6", "value": "http://localhost:8000/b325cec6-fc71-42b1-8e54-1f5abd31f1d8"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "77a45ced-f23c-494b-b755-91602b2d47f3", "value": "Volcanic&gt;Rhyolitic"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3fc94f1d-8efa-4c9f-9e3e-49b94046fee6">
+    <dcterms:identifier xml:lang="en">{"id": "2348774e-31b5-4ffc-bdaa-2246cbebceb4", "value": "http://localhost:8000/3fc94f1d-8efa-4c9f-9e3e-49b94046fee6"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <skos:prefLabel xml:lang="en">{"id": "c972cb84-fbf2-46d0-8faa-0704728d559e", "value": "Metamorphic&gt;Undifferentiated"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bc27381c-abc1-48eb-84ab-2eedb0015207">
+    <skos:prefLabel xml:lang="en">{"id": "9bd9d5fc-4a29-4b98-bbd8-a82b2dc66f7d", "value": "Sedimentary&gt;Carbonatic"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/c528329d-6235-4c0f-8cd1-f6d207ca57d0"/>
+    <dcterms:identifier xml:lang="en">{"id": "0301ad7f-4de1-4791-8666-a22082f4c52d", "value": "http://localhost:8000/bc27381c-abc1-48eb-84ab-2eedb0015207"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

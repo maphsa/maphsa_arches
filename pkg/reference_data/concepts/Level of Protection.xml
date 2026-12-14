@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/a882df60-91d8-4d49-b8de-151cd3f96e1b">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/770ab905-8464-4c29-9cbf-9167dead92d5">
+        <dcterms:identifier xml:lang="en">{"id": "8524e765-8f8c-4bcb-a691-c4104b5aeae1", "value": "http://localhost:8000/770ab905-8464-4c29-9cbf-9167dead92d5"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/a882df60-91d8-4d49-b8de-151cd3f96e1b"/>
+        <skos:prefLabel xml:lang="en">{"id": "8863f9fa-51f0-4212-ac35-8a307e2fc592", "value": "National Register"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/9a4b95ca-74be-462a-bc0b-b4dc398fc299">
+        <dcterms:identifier xml:lang="en">{"id": "0746930e-1c2e-4749-9a31-6333371bf600", "value": "http://localhost:8000/9a4b95ca-74be-462a-bc0b-b4dc398fc299"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/a882df60-91d8-4d49-b8de-151cd3f96e1b"/>
+        <skos:prefLabel xml:lang="en">{"id": "dd529b9c-4552-45e4-b2b5-0ab20d5b68c0", "value": "Overlaps Protected Area"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/2233e5e4-7d25-44c7-99af-e8ce94cc87f0">
+        <dcterms:identifier xml:lang="en">{"id": "77666898-c87a-4f71-b602-b77a0ce40866", "value": "http://localhost:8000/2233e5e4-7d25-44c7-99af-e8ce94cc87f0"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/a882df60-91d8-4d49-b8de-151cd3f96e1b"/>
+        <skos:prefLabel xml:lang="en">{"id": "e9efe2d4-3f09-446c-919d-876b0503b356", "value": "Local Register"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/33d4e950-e4e8-412d-b182-274e9977b57c">
+        <skos:prefLabel xml:lang="en">{"id": "5836ac0c-b032-4156-a09b-f712292f0c74", "value": "UNESCO World Heritage Danger List"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/a882df60-91d8-4d49-b8de-151cd3f96e1b"/>
+        <dcterms:identifier xml:lang="en">{"id": "40ea0efd-af91-4580-b05e-7a7d2ff51984", "value": "http://localhost:8000/33d4e950-e4e8-412d-b182-274e9977b57c"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "56ecad18-3858-47f4-8508-ef9d9aa86e75", "value": "Level of Protection"}</dcterms:title>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/13476e20-f7a5-404f-a1ca-43c7c0fb7a3c">
+        <skos:inScheme rdf:resource="http://localhost:8000/a882df60-91d8-4d49-b8de-151cd3f96e1b"/>
+        <skos:prefLabel xml:lang="en">{"id": "f156ba48-ad73-4824-b4b8-0902d1bc4897", "value": "UNESCO World Heritage List"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "0a0ccf54-deaf-49f7-bda8-ca609ea55243", "value": "http://localhost:8000/13476e20-f7a5-404f-a1ca-43c7c0fb7a3c"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:identifier xml:lang="en">{"id": "0a0ee1ed-0e07-443a-9da3-ba24731a6118", "value": "http://localhost:8000/a882df60-91d8-4d49-b8de-151cd3f96e1b"}</dcterms:identifier>
+  </skos:ConceptScheme>
+</rdf:RDF>

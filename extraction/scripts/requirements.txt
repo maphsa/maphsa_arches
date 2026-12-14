@@ -1,0 +1,8 @@
+geopandas
+pandas
+rasterio
+numpy
+shapely
+requests
+edtf
+openpyxl

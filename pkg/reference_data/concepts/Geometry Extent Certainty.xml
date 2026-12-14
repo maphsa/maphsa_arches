@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/fa389b5f-78db-48dc-a384-5cc670eac20d">
+    <dcterms:title xml:lang="en">{"id": "db75f08f-e4b6-492f-8183-4265b7186e9b", "value": "Geometry Extent Certainty"}</dcterms:title>
+    <dcterms:identifier xml:lang="en">{"id": "59fe6987-4843-4ea2-9c94-6abb0db328e2", "value": "http://localhost:8000/fa389b5f-78db-48dc-a384-5cc670eac20d"}</dcterms:identifier>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/2fb7b87e-6d6f-4411-9f36-bd308fe85f92">
+        <skos:inScheme rdf:resource="http://localhost:8000/fa389b5f-78db-48dc-a384-5cc670eac20d"/>
+        <dcterms:identifier xml:lang="en">{"id": "894cd308-b41e-4a34-bc80-24ff077e9c22", "value": "http://localhost:8000/2fb7b87e-6d6f-4411-9f36-bd308fe85f92"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "3af4e979-ece0-46f2-b635-3eba5c0764ae", "value": "Estimated"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/3b782ba9-cf5d-4291-96bb-6f036fdb99ce">
+        <skos:prefLabel xml:lang="en">{"id": "45c18ac4-306a-40b1-9b1b-f74a3543a3b9", "value": "Precise"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa389b5f-78db-48dc-a384-5cc670eac20d"/>
+        <dcterms:identifier xml:lang="en">{"id": "161febab-874e-44b0-a741-53ce215184c0", "value": "http://localhost:8000/3b782ba9-cf5d-4291-96bb-6f036fdb99ce"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+</rdf:RDF>

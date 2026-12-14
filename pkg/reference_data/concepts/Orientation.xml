@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/05f94adf-fd3c-4fe0-aca5-ccae6bb42ca2">
+        <skos:prefLabel xml:lang="en">{"id": "3261892b-d6d9-41d0-b12b-5406b5fc6dd5", "value": "North-South"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <dcterms:identifier xml:lang="en">{"id": "d9a37668-b4f5-4497-8d1c-cf61a9386164", "value": "http://localhost:8000/05f94adf-fd3c-4fe0-aca5-ccae6bb42ca2"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/e049aa8e-7da5-47ff-8675-0bd96d586ab4">
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <skos:prefLabel xml:lang="en">{"id": "2454f21b-3c8b-4c36-b0c6-17c6ea96bd02", "value": "Northeast-Southwest"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "2d540bc0-3eee-4f6d-863e-b30c9705763f", "value": "http://localhost:8000/e049aa8e-7da5-47ff-8675-0bd96d586ab4"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/0ebcb8bb-6217-4015-a546-70b981fd710a">
+        <dcterms:identifier xml:lang="en">{"id": "5961ed78-06a1-44b2-b39c-8fed32bca15e", "value": "http://localhost:8000/0ebcb8bb-6217-4015-a546-70b981fd710a"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <skos:prefLabel xml:lang="en">{"id": "eb39ebe4-f230-4fac-9232-56a5dc143700", "value": "North"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/796a4311-043b-4bdc-8832-c7c0aab12664">
+        <skos:prefLabel xml:lang="en">{"id": "88449cc4-0cb9-4184-a25c-5a5984b32e49", "value": "Southwest"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <dcterms:identifier xml:lang="en">{"id": "9460c6e4-1881-4d33-a718-710b4e211d04", "value": "http://localhost:8000/796a4311-043b-4bdc-8832-c7c0aab12664"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/ab6d7d4f-d1ac-4f46-8452-49d05c2a30ad">
+        <dcterms:identifier xml:lang="en">{"id": "43035d00-2891-450a-a674-9120afa60c20", "value": "http://localhost:8000/ab6d7d4f-d1ac-4f46-8452-49d05c2a30ad"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <skos:prefLabel xml:lang="en">{"id": "9d956d6c-eebe-4f27-8e6e-cc1965d6fc04", "value": "East"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:identifier xml:lang="en">{"id": "589df27d-08f3-46c7-934e-d36ca2933f96", "value": "http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"}</dcterms:identifier>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/08b1f814-b612-4218-9d4f-769ff0ee0ec8">
+        <skos:prefLabel xml:lang="en">{"id": "81a939e4-1072-42c6-9c13-d476b0d569fa", "value": "Northeast"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "44b2fd5c-3ff8-4b46-bbc7-ee4c27b59470", "value": "http://localhost:8000/08b1f814-b612-4218-9d4f-769ff0ee0ec8"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/0e98e73c-2150-4a44-bca7-73fa592d1470">
+        <skos:prefLabel xml:lang="en">{"id": "0a708e72-f05f-43d3-be9f-469d0236f689", "value": "South"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <dcterms:identifier xml:lang="en">{"id": "581ec8b5-5077-48ba-b6ad-9679cc163768", "value": "http://localhost:8000/0e98e73c-2150-4a44-bca7-73fa592d1470"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/e436cfed-f148-4b16-9823-ec054c0c0425">
+        <skos:prefLabel xml:lang="en">{"id": "a6be0bae-05ec-4848-8ec1-c06a619f64f8", "value": "Southeast"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <dcterms:identifier xml:lang="en">{"id": "15a7706d-6bb4-44a4-aecd-14c0c3b60c4f", "value": "http://localhost:8000/e436cfed-f148-4b16-9823-ec054c0c0425"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "e0d7978d-f260-48b1-a1c3-56cb26005786", "value": "Orientation"}</dcterms:title>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/e72ac5d9-a751-4b3c-8c93-8dd92b06d0ae">
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <skos:prefLabel xml:lang="en">{"id": "40e18a8e-058e-40a7-a019-9d04b53c544c", "value": "East-West"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "012d796b-669b-425c-9826-da10070350bb", "value": "http://localhost:8000/e72ac5d9-a751-4b3c-8c93-8dd92b06d0ae"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/4ff8a7fc-8e93-4631-a68d-cbecfbeea673">
+        <skos:prefLabel xml:lang="en">{"id": "46d905b0-0b3f-4080-98ea-b45df880985a", "value": "Northwest-Southeast"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "fbfe0f8a-c6b1-4f1a-9eb9-eda17611e9e0", "value": "http://localhost:8000/4ff8a7fc-8e93-4631-a68d-cbecfbeea673"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/3b342e7c-5e42-4e3d-b172-7c09769109bc">
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <dcterms:identifier xml:lang="en">{"id": "8bc820f8-5116-491a-bcf1-4360437b3127", "value": "http://localhost:8000/3b342e7c-5e42-4e3d-b172-7c09769109bc"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "6fa35c34-5122-4154-b4dc-b0dcba4f3f2e", "value": "Northwest"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/5f093a1f-cce7-40cf-bece-9d111c13215f">
+        <skos:inScheme rdf:resource="http://localhost:8000/fa156120-500c-4e01-bce1-95819cb9670b"/>
+        <dcterms:identifier xml:lang="en">{"id": "eae6542a-1db8-4180-b65e-d6ff9e112991", "value": "http://localhost:8000/5f093a1f-cce7-40cf-bece-9d111c13215f"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "21760cac-ca1a-48f0-97cb-28dafedd9dbd", "value": "West"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+</rdf:RDF>

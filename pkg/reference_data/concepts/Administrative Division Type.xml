@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/2c6e9e18-12be-4c02-af3a-0d706e43005d">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/cc7b34f2-a336-443b-bd7b-85aa7113d645"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/34889123-576b-4d77-b5c7-f80c00376e23"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f0114e45-928b-42d4-bba2-7de4c89e9280"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1c1af958-c7db-4494-a4c5-3adeb6ea1871"/>
+        <dcterms:title xml:lang="en">{"id": "2f117567-c524-4471-bd57-7394ee6c7590", "value": "Administrative Division Type"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d88d24f6-af77-4359-aad3-5ed0a2b384cc"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2c6e9e18-12be-4c02-af3a-0d706e43005d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c8cf6dba-f6b3-4e32-a703-c78fdb7fe169"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/45d0c62e-a4da-456f-bb2d-1fd31ae5e858"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ef0583e5-e72d-44ac-b67c-d66d81061cbb"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d4c2bcde-9289-440c-921e-e10f1ba8e3c1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/fbe4ec5a-e41f-45e0-a370-0484c3c29cc1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4976febf-edd2-4369-9eb4-11aea3ab2873"/>
+        <dcterms:identifier xml:lang="en">{"id": "da5d9029-d92b-47a9-ab98-998809bab0e8", "value": "http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/531e1dcd-bc9e-45cf-9868-f29f02966ac5"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/88c337d0-464a-411b-a6c6-a7a92f15a63f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8482dba7-a30e-458f-943e-7fc49c3cda34"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/30138123-e18d-405e-b0b0-4f538e839755"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f6040099-7024-4210-a0d9-a1aa15892637"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3ffaee22-364e-4aaf-bc1d-c46d271049d2"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "a21d61a1-882b-4e75-b8f2-5c4d524edc18", "value": "http://localhost:8000/2c6e9e18-12be-4c02-af3a-0d706e43005d"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "f4ee901c-34d3-4cc6-aa4f-9f3da6ff7249", "value": "Non-Municipalized Areas"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/30138123-e18d-405e-b0b0-4f538e839755">
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+    <skos:prefLabel xml:lang="en">{"id": "ad658928-8e9b-4549-bf24-0d7b13a037c9", "value": "Cantonal Seat"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "53034693-2c11-4bc6-b136-010eebead81d", "value": "http://localhost:8000/30138123-e18d-405e-b0b0-4f538e839755"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ef0583e5-e72d-44ac-b67c-d66d81061cbb">
+    <dcterms:identifier xml:lang="en">{"id": "ae3559ce-1ea3-4b84-92e8-9435bd27d070", "value": "http://localhost:8000/ef0583e5-e72d-44ac-b67c-d66d81061cbb"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+    <skos:prefLabel xml:lang="en">{"id": "ac436af6-73b9-4e23-a493-d7eab9345dc8", "value": "Resort"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4976febf-edd2-4369-9eb4-11aea3ab2873">
+    <dcterms:identifier xml:lang="en">{"id": "924d0013-8402-4785-8d71-a5d279440152", "value": "http://localhost:8000/4976febf-edd2-4369-9eb4-11aea3ab2873"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "5a4bc370-3c3c-46f8-b0a2-29491a6971b5", "value": "Region"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/fbe4ec5a-e41f-45e0-a370-0484c3c29cc1">
+    <skos:prefLabel xml:lang="en">{"id": "a47dab09-fb0e-491d-8158-7bd9506d9b6b", "value": "State"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+    <dcterms:identifier xml:lang="en">{"id": "71ba2c04-18aa-406c-bb99-56c5169fb8a8", "value": "http://localhost:8000/fbe4ec5a-e41f-45e0-a370-0484c3c29cc1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f6040099-7024-4210-a0d9-a1aa15892637">
+    <dcterms:identifier xml:lang="en">{"id": "1b58ad65-7af6-4543-9972-e476a50428ec", "value": "http://localhost:8000/f6040099-7024-4210-a0d9-a1aa15892637"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+    <skos:prefLabel xml:lang="en">{"id": "8b0604ce-831b-4a26-baf8-551e2fe27b92", "value": "Commune"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d4c2bcde-9289-440c-921e-e10f1ba8e3c1">
+    <skos:prefLabel xml:lang="en">{"id": "2abac594-f486-444e-af3f-0beb79ef97af", "value": "Capital District"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "11e997b5-2c70-4fa7-a4eb-fa45543c19f7", "value": "http://localhost:8000/d4c2bcde-9289-440c-921e-e10f1ba8e3c1"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/45d0c62e-a4da-456f-bb2d-1fd31ae5e858">
+    <skos:prefLabel xml:lang="en">{"id": "7877b316-1725-44c3-b172-bd0443e828ef", "value": "District"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "ebdd7dca-1b19-4b93-a842-ccfeb73bbbcd", "value": "http://localhost:8000/45d0c62e-a4da-456f-bb2d-1fd31ae5e858"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/cc7b34f2-a336-443b-bd7b-85aa7113d645">
+    <skos:prefLabel xml:lang="en">{"id": "184d93dd-35c1-49f8-8e9a-698876cfb8ef", "value": "Municipality"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "d97d15f4-a336-47de-a2f6-caf12f24bd21", "value": "http://localhost:8000/cc7b34f2-a336-443b-bd7b-85aa7113d645"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c8cf6dba-f6b3-4e32-a703-c78fdb7fe169">
+    <skos:prefLabel xml:lang="en">{"id": "41d678e9-7142-44be-a00b-bc537693c423", "value": "Department"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "6c686c0c-1850-43f8-8dbb-d2f9afa7e72b", "value": "http://localhost:8000/c8cf6dba-f6b3-4e32-a703-c78fdb7fe169"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f0114e45-928b-42d4-bba2-7de4c89e9280">
+    <skos:prefLabel xml:lang="en">{"id": "ee9fb143-ca61-4dd7-93d1-0c727207f0a3", "value": "Metropolitan Region"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "efeb7706-1f33-4b3e-8bbb-a0c2f3e2b1f6", "value": "http://localhost:8000/f0114e45-928b-42d4-bba2-7de4c89e9280"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d88d24f6-af77-4359-aad3-5ed0a2b384cc">
+    <dcterms:identifier xml:lang="en">{"id": "cd3960f3-5672-421b-b098-a6e97f09382f", "value": "http://localhost:8000/d88d24f6-af77-4359-aad3-5ed0a2b384cc"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "c60d469d-b7b4-486a-a9fd-43490ef6b0a2", "value": "Province"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1c1af958-c7db-4494-a4c5-3adeb6ea1871">
+    <dcterms:identifier xml:lang="en">{"id": "bc57b7a7-a321-4de5-bb67-95ae2469a470", "value": "http://localhost:8000/1c1af958-c7db-4494-a4c5-3adeb6ea1871"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "6e025eda-6c1d-46e3-990d-8b18f74cfbb8", "value": "Neighbourhood Democratic Council"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/531e1dcd-bc9e-45cf-9868-f29f02966ac5">
+    <skos:prefLabel xml:lang="en">{"id": "e393bd1e-18e8-486c-b0ea-507e9ac4a475", "value": "Partido"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "05e33691-befc-4f2d-b0b0-eb4739090b15", "value": "http://localhost:8000/531e1dcd-bc9e-45cf-9868-f29f02966ac5"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/88c337d0-464a-411b-a6c6-a7a92f15a63f">
+    <skos:prefLabel xml:lang="en">{"id": "0818a10a-fcfa-4f95-8133-aa4b29fc751e", "value": "Canton"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+    <dcterms:identifier xml:lang="en">{"id": "523013cd-1965-4e27-aceb-fb455fcfcdb9", "value": "http://localhost:8000/88c337d0-464a-411b-a6c6-a7a92f15a63f"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/34889123-576b-4d77-b5c7-f80c00376e23">
+    <dcterms:identifier xml:lang="en">{"id": "3ba297fa-f437-466e-af2f-82dac21e7141", "value": "http://localhost:8000/34889123-576b-4d77-b5c7-f80c00376e23"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+    <skos:prefLabel xml:lang="en">{"id": "9e2aaa88-128d-40b8-9ed4-adbd6f2c0a3c", "value": "Federal District"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3ffaee22-364e-4aaf-bc1d-c46d271049d2">
+    <skos:prefLabel xml:lang="en">{"id": "bb8697ff-9d05-441d-8bae-5c250643f95e", "value": "Arrondissement"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+    <dcterms:identifier xml:lang="en">{"id": "34d03012-e16e-41a3-8059-2fa8f048a819", "value": "http://localhost:8000/3ffaee22-364e-4aaf-bc1d-c46d271049d2"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8482dba7-a30e-458f-943e-7fc49c3cda34">
+    <skos:prefLabel xml:lang="en">{"id": "777a4847-afbe-4322-ab55-9ff86df83390", "value": "Rural Parish"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "13105b52-8ef4-4e7d-b2ab-736242fa1064", "value": "http://localhost:8000/8482dba7-a30e-458f-943e-7fc49c3cda34"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/15ef2a39-3d7e-4ee2-8031-051404a24a8b"/>
+  </skos:Concept>
+</rdf:RDF>

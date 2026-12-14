@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/1441d5e6-892a-4e5a-8843-1d7141e1440e">
+    <dcterms:identifier xml:lang="en">{"id": "3d24b070-9533-46bb-a9ba-f6c778eb811d", "value": "http://localhost:8000/1441d5e6-892a-4e5a-8843-1d7141e1440e"}</dcterms:identifier>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/523718a5-31d8-4cb6-86de-563e6c11c27d">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/157b3e4e-92b2-468c-bd7b-9d2603c06c87"/>
+        <dcterms:title xml:lang="en">{"id": "564fff16-0a38-441f-8861-5d2ecc28ddb5", "value": "Dimension"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/87e48407-72c2-47fa-8e74-d22e33cf5d23"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/45e56695-1234-4f6a-8287-96ce6789da40"/>
+        <dcterms:identifier xml:lang="en">{"id": "30b4b1a7-85a4-441d-a89a-38db9b05c12e", "value": "http://localhost:8000/523718a5-31d8-4cb6-86de-563e6c11c27d"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a7222b44-d539-479b-96d4-0c76a2114889"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1ac163cc-3502-4a8c-912b-1b967666611a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1441d5e6-892a-4e5a-8843-1d7141e1440e"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">{"id": "9a8f82fe-22d5-4148-9ca7-659ddcc9fedf", "value": "Length"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/87e48407-72c2-47fa-8e74-d22e33cf5d23">
+    <skos:inScheme rdf:resource="http://localhost:8000/523718a5-31d8-4cb6-86de-563e6c11c27d"/>
+    <dcterms:identifier xml:lang="en">{"id": "32096584-6304-4c52-914f-d025a421cafc", "value": "http://localhost:8000/87e48407-72c2-47fa-8e74-d22e33cf5d23"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "16531fe3-5386-4b49-8fab-1e536da72844", "value": "Area"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/45e56695-1234-4f6a-8287-96ce6789da40">
+    <skos:prefLabel xml:lang="en">{"id": "3a631614-0ad8-417c-bbfc-9ee60942374a", "value": "Depth"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/523718a5-31d8-4cb6-86de-563e6c11c27d"/>
+    <dcterms:identifier xml:lang="en">{"id": "f527d80e-b934-4ffe-ba7e-2b3b7f99c0a7", "value": "http://localhost:8000/45e56695-1234-4f6a-8287-96ce6789da40"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/157b3e4e-92b2-468c-bd7b-9d2603c06c87">
+    <dcterms:identifier xml:lang="en">{"id": "81207d48-3b15-4397-916e-580b9fe869a0", "value": "http://localhost:8000/157b3e4e-92b2-468c-bd7b-9d2603c06c87"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/523718a5-31d8-4cb6-86de-563e6c11c27d"/>
+    <skos:prefLabel xml:lang="en">{"id": "af9fcebf-2d32-46b4-9a81-0c88b368cd8b", "value": "Breadth/Width"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1ac163cc-3502-4a8c-912b-1b967666611a">
+    <dcterms:identifier xml:lang="en">{"id": "ba6dcc36-8c96-416c-9508-b2fa68d15809", "value": "http://localhost:8000/1ac163cc-3502-4a8c-912b-1b967666611a"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/523718a5-31d8-4cb6-86de-563e6c11c27d"/>
+    <skos:prefLabel xml:lang="en">{"id": "57f331d3-f049-4486-b2ae-e8d92adbd00d", "value": "Diameter"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a7222b44-d539-479b-96d4-0c76a2114889">
+    <dcterms:identifier xml:lang="en">{"id": "c108fb69-ee5d-4034-84b1-43761e6a8f58", "value": "http://localhost:8000/a7222b44-d539-479b-96d4-0c76a2114889"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/523718a5-31d8-4cb6-86de-563e6c11c27d"/>
+    <skos:prefLabel xml:lang="en">{"id": "67282492-0c55-4b82-b058-1ee5f0839fc9", "value": "Height"}</skos:prefLabel>
+  </skos:Concept>
+</rdf:RDF>

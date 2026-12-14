@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/8df7ac8c-b8a6-4268-99e1-18bfa4ff465b">
+    <skos:prefLabel xml:lang="en">{"id": "86ba85e2-f36f-4f79-842a-436dd3c32ca9", "value": "Human Remains"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "edf8ce7e-6c8e-4ac8-8c34-6f4b96f48fe4", "value": "http://localhost:8000/8df7ac8c-b8a6-4268-99e1-18bfa4ff465b"}</dcterms:identifier>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5a6fd6d4-7052-4dc1-8ca9-326a67f3f061"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/12083b5e-f65d-47d2-bee4-e65cd96eacb3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/56f250f0-963b-4ae6-a879-f878b42be6f5"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8df7ac8c-b8a6-4268-99e1-18bfa4ff465b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/acec5938-720b-4fe4-b33e-e0953e96c90e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1c6f3919-22dd-480a-ba19-35c6020e0c62"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e88fe0f1-5cf3-4389-a66a-d5ffb259b56e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ac963c6d-ce40-479b-86d5-65b4036b3062"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/56f90dfd-2f24-472f-bb66-a0dbf1c6f952"/>
+        <dcterms:title xml:lang="en">{"id": "7f8da42b-e13a-4e74-afe1-8e5725c9984e", "value": "Artefact Category"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5b4e299b-1e0e-4c41-8bd8-ffd8aa028f1e"/>
+        <dcterms:identifier xml:lang="en">{"id": "b495c758-8136-4539-ba97-4cad08dd624a", "value": "http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/052162c7-e478-442b-a50d-b9ffa5085574"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3d955c9d-7f71-4660-a53a-138c6c804bb6"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/acec5938-720b-4fe4-b33e-e0953e96c90e">
+    <dcterms:identifier xml:lang="en">{"id": "8a9888b6-8379-4676-9061-b4bf8f6b84a0", "value": "http://localhost:8000/acec5938-720b-4fe4-b33e-e0953e96c90e"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+    <skos:prefLabel xml:lang="en">{"id": "4b8e9003-15c6-4dee-b3bd-3439f3b50680", "value": "Jewelry"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5a6fd6d4-7052-4dc1-8ca9-326a67f3f061">
+    <skos:prefLabel xml:lang="en">{"id": "558953b7-aa7b-4542-9d8d-6abe65a7673b", "value": "Wood Tool"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+    <dcterms:identifier xml:lang="en">{"id": "b9e1986e-0764-4bbe-bcf6-0b34756d2a49", "value": "http://localhost:8000/5a6fd6d4-7052-4dc1-8ca9-326a67f3f061"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e88fe0f1-5cf3-4389-a66a-d5ffb259b56e">
+    <skos:prefLabel xml:lang="en">{"id": "fbf2ff5c-7787-4f17-9df3-66e7e21248ac", "value": "Metal Object"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+    <dcterms:identifier xml:lang="en">{"id": "6c92fc8f-7ec9-4586-b71a-dbd5255839b0", "value": "http://localhost:8000/e88fe0f1-5cf3-4389-a66a-d5ffb259b56e"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/052162c7-e478-442b-a50d-b9ffa5085574">
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+    <dcterms:identifier xml:lang="en">{"id": "9c75a5b1-1c53-4d14-9902-eedb0b7d3c50", "value": "http://localhost:8000/052162c7-e478-442b-a50d-b9ffa5085574"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "41c38f1c-5363-4ae6-9f57-3e90ded82db9", "value": "Plant Remains"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/56f250f0-963b-4ae6-a879-f878b42be6f5">
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+    <skos:prefLabel xml:lang="en">{"id": "334ce513-9595-4299-82f9-82f5bd5d26ca", "value": "Stone Tool"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "0e646f0d-9519-4bbc-8316-43d236ac624f", "value": "http://localhost:8000/56f250f0-963b-4ae6-a879-f878b42be6f5"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5b4e299b-1e0e-4c41-8bd8-ffd8aa028f1e">
+    <skos:prefLabel xml:lang="en">{"id": "a035d3be-8917-4096-adea-333746951256", "value": "Music Instrument"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+    <dcterms:identifier xml:lang="en">{"id": "0f023a29-7763-4a3b-908d-83855e793e42", "value": "http://localhost:8000/5b4e299b-1e0e-4c41-8bd8-ffd8aa028f1e"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/56f90dfd-2f24-472f-bb66-a0dbf1c6f952">
+    <skos:prefLabel xml:lang="en">{"id": "b8b55e70-7923-4075-b498-9f9bc33f158e", "value": "Other"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "7b72c514-44a0-44d7-bccd-a0a5e622c026", "value": "http://localhost:8000/56f90dfd-2f24-472f-bb66-a0dbf1c6f952"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/12083b5e-f65d-47d2-bee4-e65cd96eacb3">
+    <skos:prefLabel xml:lang="en">{"id": "4b10012a-3930-4be8-98cf-2f419bd8177a", "value": "Pottery"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+    <dcterms:identifier xml:lang="en">{"id": "75cd2546-2076-4a33-9ec2-31c10a99dd24", "value": "http://localhost:8000/12083b5e-f65d-47d2-bee4-e65cd96eacb3"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3d955c9d-7f71-4660-a53a-138c6c804bb6">
+    <dcterms:identifier xml:lang="en">{"id": "e821ea62-efae-46d2-aef6-e490fdcefc4a", "value": "http://localhost:8000/3d955c9d-7f71-4660-a53a-138c6c804bb6"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "bc653fd0-c3d1-473c-aad9-e73decbdde53", "value": "Mobile Art"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1c6f3919-22dd-480a-ba19-35c6020e0c62">
+    <dcterms:identifier xml:lang="en">{"id": "bfee75b5-3f5a-48a0-9a37-d1d641c0fa0a", "value": "http://localhost:8000/1c6f3919-22dd-480a-ba19-35c6020e0c62"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "d862b7a5-0777-4a76-afcc-7625c6892e59", "value": "Animal Remains"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ac963c6d-ce40-479b-86d5-65b4036b3062">
+    <dcterms:identifier xml:lang="en">{"id": "a191b62d-f903-4527-ac05-f0b75406980f", "value": "http://localhost:8000/ac963c6d-ce40-479b-86d5-65b4036b3062"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "1d08446b-1e00-4f90-ab8e-c652927b8012", "value": "Sculpture"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/2a5b3ea1-416c-4fdf-8be8-1021ec7f0ab2"/>
+  </skos:Concept>
+</rdf:RDF>

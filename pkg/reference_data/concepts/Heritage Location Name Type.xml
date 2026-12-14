@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/f4dcea76-f3f5-48e9-b0f2-38aa60f68376">
+    <dcterms:identifier xml:lang="en">{"id": "831456b6-bc1e-44b1-b251-7a626fd7b16f", "value": "http://localhost:8000/f4dcea76-f3f5-48e9-b0f2-38aa60f68376"}</dcterms:identifier>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/352d3f01-85c6-443e-9def-00a68c4f377a">
+        <skos:prefLabel xml:lang="en">{"id": "11f64c3d-d5b7-4cdf-9a99-29f6d5bb5b41", "value": "Primary Name"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/f4dcea76-f3f5-48e9-b0f2-38aa60f68376"/>
+        <dcterms:identifier xml:lang="en">{"id": "c9440142-def3-47b1-8ffd-1a86e3be774b", "value": "http://localhost:8000/352d3f01-85c6-443e-9def-00a68c4f377a"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/e0739cd0-0ea0-4c0b-b05c-316c9939f5e6">
+        <dcterms:identifier xml:lang="en">{"id": "a8801b8d-a37c-427e-869a-80dfef3f97d2", "value": "http://localhost:8000/e0739cd0-0ea0-4c0b-b05c-316c9939f5e6"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/f4dcea76-f3f5-48e9-b0f2-38aa60f68376"/>
+        <skos:prefLabel xml:lang="en">{"id": "e2e3dd3b-c302-4196-a440-162013bd86a7", "value": "Institutional"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/8edadee1-e1d3-4004-9a0a-035cecee80dd">
+        <dcterms:identifier xml:lang="en">{"id": "e9d09eda-9a90-478e-8367-390bc5852aa5", "value": "http://localhost:8000/8edadee1-e1d3-4004-9a0a-035cecee80dd"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "2a159e5d-3f4e-4822-80a8-78b855a31b3f", "value": "Other"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/f4dcea76-f3f5-48e9-b0f2-38aa60f68376"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "8136ed55-28f7-42cd-b7f8-e19d863e78ce", "value": "Heritage Location Name Type"}</dcterms:title>
+  </skos:ConceptScheme>
+</rdf:RDF>

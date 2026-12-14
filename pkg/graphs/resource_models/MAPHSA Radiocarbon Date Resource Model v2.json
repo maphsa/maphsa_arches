@@ -1,0 +1,1082 @@
+{
+    "graph": [
+        {
+            "author": " ",
+            "cards": [
+                {
+                    "active": true,
+                    "cardid": "318d77f5-a022-4309-8cae-e7a195a7c691",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Material Dated"
+                    },
+                    "nodegroup_id": "c587e215-d97c-11ef-911f-581122d0684f",
+                    "sortorder": 5,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "4b57d322-3280-42d4-aa7b-54b937c72dd1",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Analysis Method"
+                    },
+                    "nodegroup_id": "086b1ed1-d97d-11ef-aeb6-581122d0684f",
+                    "sortorder": 4,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "62358716-8a41-4956-ab41-8661ff8a3ab0",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Standard Deviation"
+                    },
+                    "nodegroup_id": "2eb84af2-d97c-11ef-a643-581122d0684f",
+                    "sortorder": 2,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "6a70e059-9c92-4d23-8be1-e80240b3e5d1",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Conventional Radiocarbon Age"
+                    },
+                    "nodegroup_id": "d222fc71-d97b-11ef-9262-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "716f4ad0-d2e2-4195-927a-37e79608e351",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "d13C"
+                    },
+                    "nodegroup_id": "54185a2f-d97c-11ef-9dd3-581122d0684f",
+                    "sortorder": 3,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "a4636d82-e421-4163-ac97-b0e886d35f47",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Radiocarbon Date Information Source"
+                    },
+                    "nodegroup_id": "e869afc7-d97c-11ef-aab4-581122d0684f",
+                    "sortorder": 7,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "b0d693a9-f210-4ef1-8cbf-ca92e1fb5993",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "Radiocarbon Date Provider"
+                    },
+                    "nodegroup_id": "441c0e25-4e05-11f1-af7c-581122d0684f",
+                    "sortorder": 9,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "c8069ffc-2d04-4a35-968f-ec1ea2db6531",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Context Information"
+                    },
+                    "nodegroup_id": "b1ffb94b-d97c-11ef-815d-581122d0684f",
+                    "sortorder": 6,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "c8bb5b4b-72e5-43ab-a3eb-19fdf5e81934",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Radiocarbon Date Recorder"
+                    },
+                    "nodegroup_id": "e9fcf0fc-b36c-11f1-bc16-581122d0684f",
+                    "sortorder": 8,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "efe08676-0034-43fe-abb5-37e38089b921",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Laboratory Number"
+                    },
+                    "nodegroup_id": "9a5b6704-d97c-11ef-bc40-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true
+                }
+            ],
+            "cards_x_nodes_x_widgets": [
+                {
+                    "card_id": "62358716-8a41-4956-ab41-8661ff8a3ab0",
+                    "config": {
+                        "defaultValue": "",
+                        "en": "",
+                        "format": "",
+                        "i18n_properties": [
+                            "placeholder",
+                            "prefix",
+                            "suffix"
+                        ],
+                        "label": "Standard Deviation",
+                        "max": "",
+                        "min": "",
+                        "placeholder": {
+                            "en": "Enter number"
+                        },
+                        "precision": "",
+                        "prefix": {
+                            "en": ""
+                        },
+                        "step": "",
+                        "suffix": {
+                            "en": ""
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "07e64bcc-29f3-4e44-97d3-27b77e6c80c9",
+                    "label": {
+                        "en": "Standard Deviation"
+                    },
+                    "node_id": "2eb84af2-d97c-11ef-a643-581122d0684f",
+                    "sortorder": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000008"
+                },
+                {
+                    "card_id": "c8069ffc-2d04-4a35-968f-ec1ea2db6531",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Context Information",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "1c8012e5-c1d4-4ad0-8548-7db7c9415453",
+                    "label": {
+                        "en": "Context Information"
+                    },
+                    "node_id": "b1ffb94b-d97c-11ef-815d-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "b0d693a9-f210-4ef1-8cbf-ca92e1fb5993",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Radiocarbon Date Provider",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "20ceb7d1-8a6f-43fd-9afd-8fe2ba4d6a93",
+                    "label": {
+                        "en": "Radiocarbon Date Provider"
+                    },
+                    "node_id": "441c0e25-4e05-11f1-af7c-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "318d77f5-a022-4309-8cae-e7a195a7c691",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Material Dated",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "221d645c-e13d-45eb-82ca-d2a26b7ed2d3",
+                    "label": {
+                        "en": "Material Dated"
+                    },
+                    "node_id": "c587e215-d97c-11ef-911f-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "efe08676-0034-43fe-abb5-37e38089b921",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Laboratory Number",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "46f5e2d1-ba69-4cfb-b560-d6dd953529a4",
+                    "label": {
+                        "en": "Laboratory Number"
+                    },
+                    "node_id": "9a5b6704-d97c-11ef-bc40-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "6a70e059-9c92-4d23-8be1-e80240b3e5d1",
+                    "config": {
+                        "defaultValue": "",
+                        "en": "",
+                        "format": "",
+                        "i18n_properties": [
+                            "placeholder",
+                            "prefix",
+                            "suffix"
+                        ],
+                        "label": "Conventional Radiocarbon Age",
+                        "max": "",
+                        "min": "",
+                        "placeholder": {
+                            "en": "Enter number"
+                        },
+                        "precision": "",
+                        "prefix": {
+                            "en": ""
+                        },
+                        "step": "",
+                        "suffix": {
+                            "en": ""
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "84c02753-a25f-4ef3-bc66-ca86960faed6",
+                    "label": {
+                        "en": "Conventional Radiocarbon Age"
+                    },
+                    "node_id": "d222fc71-d97b-11ef-9262-581122d0684f",
+                    "sortorder": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000008"
+                },
+                {
+                    "card_id": "a4636d82-e421-4163-ac97-b0e886d35f47",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Radiocarbon Date Information Source",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "8d81e9ae-574d-4012-966d-7d3476c30ad5",
+                    "label": {
+                        "en": "Radiocarbon Date Information Source"
+                    },
+                    "node_id": "e869afc7-d97c-11ef-aab4-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                },
+                {
+                    "card_id": "4b57d322-3280-42d4-aa7b-54b937c72dd1",
+                    "config": {
+                        "defaultValue": "",
+                        "en": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Analysis Method",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "99457a11-7a53-47e0-9272-3d43a1dfabec",
+                    "label": {
+                        "en": "Analysis Method"
+                    },
+                    "node_id": "086b1ed1-d97d-11ef-aeb6-581122d0684f",
+                    "sortorder": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "716f4ad0-d2e2-4195-927a-37e79608e351",
+                    "config": {
+                        "defaultValue": "",
+                        "en": "",
+                        "format": "",
+                        "i18n_properties": [
+                            "placeholder",
+                            "prefix",
+                            "suffix"
+                        ],
+                        "label": "d13C",
+                        "max": "",
+                        "min": "",
+                        "placeholder": {
+                            "en": "Enter number"
+                        },
+                        "precision": "",
+                        "prefix": {
+                            "en": ""
+                        },
+                        "step": "",
+                        "suffix": {
+                            "en": ""
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "bf65162e-dbd3-4906-aea7-90fd70c71c49",
+                    "label": {
+                        "en": "d13C"
+                    },
+                    "node_id": "54185a2f-d97c-11ef-9dd3-581122d0684f",
+                    "sortorder": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000008"
+                },
+                {
+                    "card_id": "c8bb5b4b-72e5-43ab-a3eb-19fdf5e81934",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Radiocarbon Date Recorder",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "e96be468-ea8b-429f-81f4-b703d9f8ffda",
+                    "label": {
+                        "en": "Radiocarbon Date Recorder"
+                    },
+                    "node_id": "e9fcf0fc-b36c-11f1-bc16-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                }
+            ],
+            "color": null,
+            "config": {},
+            "deploymentdate": null,
+            "deploymentfile": null,
+            "description": {
+                "en": ""
+            },
+            "edges": [
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "0896c571-f1fe-402e-b3e6-f6d6358011ad",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "d222fc71-d97b-11ef-9262-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "15ed4931-fff4-4b8c-b9cb-3749ef38d15b",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "086b1ed1-d97d-11ef-aeb6-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "2f2d6dbb-5a9c-42b6-b75b-cc8badb7f6b7",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P39_measured",
+                    "rangenode_id": "c587e215-d97c-11ef-911f-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "44675afe-1388-4279-b449-7be81cd7c249",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "54185a2f-d97c-11ef-9dd3-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "5c983021-870c-4b3e-87e2-05cd34b72753",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "2eb84af2-d97c-11ef-a643-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "5e4b0868-22cd-4d05-8379-a6af162573a2",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "rangenode_id": "e869afc7-d97c-11ef-aab4-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "91389b49-2d6a-42f0-b267-cafc904c8468",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+                    "rangenode_id": "e9fcf0fc-b36c-11f1-bc16-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "a9ddb35c-4c20-49be-a075-107cbef647cb",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P48_has_preferred_identifier",
+                    "rangenode_id": "9a5b6704-d97c-11ef-bc40-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "c05f25d1-fefa-4d79-af0c-01e60f27e541",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "b1ffb94b-d97c-11ef-815d-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "edgeid": "e31f7f6f-4d1c-43d3-925e-d4679915e767",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "441c0e25-4e05-11f1-af7c-581122d0684f"
+                }
+            ],
+            "functions_x_graphs": [
+                {
+                    "config": {
+                        "descriptor_types": {
+                            "description": {
+                                "nodegroup_id": "d222fc71-d97b-11ef-9262-581122d0684f",
+                                "string_template": "<Conventional Radiocarbon Age>"
+                            },
+                            "map_popup": {
+                                "nodegroup_id": "",
+                                "string_template": ""
+                            },
+                            "name": {
+                                "nodegroup_id": "9a5b6704-d97c-11ef-bc40-581122d0684f",
+                                "string_template": "<Laboratory Number>"
+                            }
+                        },
+                        "triggering_nodegroups": []
+                    },
+                    "function_id": "60000000-0000-0000-0000-000000000001",
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "id": "2bb45697-d11e-476c-98a0-95d7196f547b"
+                }
+            ],
+            "graphid": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+            "iconclass": "fa fa-clock-o",
+            "is_editable": false,
+            "isresource": true,
+            "jsonldcontext": null,
+            "name": {
+                "en": "MAPHSA Radiocarbon Date Resource Model v2"
+            },
+            "nodegroups": [
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "086b1ed1-d97d-11ef-aeb6-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "2eb84af2-d97c-11ef-a643-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "441c0e25-4e05-11f1-af7c-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "54185a2f-d97c-11ef-9dd3-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "9a5b6704-d97c-11ef-bc40-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "b1ffb94b-d97c-11ef-815d-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "c587e215-d97c-11ef-911f-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "d222fc71-d97b-11ef-9262-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "e869afc7-d97c-11ef-aab4-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "e9fcf0fc-b36c-11f1-bc16-581122d0684f",
+                    "parentnodegroup_id": null
+                }
+            ],
+            "nodes": [
+                {
+                    "alias": "analysis_method",
+                    "config": {
+                        "rdmCollection": "f5cf061f-ebe1-45fa-b1c6-99e6fe9926e2"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Analysis Method",
+                    "nodegroup_id": "086b1ed1-d97d-11ef-aeb6-581122d0684f",
+                    "nodeid": "086b1ed1-d97d-11ef-aeb6-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 4,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "standard_deviation",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "number",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Standard Deviation",
+                    "nodegroup_id": "2eb84af2-d97c-11ef-a643-581122d0684f",
+                    "nodeid": "2eb84af2-d97c-11ef-a643-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E60_Number",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 2,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "radiocarbon_date_provider",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Radiocarbon Date Provider",
+                    "nodegroup_id": "441c0e25-4e05-11f1-af7c-581122d0684f",
+                    "nodeid": "441c0e25-4e05-11f1-af7c-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 9,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "d13c",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "number",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "d13C",
+                    "nodegroup_id": "54185a2f-d97c-11ef-9dd3-581122d0684f",
+                    "nodeid": "54185a2f-d97c-11ef-9dd3-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E60_Number",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 3,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": null,
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "semantic",
+                    "description": "",
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": true,
+                    "name": "MAPHSA Radiocarbon Date Resource Model v2",
+                    "nodegroup_id": null,
+                    "nodeid": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E16_Measurement",
+                    "parentproperty": "",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "laboratory_number",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Laboratory Number",
+                    "nodegroup_id": "9a5b6704-d97c-11ef-bc40-581122d0684f",
+                    "nodeid": "9a5b6704-d97c-11ef-bc40-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E42_Identifier",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P48_has_preferred_identifier",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "context_information",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Context Information",
+                    "nodegroup_id": "b1ffb94b-d97c-11ef-815d-581122d0684f",
+                    "nodeid": "b1ffb94b-d97c-11ef-815d-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E62_String",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 6,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "material_dated",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Material Dated",
+                    "nodegroup_id": "c587e215-d97c-11ef-911f-581122d0684f",
+                    "nodeid": "c587e215-d97c-11ef-911f-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P39_measured",
+                    "sortorder": 5,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "conventional_radiocarbon_age",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "number",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Conventional Radiocarbon Age",
+                    "nodegroup_id": "d222fc71-d97b-11ef-9262-581122d0684f",
+                    "nodeid": "d222fc71-d97b-11ef-9262-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E60_Number",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 1,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "radiocarbon_date_information_source",
+                    "config": {
+                        "graphs": [
+                            {
+                                "graphid": "ba5def39-b71f-4dbc-a2ab-78e52ad5e840",
+                                "inverseRelationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "name": "MAPHSA Information Resource Model v1.2",
+                                "relationshipCollection": "00000000-0000-0000-0000-000000000005",
+                                "relationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "useOntologyRelationship": false
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Radiocarbon Date Information Source",
+                    "nodegroup_id": "e869afc7-d97c-11ef-aab4-581122d0684f",
+                    "nodeid": "e869afc7-d97c-11ef-aab4-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P141_assigned",
+                    "sortorder": 7,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "radiocarbon_date_recorder",
+                    "config": {
+                        "graphs": [
+                            {
+                                "graphid": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                                "name": "MAPHSA Person Organization Resource Model v2"
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Radiocarbon Date Recorder",
+                    "nodegroup_id": "e9fcf0fc-b36c-11f1-bc16-581122d0684f",
+                    "nodeid": "e9fcf0fc-b36c-11f1-bc16-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by",
+                    "sortorder": 8,
+                    "sourcebranchpublication_id": null
+                }
+            ],
+            "ontology_id": "e6e8db47-2ccf-11e6-927e-b8f6b115d7dd",
+            "publication": {
+                "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                "notes": null,
+                "publicationid": "63d5a79d-b36f-11f1-9798-581122d0684f",
+                "published_time": "2026-09-18T14:44:02.288Z"
+            },
+            "relatable_resource_model_ids": [],
+            "resource_2_resource_constraints": [],
+            "root": {
+                "alias": null,
+                "config": {
+                    "en": ""
+                },
+                "datatype": "semantic",
+                "description": "",
+                "exportable": false,
+                "fieldname": null,
+                "graph_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                "hascustomalias": false,
+                "is_collector": false,
+                "isrequired": false,
+                "issearchable": true,
+                "istopnode": true,
+                "name": "MAPHSA Radiocarbon Date Resource Model v2",
+                "nodegroup_id": null,
+                "nodeid": "7a08feac-d97a-11ef-93eb-581122d0684f",
+                "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E16_Measurement",
+                "sortorder": 0,
+                "sourcebranchpublication_id": null
+            },
+            "slug": null,
+            "subtitle": {
+                "en": ""
+            },
+            "template_id": "50000000-0000-0000-0000-000000000001",
+            "version": ""
+        }
+    ],
+    "metadata": {
+        "db": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "git hash": "fatal: not a git repository (or any of the parent directories): .git",
+        "os": "Linux",
+        "os version": "5.15.0-174-generic"
+    }
+}

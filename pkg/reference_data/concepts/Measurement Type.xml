@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/f26cc731-194f-4fec-8f12-6a26a03ef0fc">
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+        <dcterms:identifier xml:lang="en">{"id": "a669e2a7-3299-4abe-8907-0bb6d5d8671c", "value": "http://localhost:8000/f26cc731-194f-4fec-8f12-6a26a03ef0fc"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "5fdfd63e-4d3e-4879-af37-1114a05dd085", "value": "Aerial Photograph"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "29cf1883-0553-43b0-8e71-88536f206d50", "value": "Measurement Type"}</dcterms:title>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/cdc561ce-82c3-4001-aa09-c8e0f04df6d0">
+        <skos:prefLabel xml:lang="en">{"id": "1c6c36ce-b8df-4bdb-a3f8-6596fb60f4f6", "value": "Recorded From Legacy Data"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+        <dcterms:identifier xml:lang="en">{"id": "642d1562-1fc7-4613-8b9d-7081510538ee", "value": "http://localhost:8000/cdc561ce-82c3-4001-aa09-c8e0f04df6d0"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/44ae94fb-5dfd-4268-91f5-f49c1803e407">
+        <skos:prefLabel xml:lang="en">{"id": "749d24a5-4ab5-48f9-9677-90a07afe2345", "value": "Theodolite/Dumpy Level"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "0acd3dbf-1044-42e8-b1d9-d7b540c769fa", "value": "http://localhost:8000/44ae94fb-5dfd-4268-91f5-f49c1803e407"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/c32677c8-ba49-4e22-8b20-c81454b99304">
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+        <skos:prefLabel xml:lang="en">{"id": "708b209e-94e1-4135-9834-ec1d10d3bc23", "value": "Handheld GPS"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "8edcc1f2-3b14-4e43-9ff0-c8645cc868ca", "value": "http://localhost:8000/c32677c8-ba49-4e22-8b20-c81454b99304"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/d65a2cce-511b-409d-90ca-eccbb3a6efd3">
+        <dcterms:identifier xml:lang="en">{"id": "04093fdb-89eb-4f71-985d-4c9c72ff78d5", "value": "http://localhost:8000/d65a2cce-511b-409d-90ca-eccbb3a6efd3"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "b30cc2cf-f032-441f-8803-3294824f7c24", "value": "Maps"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/9465fb48-ffde-4eaa-ae2e-7a0f825f961b">
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+        <skos:prefLabel xml:lang="en">{"id": "3007bb02-0a9d-449c-b54a-74b42770c1d6", "value": "Satellite Imagery"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "665b74c7-f862-4332-a836-16a00dbf9a3c", "value": "http://localhost:8000/9465fb48-ffde-4eaa-ae2e-7a0f825f961b"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/e5910087-789b-40fc-ac02-87ca65d2a7f9">
+        <skos:prefLabel xml:lang="en">{"id": "ec2a537f-5d61-4a95-814f-78d7f70b51b8", "value": "Estimated/Paced"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "ba892b12-cd8c-4d7b-8189-fd1030464128", "value": "http://localhost:8000/e5910087-789b-40fc-ac02-87ca65d2a7f9"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:identifier xml:lang="en">{"id": "d0b4f1be-8ced-4a98-8d22-2d26486fd7c2", "value": "http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"}</dcterms:identifier>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/bc838b5a-0c97-457a-b707-1c75c17ae011">
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+        <skos:prefLabel xml:lang="en">{"id": "490aed31-57af-47e0-87dd-c0587a28c94f", "value": "Laser Rangefinder"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "f624f30d-a04b-46c1-8c17-95c56763f4e8", "value": "http://localhost:8000/bc838b5a-0c97-457a-b707-1c75c17ae011"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/a2731773-cc2d-4a8e-9002-94279d456b82">
+        <dcterms:identifier xml:lang="en">{"id": "a82c4e7f-84b9-4180-81d2-b7a96c0f7e1c", "value": "http://localhost:8000/a2731773-cc2d-4a8e-9002-94279d456b82"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+        <skos:prefLabel xml:lang="en">{"id": "97f40ce9-2f53-473f-8701-77b1bff59b16", "value": "Total Station"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/8a5e060b-6648-4378-8457-c4097e2594d5">
+        <skos:inScheme rdf:resource="http://localhost:8000/54129bd6-e478-4860-9dc5-d18d5887f90b"/>
+        <dcterms:identifier xml:lang="en">{"id": "f60286d9-8749-43bc-bce5-43a0824850b1", "value": "http://localhost:8000/8a5e060b-6648-4378-8457-c4097e2594d5"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "1b402829-ce0d-4336-927c-68478db53cad", "value": "Tape Measure/Surveyor's Wheel"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+</rdf:RDF>

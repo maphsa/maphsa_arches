@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/b8eca5a3-ddea-4b82-b118-4d99ca670987">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/7a52cd19-48cc-4a06-b60f-9ab2fb61f576">
+        <dcterms:identifier xml:lang="en">{"id": "af04294d-2400-4b59-bd78-d2f5b5315cdd", "value": "http://localhost:8000/7a52cd19-48cc-4a06-b60f-9ab2fb61f576"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/b8eca5a3-ddea-4b82-b118-4d99ca670987"/>
+        <skos:prefLabel xml:lang="en">{"id": "db334a77-cfb5-4b96-995e-657729bf056e", "value": "Organization"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/39b92f52-f472-4324-b626-f3b1c7f56b34">
+        <skos:inScheme rdf:resource="http://localhost:8000/b8eca5a3-ddea-4b82-b118-4d99ca670987"/>
+        <dcterms:identifier xml:lang="en">{"id": "5ad1bdf1-b416-43f5-841b-424f8504d44d", "value": "http://localhost:8000/39b92f52-f472-4324-b626-f3b1c7f56b34"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "b753cf16-ea27-4899-964a-678707ca7c21", "value": "Person"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:identifier xml:lang="en">{"id": "a979d25d-c47e-4b32-aebe-f93aac9b02d2", "value": "http://localhost:8000/b8eca5a3-ddea-4b82-b118-4d99ca670987"}</dcterms:identifier>
+    <dcterms:title xml:lang="en">{"id": "5bb0ec83-0e4b-45fc-858e-61125280b3c4", "value": "Person or Organization Category"}</dcterms:title>
+  </skos:ConceptScheme>
+</rdf:RDF>

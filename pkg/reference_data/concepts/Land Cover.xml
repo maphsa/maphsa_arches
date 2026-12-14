@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/1ffc3282-aa33-4c60-ba8f-4f131ded1dc1">
+    <skos:prefLabel xml:lang="en">{"id": "a7355764-868a-4e1c-818c-aace7c948d05", "value": "Hypersaline Tidal Flat"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "a216629d-1c3c-47a3-8803-83ae109e68ab", "value": "http://localhost:8000/1ffc3282-aa33-4c60-ba8f-4f131ded1dc1"}</dcterms:identifier>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4fc71fd1-0385-4c3a-8c7d-208f174f22be"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e4b50b65-e9bb-4ea6-a1c0-ee01e68b4291"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7d95918c-a30b-4bcf-9874-62c9c919bbaa"/>
+        <dcterms:title xml:lang="en">{"id": "08d501ab-efbd-4db7-92b2-577f742d867b", "value": "Land Cover"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f190fc4e-f259-4a31-936d-37f9858ce14c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d99bd784-d7b5-49b0-8e5b-34a2199531b9"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b9c523da-aa69-4b03-8263-0dd67abae772"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/db83505b-5c87-409b-96df-491a0d9be45d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/97648ef7-024f-4be3-b942-5f131a76a160"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/cc11aaa5-1491-426c-b833-dada35bf2933"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9f24716c-82d4-41ff-8d18-d4532d04c155"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0d53e26f-e8a8-49c6-96a2-b1655360d417"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/362fcc33-24c6-48a9-9a65-17a5fba4693c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/be6a73df-d63b-4281-ab64-a29cc43ad523"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1ffc3282-aa33-4c60-ba8f-4f131ded1dc1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/fd99e71f-9206-42bd-8ea6-3df3a5fc76d6"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3e26ee91-e438-4525-a536-1d8ca7bb66ed"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/43c4c5c7-55ce-4603-887e-88587c541880"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2e3d3cc8-1732-419d-9981-49ec8673c52f"/>
+        <dcterms:identifier xml:lang="en">{"id": "68f8cfe4-2197-45cd-9c4a-98182080da50", "value": "http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c46fd8c7-699b-46e3-a410-06c9b001d0f5"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5766a90e-ad2b-440c-bea4-1924940ce783"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/cd78448a-50c1-4c68-a77a-503db6256531"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bae2821d-af8f-4484-98a3-4041d0ca4931"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1b6189ce-4094-4e27-9b8d-a52eff44d637"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0e83f4d0-e081-4e32-8cdb-464419c4b2f1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/150e48be-a02d-4e1b-a77d-1111bb3483b1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/46a3f2ba-3ff2-4175-bd1a-b826f68b4af8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4d7e2d4c-b9dd-4187-a5f3-2cb6fe1657a4"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b719bc48-6ef7-42bb-91fb-95ef8f728a1d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5b1c6c25-b7cb-4dff-893c-2fa49c6a285c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bcff4c16-cc73-48dc-a4da-11e8aa485fca"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/17c3d73a-5d5c-47c6-bb0d-0bce612c6384"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ea3c36a0-4392-40c2-aa27-ec5d79ff4eb4"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/90d33bbb-5d56-4255-b960-0b770f94ff44"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5091807a-dc93-48c7-b4e5-f9ff12e5b1d5"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a5002c4e-42cd-4a0f-9a9f-71a6dbdea36c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/02393238-7ccc-450b-80d2-fb45b2d7fcc3"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/db83505b-5c87-409b-96df-491a0d9be45d">
+    <skos:prefLabel xml:lang="en">{"id": "514791ae-81d4-4a03-9e8d-38ae4a9387bf", "value": "Salt Flat"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "7ce2b869-b27f-45d9-bfdf-60d08d059e8e", "value": "http://localhost:8000/db83505b-5c87-409b-96df-491a0d9be45d"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3e26ee91-e438-4525-a536-1d8ca7bb66ed">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "d54ff165-145d-432e-a40c-7613db784228", "value": "Farmland"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "ed049d3d-ee3f-45e6-b31a-db2fec39bc9d", "value": "http://localhost:8000/3e26ee91-e438-4525-a536-1d8ca7bb66ed"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c46fd8c7-699b-46e3-a410-06c9b001d0f5">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "e6495742-4028-4005-afbc-271ac04ca58d", "value": "Other Anthropogenic Non-Vegetated Area"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "85a81d11-5ed5-493d-a7d7-24bc02d74acc", "value": "http://localhost:8000/c46fd8c7-699b-46e3-a410-06c9b001d0f5"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1b6189ce-4094-4e27-9b8d-a52eff44d637">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "c6c78f76-40de-4994-963e-edc72b4eeccd", "value": "http://localhost:8000/1b6189ce-4094-4e27-9b8d-a52eff44d637"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "f6ef13f7-3620-40fb-a80b-6f4853ac9878", "value": "Pasture"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/17c3d73a-5d5c-47c6-bb0d-0bce612c6384">
+    <skos:prefLabel xml:lang="en">{"id": "5f1eb2ff-5873-4a3a-a284-d82ca596bc16", "value": "Dwarf Forest"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "75d4f751-59cc-4619-8d05-11ae407a1d53", "value": "http://localhost:8000/17c3d73a-5d5c-47c6-bb0d-0bce612c6384"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4d7e2d4c-b9dd-4187-a5f3-2cb6fe1657a4">
+    <skos:prefLabel xml:lang="en">{"id": "3da27d29-559a-418c-9b88-2fdef27440b4", "value": "Grassland/Shrubland"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "e306424a-e63f-4b2e-a4c0-111774033bd2", "value": "http://localhost:8000/4d7e2d4c-b9dd-4187-a5f3-2cb6fe1657a4"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/cd78448a-50c1-4c68-a77a-503db6256531">
+    <dcterms:identifier xml:lang="en">{"id": "fa68126e-9c16-4ee7-bd3e-00b4790d4217", "value": "http://localhost:8000/cd78448a-50c1-4c68-a77a-503db6256531"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "4d9d0a81-169a-4d02-b867-88f64cf4ea4d", "value": "Other Natural Non-Vegetated Area"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b9c523da-aa69-4b03-8263-0dd67abae772">
+    <dcterms:identifier xml:lang="en">{"id": "c0d4fb5e-06d4-4482-a855-bc3b820c4441", "value": "http://localhost:8000/b9c523da-aa69-4b03-8263-0dd67abae772"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "db2afb46-3513-4f0d-9cfb-1341243257a4", "value": "Other Non-Forest Natural Formation"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/97648ef7-024f-4be3-b942-5f131a76a160">
+    <dcterms:identifier xml:lang="en">{"id": "32e952dc-a7c6-4ac8-b5e4-649abab11e8e", "value": "http://localhost:8000/97648ef7-024f-4be3-b942-5f131a76a160"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "73a07274-2903-4034-bb96-848767aa86db", "value": "Dry Forest"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/02393238-7ccc-450b-80d2-fb45b2d7fcc3">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "02c196db-ecce-47cf-b0a2-f3561e4c1f48", "value": "http://localhost:8000/02393238-7ccc-450b-80d2-fb45b2d7fcc3"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "7e56cfbf-8268-4c59-94ba-464878742daa", "value": "Steppe"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/46a3f2ba-3ff2-4175-bd1a-b826f68b4af8">
+    <dcterms:identifier xml:lang="en">{"id": "02d1188f-59df-4a1f-9450-4bd7d204f6e5", "value": "http://localhost:8000/46a3f2ba-3ff2-4175-bd1a-b826f68b4af8"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "8a6f1734-3692-490d-a2ac-2add65066c4f", "value": "Grassland"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e4b50b65-e9bb-4ea6-a1c0-ee01e68b4291">
+    <skos:prefLabel xml:lang="en">{"id": "f4fc67a0-abcf-42c4-9808-7f4e95f1db98", "value": "Flooded Grassland/Shrubland"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "41202392-cb58-41e5-9c9f-71d13baf5114", "value": "http://localhost:8000/e4b50b65-e9bb-4ea6-a1c0-ee01e68b4291"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a5002c4e-42cd-4a0f-9a9f-71a6dbdea36c">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "1141d6b3-f5c7-40a1-83b2-d3368e8a938b", "value": "Aquaculture"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "e5dd57d2-d274-47e3-9a55-e47a051ce1bd", "value": "http://localhost:8000/a5002c4e-42cd-4a0f-9a9f-71a6dbdea36c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5b1c6c25-b7cb-4dff-893c-2fa49c6a285c">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "238812a9-1c8b-4419-95d0-ca96d16b7b1c", "value": "http://localhost:8000/5b1c6c25-b7cb-4dff-893c-2fa49c6a285c"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "69fb9b5f-872a-4430-9b57-84c44fa0eef3", "value": "Not Observed"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/be6a73df-d63b-4281-ab64-a29cc43ad523">
+    <skos:prefLabel xml:lang="en">{"id": "dfe0fe1a-eb2a-41a6-99f6-14ec55f21f18", "value": "Urban Area/Infrastructure"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "d98bbd5f-e187-4453-9d88-cf727f937d81", "value": "http://localhost:8000/be6a73df-d63b-4281-ab64-a29cc43ad523"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5766a90e-ad2b-440c-bea4-1924940ce783">
+    <skos:prefLabel xml:lang="en">{"id": "a16585bc-fddb-4499-863b-3a2054eaf5e6", "value": "Flooded Forest"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "2e2c7cb9-8fe9-4227-af6b-5e96151f7c79", "value": "http://localhost:8000/5766a90e-ad2b-440c-bea4-1924940ce783"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/90d33bbb-5d56-4255-b960-0b770f94ff44">
+    <dcterms:identifier xml:lang="en">{"id": "f19070f8-97e4-4fd8-b844-50203e69c57a", "value": "http://localhost:8000/90d33bbb-5d56-4255-b960-0b770f94ff44"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "f54c01ec-4f44-4e9c-8342-76f24bf98c03", "value": "Mining Area"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/43c4c5c7-55ce-4603-887e-88587c541880">
+    <dcterms:identifier xml:lang="en">{"id": "4407e6fb-b1d1-4189-9c1d-afbfb8b8b3cf", "value": "http://localhost:8000/43c4c5c7-55ce-4603-887e-88587c541880"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "7de99f1c-67c3-42e5-84c4-c82fd49c9679", "value": "Beach, Dune or Sand Spot"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/150e48be-a02d-4e1b-a77d-1111bb3483b1">
+    <skos:prefLabel xml:lang="en">{"id": "85fc43d2-6493-446e-a766-431be8f0c7fc", "value": "Forest Plantation"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "3806f015-35ba-4c03-80ad-587a0b8aaa7c", "value": "http://localhost:8000/150e48be-a02d-4e1b-a77d-1111bb3483b1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5091807a-dc93-48c7-b4e5-f9ff12e5b1d5">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "dab9db58-ce5d-4ca2-b5c5-9dfe219a8712", "value": "Cropland"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "689ea9a9-7bff-472f-982d-a0f57840d897", "value": "http://localhost:8000/5091807a-dc93-48c7-b4e5-f9ff12e5b1d5"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0e83f4d0-e081-4e32-8cdb-464419c4b2f1">
+    <skos:prefLabel xml:lang="en">{"id": "b96daed4-0847-4df4-8161-1f61a1096f5e", "value": "Mangrove Formation"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "bdfb02a8-8779-499a-beaa-f9393313de41", "value": "http://localhost:8000/0e83f4d0-e081-4e32-8cdb-464419c4b2f1"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0d53e26f-e8a8-49c6-96a2-b1655360d417">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "f824fce7-141e-4267-910f-864e7385b6ea", "value": "http://localhost:8000/0d53e26f-e8a8-49c6-96a2-b1655360d417"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "41c5c639-7326-4e8a-9847-61d2310ef503", "value": "Forest"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bae2821d-af8f-4484-98a3-4041d0ca4931">
+    <dcterms:identifier xml:lang="en">{"id": "18b22430-19ab-45a1-8009-1cb9417ff15b", "value": "http://localhost:8000/bae2821d-af8f-4484-98a3-4041d0ca4931"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "c67f83b7-fd99-4628-9be0-6023a366bf77", "value": "Bare Land"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bcff4c16-cc73-48dc-a4da-11e8aa485fca">
+    <dcterms:identifier xml:lang="en">{"id": "cea2a8b3-82c1-48df-b268-e569b797035f", "value": "http://localhost:8000/bcff4c16-cc73-48dc-a4da-11e8aa485fca"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "b63486d6-dcec-4fdd-8523-4bcff6286d3f", "value": "Peatland"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f190fc4e-f259-4a31-936d-37f9858ce14c">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "2d73f2d8-486d-4c29-ad88-4b44338c1881", "value": "Rocky Outcrop"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "e8acd167-2743-4ce4-b68c-34dc0f987a03", "value": "http://localhost:8000/f190fc4e-f259-4a31-936d-37f9858ce14c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d99bd784-d7b5-49b0-8e5b-34a2199531b9">
+    <skos:prefLabel xml:lang="en">{"id": "e742fd67-86b8-4841-b5b9-85ee57f8ce1a", "value": "Wetland"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "2bf84526-d2d4-4d2d-be46-4b25040aa46e", "value": "http://localhost:8000/d99bd784-d7b5-49b0-8e5b-34a2199531b9"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9f24716c-82d4-41ff-8d18-d4532d04c155">
+    <dcterms:identifier xml:lang="en">{"id": "4c7bc559-80ca-479d-be9b-097554cbab39", "value": "http://localhost:8000/9f24716c-82d4-41ff-8d18-d4532d04c155"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "b43239e7-0cf1-41df-bac9-5c0bb88a378f", "value": "Non-Vegetated Area"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ea3c36a0-4392-40c2-aa27-ec5d79ff4eb4">
+    <skos:prefLabel xml:lang="en">{"id": "c1104b5a-fdb4-412e-920e-6bd780c5d101", "value": "Xerophytic Grassland/Shrubland"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "f21fec43-e6cc-4a44-9dcf-511447f3e67f", "value": "http://localhost:8000/ea3c36a0-4392-40c2-aa27-ec5d79ff4eb4"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7d95918c-a30b-4bcf-9874-62c9c919bbaa">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "5d87f298-9ddf-4f14-bb66-0e44009ff790", "value": "http://localhost:8000/7d95918c-a30b-4bcf-9874-62c9c919bbaa"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e3bb3a44-4a16-4050-9537-fbee27c5ee4c", "value": "No Data"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/362fcc33-24c6-48a9-9a65-17a5fba4693c">
+    <dcterms:identifier xml:lang="en">{"id": "736b9451-dafd-423e-905f-4c3fb0e5028c", "value": "http://localhost:8000/362fcc33-24c6-48a9-9a65-17a5fba4693c"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "172c3b7f-d4f4-4612-8508-bebde69cc6a9", "value": "Open Forest"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4fc71fd1-0385-4c3a-8c7d-208f174f22be">
+    <skos:prefLabel xml:lang="en">{"id": "c3d1cd82-e4ab-4e98-a4ca-be219ecfc324", "value": "Open Shrubland"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "ab9ae2c9-8bbb-4e33-8128-7056656936f2", "value": "http://localhost:8000/4fc71fd1-0385-4c3a-8c7d-208f174f22be"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b719bc48-6ef7-42bb-91fb-95ef8f728a1d">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <skos:prefLabel xml:lang="en">{"id": "2c546d94-f869-4698-b42e-fca038c51cee", "value": "Shrubland"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "41de630e-1e4a-43b1-996d-f287613c64b7", "value": "http://localhost:8000/b719bc48-6ef7-42bb-91fb-95ef8f728a1d"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/cc11aaa5-1491-426c-b833-dada35bf2933">
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+    <dcterms:identifier xml:lang="en">{"id": "72038698-c6b4-48a8-ba32-f9744c30c68b", "value": "http://localhost:8000/cc11aaa5-1491-426c-b833-dada35bf2933"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "9b7714ee-6f62-4c34-b9ef-017c6c26e94e", "value": "Water Body"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/fd99e71f-9206-42bd-8ea6-3df3a5fc76d6">
+    <skos:prefLabel xml:lang="en">{"id": "5bd3fe84-d2ed-4f48-8990-65038c787653", "value": "Ice or Permanent Snow"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "45106b71-562e-43b7-a6d4-b6449dc1f8f4", "value": "http://localhost:8000/fd99e71f-9206-42bd-8ea6-3df3a5fc76d6"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2e3d3cc8-1732-419d-9981-49ec8673c52f">
+    <dcterms:identifier xml:lang="en">{"id": "b1586c8a-6969-404c-9f68-db89f71afa7e", "value": "http://localhost:8000/2e3d3cc8-1732-419d-9981-49ec8673c52f"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "2777569a-a0c7-4201-9e77-411073bf51ac", "value": "Fog Oasis"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/a871e837-abb6-46e8-a2f2-e5a1ecfa7529"/>
+  </skos:Concept>
+</rdf:RDF>

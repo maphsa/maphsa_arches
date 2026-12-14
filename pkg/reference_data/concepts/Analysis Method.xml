@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/70a1a455-76b1-411b-8942-d16c4cd5d8b2">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/d945f42a-f2a3-478c-902f-f2f25629edeb">
+        <skos:inScheme rdf:resource="http://localhost:8000/70a1a455-76b1-411b-8942-d16c4cd5d8b2"/>
+        <dcterms:identifier xml:lang="en">{"id": "43e03939-8869-4a94-9a98-36cef2591b4b", "value": "http://localhost:8000/d945f42a-f2a3-478c-902f-f2f25629edeb"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "55db6d43-6680-424b-afc4-32e784375c95", "value": "Accelerator Mass Spectrometry (AMS)"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "1f0df175-abd1-47a2-b45f-125fb661ff55", "value": "Analysis Method"}</dcterms:title>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/06cff688-e23b-4876-a938-ab22cfa40a82">
+        <dcterms:identifier xml:lang="en">{"id": "48b9c6b9-4ba2-40ab-ad0d-cb8c86325fb4", "value": "http://localhost:8000/06cff688-e23b-4876-a938-ab22cfa40a82"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "6992c2d2-03ef-46c9-8c1f-fbc7e851b857", "value": "Liquid Scintillation Counting (LSC)"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/70a1a455-76b1-411b-8942-d16c4cd5d8b2"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/40b62728-c92a-4048-bf1d-7c911090848e">
+        <skos:prefLabel xml:lang="en">{"id": "739a063a-8f59-4099-b60a-6f6877429d3f", "value": "Gas Proportional Counting (GPC)"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/70a1a455-76b1-411b-8942-d16c4cd5d8b2"/>
+        <dcterms:identifier xml:lang="en">{"id": "02fcea02-4778-4cce-a39d-283ce8a56783", "value": "http://localhost:8000/40b62728-c92a-4048-bf1d-7c911090848e"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:identifier xml:lang="en">{"id": "dac7b1b5-65b1-4780-b70d-8986f90e3de8", "value": "http://localhost:8000/70a1a455-76b1-411b-8942-d16c4cd5d8b2"}</dcterms:identifier>
+  </skos:ConceptScheme>
+</rdf:RDF>

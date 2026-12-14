@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/e20206ad-47c3-4427-8704-a267a809a6f0">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ef88c260-baad-4db1-bfa6-ee6049df3fe6"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/eb2a5ffe-2242-46d4-83cd-97ebcd3a7d26"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f90c0f9f-0e1d-443d-8812-67538883a9f1"/>
+        <dcterms:title xml:lang="en">{"id": "beb1daf5-34dd-4a93-b022-3b917d7781aa", "value": "Disturbance Cause"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e375a528-0e8c-4a29-8ec5-94d065698cc5"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/07af9076-add5-45a7-80d3-c7d315ac2672"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/66317f27-563d-4771-a053-2c1af276f86c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e20206ad-47c3-4427-8704-a267a809a6f0"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d41049c5-f2b8-4887-a209-1e23d89677b3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bebc6acf-5ad6-4685-ae92-284189087ef8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c183c07d-16c5-4621-a079-d1181fda420f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d1971549-f76f-450f-b3d2-200a2164e688"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8053193e-6358-4765-8c65-d7d14122ef02"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/be1e661f-788a-4676-bc0f-81f5dde42d85"/>
+        <dcterms:identifier xml:lang="en">{"id": "8d03f847-4fd9-409d-9f00-c209717dc083", "value": "http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e2fb5188-4836-4b12-886f-069787da2481"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7675559c-51d7-4623-9b93-34ac162fc854"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/89e96625-9be5-4932-82ed-6279ee334664"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9f64427a-b6b2-4b89-903b-7d5c86de2198"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1d1c9f53-2680-491f-a329-6e6d4fc94574"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3cb474ae-da85-407b-9a38-ef2283aa5f1a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2d4d294f-09f2-4c81-ae12-7a68776f246f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7765b7a6-1747-4451-89fc-5227d68c439d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/718f7d84-0598-4d82-ad97-a5ce0cab9a00"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a693c521-85cf-4a27-ba02-9a39d61d2ea1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/60e6fb18-035a-40d7-9cce-61c34c1a88a1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ee68d219-20bd-4719-8b52-1455687d86b3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/eff72d56-6d79-48ea-9282-95daafc243e7"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">{"id": "1b688f2f-5543-4b8d-836d-bbf858251c9c", "value": "Military Activity"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "d93cd6ae-9bca-4819-aa88-58f41e39e2f2", "value": "http://localhost:8000/e20206ad-47c3-4427-8704-a267a809a6f0"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/be1e661f-788a-4676-bc0f-81f5dde42d85">
+    <skos:prefLabel xml:lang="en">{"id": "e5e03a7e-147d-44ff-9eb2-73376c42df99", "value": "Construction and Development"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "ce92ec97-3769-4637-b6ed-2eb6ef0b0ba7", "value": "http://localhost:8000/be1e661f-788a-4676-bc0f-81f5dde42d85"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7765b7a6-1747-4451-89fc-5227d68c439d">
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "2051f41e-1b03-4e07-b0bc-4114d5b3cbbc", "value": "http://localhost:8000/7765b7a6-1747-4451-89fc-5227d68c439d"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "466881f5-f05f-4edc-81d9-39a2d79a0612", "value": "Tourism and Social Activities"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ee68d219-20bd-4719-8b52-1455687d86b3">
+    <skos:prefLabel xml:lang="en">{"id": "b76541ee-3568-4dc9-bdb1-a3285bb79692", "value": "Agriculture"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "b92941c3-5b88-4ece-b300-12dd2884b276", "value": "http://localhost:8000/ee68d219-20bd-4719-8b52-1455687d86b3"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bebc6acf-5ad6-4685-ae92-284189087ef8">
+    <skos:prefLabel xml:lang="en">{"id": "19b27bfb-044c-4265-9cb9-b9078bfeb8f5", "value": "Vandalism"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "0456c122-8c7e-4b46-aee5-25cc8747b665", "value": "http://localhost:8000/bebc6acf-5ad6-4685-ae92-284189087ef8"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7675559c-51d7-4623-9b93-34ac162fc854">
+    <skos:prefLabel xml:lang="en">{"id": "1041ba0d-961b-4ae1-bd69-90cb09335f8c", "value": "Other"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "b35af20f-bb9a-4fce-93a8-4ac4df917812", "value": "http://localhost:8000/7675559c-51d7-4623-9b93-34ac162fc854"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c183c07d-16c5-4621-a079-d1181fda420f">
+    <skos:prefLabel xml:lang="en">{"id": "97a34456-2a6d-4a21-990a-866e5b0e782c", "value": "Industrial Activity"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "84ecd9a5-edd2-47bb-a98e-d68b0e6dff62", "value": "http://localhost:8000/c183c07d-16c5-4621-a079-d1181fda420f"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d1971549-f76f-450f-b3d2-200a2164e688">
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "288d8976-8fe0-4a0d-a784-4c80efd09e8a", "value": "http://localhost:8000/d1971549-f76f-450f-b3d2-200a2164e688"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e771f3cf-d10f-4bfc-8fc5-e3e988c40b65", "value": "Fluvial Erosion"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d41049c5-f2b8-4887-a209-1e23d89677b3">
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "238b6124-8a8c-4ef8-a5e2-d53649964d92", "value": "http://localhost:8000/d41049c5-f2b8-4887-a209-1e23d89677b3"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "57e8769e-45f1-47ce-bcff-974c00cb9827", "value": "Fishing"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e2fb5188-4836-4b12-886f-069787da2481">
+    <dcterms:identifier xml:lang="en">{"id": "4a2b51d3-2bcb-4cda-8bfb-f04b555933b0", "value": "http://localhost:8000/e2fb5188-4836-4b12-886f-069787da2481"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e8c7cc59-d069-48c2-961a-c69fe68ae4ea", "value": "Timber Industry"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/07af9076-add5-45a7-80d3-c7d315ac2672">
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <skos:prefLabel xml:lang="en">{"id": "d670929d-1aec-44c1-a971-869f9023f928", "value": "Pastoralism"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "cdb3327a-2020-4043-9acd-951268ee6434", "value": "http://localhost:8000/07af9076-add5-45a7-80d3-c7d315ac2672"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e375a528-0e8c-4a29-8ec5-94d065698cc5">
+    <skos:prefLabel xml:lang="en">{"id": "78c03370-fc00-4e8a-ad55-d970d995d833", "value": "Eolic Erosion"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "339a23ec-1cd8-4d0c-8116-0976e70f18b7", "value": "http://localhost:8000/e375a528-0e8c-4a29-8ec5-94d065698cc5"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a693c521-85cf-4a27-ba02-9a39d61d2ea1">
+    <skos:prefLabel xml:lang="en">{"id": "d769baed-9b02-457f-ab65-d369787a0922", "value": "Burning"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "6ba55b01-112d-4fd2-8bd4-ad229d514809", "value": "http://localhost:8000/a693c521-85cf-4a27-ba02-9a39d61d2ea1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f90c0f9f-0e1d-443d-8812-67538883a9f1">
+    <dcterms:identifier xml:lang="en">{"id": "7bfbf481-0519-4d32-9211-4b68bf9313ac", "value": "http://localhost:8000/f90c0f9f-0e1d-443d-8812-67538883a9f1"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "64318cbc-5d25-41b4-ab65-111c9ea9ca84", "value": "Extractive Industries"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ef88c260-baad-4db1-bfa6-ee6049df3fe6">
+    <skos:prefLabel xml:lang="en">{"id": "6cda3442-3fe8-435e-99df-4ff872e79211", "value": "Flood"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "d0ec309d-b294-442b-be77-8fd8b9e6161b", "value": "http://localhost:8000/ef88c260-baad-4db1-bfa6-ee6049df3fe6"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/89e96625-9be5-4932-82ed-6279ee334664">
+    <skos:prefLabel xml:lang="en">{"id": "355f6972-0b8e-4120-b7f9-9befdce190ff", "value": "Looting"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "c47562a8-07b9-4cb5-8aa2-300a578a0ad7", "value": "http://localhost:8000/89e96625-9be5-4932-82ed-6279ee334664"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3cb474ae-da85-407b-9a38-ef2283aa5f1a">
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "2487b430-b80f-4d38-ae49-419681a4e22a", "value": "http://localhost:8000/3cb474ae-da85-407b-9a38-ef2283aa5f1a"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "90716a29-1e09-4b71-b95c-c512e7f03af5", "value": "Hydrological Infrastructure"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/eff72d56-6d79-48ea-9282-95daafc243e7">
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <skos:prefLabel xml:lang="en">{"id": "c7cfe82c-b0d5-4758-913e-6f54c62e33d9", "value": "Pluvial Erosion"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "af8b7b0b-5644-4b64-b811-b8a2e38878bd", "value": "http://localhost:8000/eff72d56-6d79-48ea-9282-95daafc243e7"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8053193e-6358-4765-8c65-d7d14122ef02">
+    <dcterms:identifier xml:lang="en">{"id": "dbd88240-bfca-456d-855a-6c4348b777a6", "value": "http://localhost:8000/8053193e-6358-4765-8c65-d7d14122ef02"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <skos:prefLabel xml:lang="en">{"id": "847c0b0c-9148-450d-9b29-fe25bf8de5d8", "value": "Vegetation"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/60e6fb18-035a-40d7-9cce-61c34c1a88a1">
+    <skos:prefLabel xml:lang="en">{"id": "5c267e79-6bd9-479c-a975-879bc6b92f28", "value": "Demolition"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "4ef35d27-a4c7-4769-afd8-a9bbca943acc", "value": "http://localhost:8000/60e6fb18-035a-40d7-9cce-61c34c1a88a1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9f64427a-b6b2-4b89-903b-7d5c86de2198">
+    <skos:prefLabel xml:lang="en">{"id": "e000b8e4-e201-4c7c-9b9d-d7ca93b2b46e", "value": "Sea-Level Rise"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "c82c8649-99f2-44f0-9cc9-edcd598c6ad8", "value": "http://localhost:8000/9f64427a-b6b2-4b89-903b-7d5c86de2198"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/eb2a5ffe-2242-46d4-83cd-97ebcd3a7d26">
+    <skos:prefLabel xml:lang="en">{"id": "7d7c8efb-6cb3-4ba1-9a39-e35520b94161", "value": "Wildlife Action"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "49973107-7262-4fa1-a5ce-e524af065e6a", "value": "http://localhost:8000/eb2a5ffe-2242-46d4-83cd-97ebcd3a7d26"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/718f7d84-0598-4d82-ad97-a5ce0cab9a00">
+    <skos:prefLabel xml:lang="en">{"id": "728c0e22-451e-4f62-a3e9-9a1bf9787fd1", "value": "Tidal Action"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "c4dbdc23-122b-4d51-8919-6ac4070b2652", "value": "http://localhost:8000/718f7d84-0598-4d82-ad97-a5ce0cab9a00"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1d1c9f53-2680-491f-a329-6e6d4fc94574">
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <dcterms:identifier xml:lang="en">{"id": "e907542e-5c11-487c-86e6-47b3b29edbd4", "value": "http://localhost:8000/1d1c9f53-2680-491f-a329-6e6d4fc94574"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "beea1706-426f-4606-ad97-95f918d77503", "value": "Volcanic Activity"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2d4d294f-09f2-4c81-ae12-7a68776f246f">
+    <dcterms:identifier xml:lang="en">{"id": "ac011c3d-50af-4f30-ade8-6a37a51562e6", "value": "http://localhost:8000/2d4d294f-09f2-4c81-ae12-7a68776f246f"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+    <skos:prefLabel xml:lang="en">{"id": "9476d607-6c72-4efd-9fe7-3e71f7dd9709", "value": "Livestock Activity"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/66317f27-563d-4771-a053-2c1af276f86c">
+    <dcterms:identifier xml:lang="en">{"id": "b54975c1-4755-40ff-8fce-d7b5f47ee00c", "value": "http://localhost:8000/66317f27-563d-4771-a053-2c1af276f86c"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "4e0d269b-40ed-4b24-b008-673ebef90b5a", "value": "Seismic Activity"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/b29d30d1-d5b2-45b5-92c0-7937b37c6a6d"/>
+  </skos:Concept>
+</rdf:RDF>

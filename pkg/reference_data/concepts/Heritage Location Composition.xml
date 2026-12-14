@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/5f46f2bf-11ff-45b3-a34d-dc3f50a6d7fc">
+    <skos:prefLabel xml:lang="en">{"id": "da05faf4-9d2e-4c90-bfee-4a53c46a1ed6", "value": "Complex Archaeological Site"}</skos:prefLabel>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/a39a0ede-0276-4678-ac89-dedb46b196f1">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5f46f2bf-11ff-45b3-a34d-dc3f50a6d7fc"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bca1c28a-8447-4509-bac4-361b3ab222cb"/>
+        <dcterms:title xml:lang="en">{"id": "079bc07d-3b22-4ea0-9279-67c613eb2edb", "value": "Heritage Location Composition"}</dcterms:title>
+        <dcterms:identifier xml:lang="en">{"id": "bfd800cc-9f0a-4032-b60d-36827b13a319", "value": "http://localhost:8000/a39a0ede-0276-4678-ac89-dedb46b196f1"}</dcterms:identifier>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "d0f62575-edd7-4ecb-99c5-21600d9b5366", "value": "http://localhost:8000/5f46f2bf-11ff-45b3-a34d-dc3f50a6d7fc"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bca1c28a-8447-4509-bac4-361b3ab222cb">
+    <skos:inScheme rdf:resource="http://localhost:8000/a39a0ede-0276-4678-ac89-dedb46b196f1"/>
+    <dcterms:identifier xml:lang="en">{"id": "bee0f43b-377c-4245-bd37-6a1b1a90571f", "value": "http://localhost:8000/bca1c28a-8447-4509-bac4-361b3ab222cb"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "2425ebb5-090a-45b2-bf04-fbc130b0266d", "value": "Archaeological Site"}</skos:prefLabel>
+  </skos:Concept>
+</rdf:RDF>

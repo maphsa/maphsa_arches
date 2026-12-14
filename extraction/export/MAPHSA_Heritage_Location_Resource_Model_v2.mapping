@@ -1,0 +1,349 @@
+{
+    "resource_model_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+    "resource_model_name": "MAPHSA Heritage Location Resource Model v2",
+    "nodes": [
+        {
+            "arches_nodeid": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+            "arches_node_name": "Administrative Division Name",
+            "file_field_name": "Administrative Division Name",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "6bdb1ec9-3a4b-11f1-95fb-581122d0684f",
+            "arches_node_name": "Administrative Division Type",
+            "file_field_name": "Administrative Division Type",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "27b6c142-d977-11ef-8609-581122d0684f",
+            "arches_node_name": "Artefact Category",
+            "file_field_name": "Artefact Category",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "12dcbd25-3c9c-11f1-a278-581122d0684f",
+            "arches_node_name": "Bedrock Geology",
+            "file_field_name": "Bedrock Geology",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "44ef84ff-399b-11f1-9cf1-581122d0684f",
+            "arches_node_name": "Country Name",
+            "file_field_name": "Country Name",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "7854fecf-d975-11ef-af1f-581122d0684f",
+            "arches_node_name": "Cultural Affiliation",
+            "file_field_name": "Cultural Affiliation",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "82348ff8-3c9a-11f1-823b-581122d0684f",
+            "arches_node_name": "Damage",
+            "file_field_name": "Damage",
+            "data_type": "boolean",
+            "export": true
+        },
+        {
+            "arches_nodeid": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+            "arches_node_name": "Dimension",
+            "file_field_name": "Dimension",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "8813659e-3c9c-11f1-87db-581122d0684f",
+            "arches_node_name": "Disturbance Cause",
+            "file_field_name": "Disturbance Cause",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "bb3d2d93-3c9c-11f1-8a40-581122d0684f",
+            "arches_node_name": "Disturbance Effect",
+            "file_field_name": "Disturbance Effect",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+            "arches_node_name": "Drainage Basin Name",
+            "file_field_name": "Drainage Basin Name",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "9463f96b-3a58-11f1-84f1-581122d0684f",
+            "arches_node_name": "Drainage Sub-Basin Name",
+            "file_field_name": "Drainage Sub-Basin Name",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "3d9b8605-d978-11ef-ab17-581122d0684f",
+            "arches_node_name": "Elevation",
+            "file_field_name": "Elevation",
+            "data_type": "number",
+            "export": true
+        },
+        {
+            "arches_nodeid": "bd738c15-d970-11ef-8c45-581122d0684f",
+            "arches_node_name": "Geometry Extent",
+            "file_field_name": "Geometry Extent",
+            "data_type": "geojson-feature-collection",
+            "export": true
+        },
+        {
+            "arches_nodeid": "f8023e2c-d970-11ef-bf2e-581122d0684f",
+            "arches_node_name": "Geometry Extent Certainty",
+            "file_field_name": "Geometry Extent Certainty",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "2e543b5a-d970-11ef-bc88-581122d0684f",
+            "arches_node_name": "Heritage Location Certainty",
+            "file_field_name": "Heritage Location Certainty",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "bd6601fd-e3b7-11ef-8842-581122d0684f",
+            "arches_node_name": "Heritage Location Composition",
+            "file_field_name": "Heritage Location Composition",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "6cfddc40-d973-11ef-be92-581122d0684f",
+            "arches_node_name": "Heritage Location Function",
+            "file_field_name": "Heritage Location Function",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "a1775738-d972-11ef-a458-581122d0684f",
+            "arches_node_name": "Heritage Location General Description",
+            "file_field_name": "Heritage Location General Description",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "843a1170-d96e-11ef-9a7c-581122d0684f",
+            "arches_node_name": "Heritage Location Information Source",
+            "file_field_name": "Heritage Location Information Source",
+            "data_type": "resource-instance-list",
+            "export": true
+        },
+        {
+            "arches_nodeid": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+            "arches_node_name": "Heritage Location Name",
+            "file_field_name": "Heritage Location Name",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "fc7fe38f-d971-11ef-9f7b-581122d0684f",
+            "arches_node_name": "Heritage Location Name Type",
+            "file_field_name": "Heritage Location Name Type",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "c0c6a194-4e03-11f1-9f76-581122d0684f",
+            "arches_node_name": "Heritage Location Provider",
+            "file_field_name": "Heritage Location Provider",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "eeec9821-d96e-11ef-bf44-581122d0684f",
+            "arches_node_name": "Heritage Location Recorder",
+            "file_field_name": "Heritage Location Recorder",
+            "data_type": "resource-instance-list",
+            "export": true
+        },
+        {
+            "arches_nodeid": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+            "arches_node_name": "Heritage Location Type",
+            "file_field_name": "Heritage Location Type",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "c9105845-3a59-11f1-871f-581122d0684f",
+            "arches_node_name": "Heritage Location Type 2",
+            "file_field_name": "Heritage Location Type 2",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "4ffd7ee7-3ca3-11f1-808a-581122d0684f",
+            "arches_node_name": "Land Cover",
+            "file_field_name": "Land Cover",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "78203b93-d978-11ef-a317-581122d0684f",
+            "arches_node_name": "Land Ownership Type",
+            "file_field_name": "Land Ownership Type",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+            "arches_node_name": "Level of Protection",
+            "file_field_name": "Level of Protection",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "9bf32049-3cc1-11f1-9a4d-581122d0684f",
+            "arches_node_name": "MAPHSA Grid Square",
+            "file_field_name": "MAPHSA Grid Square",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "5aa060fc-d975-11ef-9da8-581122d0684f",
+            "arches_node_name": "Measurement Type",
+            "file_field_name": "Measurement Type",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "091bd71c-d975-11ef-ac01-581122d0684f",
+            "arches_node_name": "Measurement Unit",
+            "file_field_name": "Measurement Unit",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "3b8168d8-d975-11ef-8f10-581122d0684f",
+            "arches_node_name": "Measurement Value",
+            "file_field_name": "Measurement Value",
+            "data_type": "number",
+            "export": true
+        },
+        {
+            "arches_nodeid": "ef08579e-b36a-11f1-b4fd-581122d0684f",
+            "arches_node_name": "Orientation",
+            "file_field_name": "Orientation",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "ca958117-d972-11ef-b0be-581122d0684f",
+            "arches_node_name": "Previous Research Activities",
+            "file_field_name": "Previous Research Activities",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "41a2b920-3c9b-11f1-89c2-581122d0684f",
+            "arches_node_name": "Protection from Date",
+            "file_field_name": "Protection from Date",
+            "data_type": "edtf",
+            "export": true
+        },
+        {
+            "arches_nodeid": "76b087b4-3c9b-11f1-bcb4-581122d0684f",
+            "arches_node_name": "Protection to Date",
+            "file_field_name": "Protection to Date",
+            "data_type": "edtf",
+            "export": true
+        },
+        {
+            "arches_nodeid": "369e3b16-d97a-11ef-8d0d-581122d0684f",
+            "arches_node_name": "Radiocarbon Dates",
+            "file_field_name": "Radiocarbon Dates",
+            "data_type": "resource-instance-list",
+            "export": true
+        },
+        {
+            "arches_nodeid": "a4e6f813-3cc8-11f1-bb8b-581122d0684f",
+            "arches_node_name": "Shape",
+            "file_field_name": "Shape",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "55a299a7-3cc9-11f1-a237-581122d0684f",
+            "arches_node_name": "Soil Classification",
+            "file_field_name": "Soil Classification",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "dece7481-d96f-11ef-acc0-581122d0684f",
+            "arches_node_name": "Spatial Coordinates",
+            "file_field_name": "Spatial Coordinates",
+            "data_type": "geojson-feature-collection",
+            "export": true
+        },
+        {
+            "arches_nodeid": "da3ba2f9-3cc9-11f1-a5b9-581122d0684f",
+            "arches_node_name": "Threat Type",
+            "file_field_name": "Threat Type",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "75c21b8b-d977-11ef-bef6-581122d0684f",
+            "arches_node_name": "Topography",
+            "file_field_name": "Topography",
+            "data_type": "concept-list",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "97be8a32-3a79-11f1-ba42-581122d0684f",
+            "arches_node_name": "Waterway Name",
+            "file_field_name": "Waterway Name",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "2e175a2f-3a7a-11f1-acd1-581122d0684f",
+            "arches_node_name": "Waterway Type",
+            "file_field_name": "Waterway Type",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        }
+    ]
+}

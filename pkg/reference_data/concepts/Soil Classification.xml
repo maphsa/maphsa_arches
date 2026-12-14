@@ -1,0 +1,602 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/2d2a8f28-3684-4282-819e-f7a3c8cdb92e">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/38f2739d-6b41-46ee-bf1f-05a7fbfdd6e7"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f3a07ea2-35b0-49e0-96ce-c6a9babd0aed"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/23f17f7f-67e4-40a4-b258-d287c41a34ba"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ea2bfb09-913c-4f4f-b070-e514d094ec0f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3e63f6ac-983b-4389-9704-06ac05d38c72"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d73ff357-e878-4402-a478-9e4319d43a38"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5def480c-b296-4b6e-9a4c-3d5610d89d07"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1b773080-2fe1-4e01-8991-8e54bb97047b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1697adc1-b5f6-45ea-9d1b-97b8fdcd92da"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0bc626b5-37b2-4db3-b8b0-509c00f274d3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b3bbe35e-b989-4ff9-8554-cb275af9e49e"/>
+        <dcterms:title xml:lang="en">{"id": "0fc0454e-e3b9-4621-99ff-c250eae587d3", "value": "Soil Classification"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0806c1c9-1c83-4dd7-8060-9437f132eff1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0d9be3fd-0cf2-4446-bc91-f1343531ff91"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3b374947-fec2-432c-92b1-9640f5f6d443"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8aefb5b8-6c6b-48b7-bc25-25b4e5a62552"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4eb28a1a-9b97-4526-9674-0ab7da8e7256"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/cb2da35e-b1b6-455b-b178-821af4334f89"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9988229f-7a1a-4eb9-9b24-c71418a9ee6d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6eb95bbb-22c5-4eaa-bfb4-233ccc2cedf1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ee86f308-4a18-45bd-a2f4-e5a01e8fb762"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/79e7ca08-772c-4cf6-ba62-de1f8b4bf44b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5dd40f70-93c8-4035-adfe-66d6cdacc3ce"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f38f9a5f-0ec9-47c0-b081-a906f96f6177"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b78dd955-bfa5-49dd-b99a-edbb30f73977"/>
+        <dcterms:identifier xml:lang="en">{"id": "9982901d-496c-4953-b048-9f130ff52b17", "value": "http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a4e79b6c-c94e-4707-87e6-4aff85715220"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2d2a8f28-3684-4282-819e-f7a3c8cdb92e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/65882e8e-469e-419c-b165-db92addc15df"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/982ef197-e260-4e04-866e-3da87e839907"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c23c1ada-77fd-4e6a-be14-cc0248892a27"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b843a9d8-c35a-4082-b2eb-fc872fcb7f80"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/896f288a-ec23-40fd-87f8-abac7e3f70c2"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/23384ed6-82d6-4749-8d19-b711bce66fa5"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6c08ffd6-03e1-47fd-b229-1bcc20c6bf14"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b331b4d4-0da1-426f-a700-9c100ec3f858"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2a55fb5d-653c-4507-8ca8-d107893df188"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3345868e-1e08-4046-90bd-a40fdcbd9c3b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/37927d54-5976-4297-a520-bddb369a1a03"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4889a154-4f9c-48c9-bf61-8ffb72039fdf"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c7b2a4d7-f9cc-474c-82ca-b2d285861e23"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6095e64c-9fb9-45a9-bcac-c55505fa74af"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/97f4185d-92ca-44a8-b51e-f5d629d07379"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/91c1f5ce-f5b6-4c89-8b37-1f9a75e8ea61"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f28a1c4f-8937-4cd4-8b26-9c7b68d8515e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/78d0cd71-d3e0-4c34-835b-6a7c89d41070"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/423ebb3a-45fd-4407-94ef-ff75f8480b04"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d2d98cc5-e9dc-4e64-b056-4de6f5b43baf"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3e0f17d2-29b4-4248-8039-2ec2a7a18a98"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ea7353c3-4c8d-47de-8e4d-082d8b6b8c92"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3d8b6c13-0d11-44a1-8c20-ff71fd55908b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ecf7f0f9-4510-4cb4-ab4e-a470fd322f39"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ac8f7143-9cc1-486a-b87b-07b4a713731b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7d2373fe-720d-40e2-a8b4-0211d1c1b50b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/15e0c37c-755e-4c49-955a-71149974fa5d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c27ea8db-bd13-4906-96a4-6ce8581b7d1a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/aa6d39b7-2c7d-4d7d-8282-a366f38dc98f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7a494aff-dd1b-471a-84e7-8ff8ebbf27ac"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8833f3f3-3c40-4477-9c88-3aa05f860e00"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f00c8231-9b91-43fc-9162-54c0cf57e94b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3718d9ac-4558-4c17-bf43-91a445f3ffef"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c4d35f67-6f08-452b-9607-eae1f820b8b8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/130490c0-e149-43c7-806f-5d5eb2576aca"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/dd7b47b8-acf1-42e2-9739-58f8fd5d4315"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6bd80a32-3b09-4dd0-bfb0-fb116e2dac5a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6097a536-172f-4286-b0f3-1b0523f8b316"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d3146b7b-9edc-4311-9965-a5923e1c2228"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/851ff293-4bb8-45c9-ae51-36c2901a5ba8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/af823d4e-7239-4d33-823c-bee07a6440d6"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d090c857-c5c0-4be3-9ff6-5cb45b92aceb"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/360f61ba-d737-4e4e-a019-49b5d0802377"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b3778937-2840-4192-bbd3-3a0c56f04ca4"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8f0d46d2-405e-449c-856b-358a4d8536a7"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/391f2c06-48f1-4c45-b779-830d5f835e1d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0252639c-ebda-4496-9f13-f8f569ee7181"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4ab2733e-6976-4fb2-a84c-24af55fe1b57"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bfe2ebe9-0304-453e-8a0b-f6819193c88f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/26479a70-a13f-44cf-b4d3-a305538b75f2"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/479ca12d-5578-4a86-a1b7-25329f6bf2d8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d5bbceea-debe-4881-a095-199824dc63d0"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a2b8313f-ecc4-438c-869e-99bcd995aa12"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/655551f9-5a9c-4f8f-966c-3a4d34c25258"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4b9ee041-6825-4c88-9f60-7f20e7bae263"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/070e8a9a-5ce2-4cbb-9660-99b647ac0b1c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9561c98f-edb1-44a6-9a36-7c1fab1a5217"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6b83bcc9-5aab-4849-8e27-26c7d10579cd"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b81dd66e-ad5b-4791-b2e6-ba9f6cff77f2"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/046cef20-cf0b-4be9-a104-b7fd544b4467"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e058a7b9-ab08-4396-98f8-db383f43a427"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4cdfb135-84a7-45e6-8b71-9bac42133eae"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/580266f7-3ab0-4894-aa8a-16a966db041a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f3dac45c-b5e1-4318-b40b-69facfb0d4d7"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bff0a610-7933-4693-b019-982a38abbef7"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e5262854-365d-4a4c-b64b-d680d4f791e0"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e6fbb2a3-0c0e-44a4-acc1-2ac1f8ab507a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d8462aa0-a525-40c2-8978-07d8734f2175"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e4389117-270d-4d7e-b0c6-9bca3c63e36a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/25e560d5-2b5d-4749-b26e-ccf8e60c4109"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5395eb82-023f-44b3-9216-fb7f9eb184f1"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0168b98e-a942-43f8-a4d1-d6250ac91f5c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6917ebda-5313-45ee-817d-4dde8c695dfa"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">{"id": "3aeab58f-d19d-40b2-9687-1f146bfcdd44", "value": "Calcic Gleysols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "1f5f0b71-0aa6-4ee3-9c0b-03b7980ebb84", "value": "http://localhost:8000/2d2a8f28-3684-4282-819e-f7a3c8cdb92e"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/37927d54-5976-4297-a520-bddb369a1a03">
+    <skos:prefLabel xml:lang="en">{"id": "36ec6cb1-2f73-49de-a0bc-e184114a2aab", "value": "Gleyic Solonchaks"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "a99113fc-b385-4fa6-b3a1-be512c1f5719", "value": "http://localhost:8000/37927d54-5976-4297-a520-bddb369a1a03"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/423ebb3a-45fd-4407-94ef-ff75f8480b04">
+    <skos:prefLabel xml:lang="en">{"id": "5c352739-d3ef-4c4d-a474-d44583e4ffcd", "value": "Sulfidic Gleysols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "e759c686-07b7-45bd-a80b-677476353cd0", "value": "http://localhost:8000/423ebb3a-45fd-4407-94ef-ff75f8480b04"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3718d9ac-4558-4c17-bf43-91a445f3ffef">
+    <dcterms:identifier xml:lang="en">{"id": "be07d1d0-0c5c-4adf-aa07-56cf5183678a", "value": "http://localhost:8000/3718d9ac-4558-4c17-bf43-91a445f3ffef"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "b1b23ec2-240c-45ac-b6a4-b15242078d68", "value": "Calcaric Cambisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e6fbb2a3-0c0e-44a4-acc1-2ac1f8ab507a">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "936d9a36-3ece-4fa9-8925-de799a78e396", "value": "Haplic Vertisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "15213d72-2a80-43d3-bebb-17510fbcfec5", "value": "http://localhost:8000/e6fbb2a3-0c0e-44a4-acc1-2ac1f8ab507a"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8833f3f3-3c40-4477-9c88-3aa05f860e00">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "5d9af3d5-8ffe-40d0-a174-6531d27f4099", "value": "http://localhost:8000/8833f3f3-3c40-4477-9c88-3aa05f860e00"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "21adad1c-270a-44c4-bc7b-4b002af25741", "value": "Claric Arenosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8f0d46d2-405e-449c-856b-358a4d8536a7">
+    <skos:prefLabel xml:lang="en">{"id": "ace0a3c6-e172-4498-90d0-1e77d53cc63d", "value": "Lithic Leptosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "9d3295a7-0aae-4d6f-a812-26affebe18ed", "value": "http://localhost:8000/8f0d46d2-405e-449c-856b-358a4d8536a7"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c7b2a4d7-f9cc-474c-82ca-b2d285861e23">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "0700d0cb-1406-47d2-8276-931ce0a6bf1e", "value": "http://localhost:8000/c7b2a4d7-f9cc-474c-82ca-b2d285861e23"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e3fd1376-b131-4be2-9905-f13529d5d70b", "value": "Ferralic Cambisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/25e560d5-2b5d-4749-b26e-ccf8e60c4109">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "05fe8ce1-70f1-4f42-a263-8de9082cf9d9", "value": "http://localhost:8000/25e560d5-2b5d-4749-b26e-ccf8e60c4109"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "594e5189-bcc3-4135-9147-b587253addce", "value": "Arenic Gleysols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/cb2da35e-b1b6-455b-b178-821af4334f89">
+    <dcterms:identifier xml:lang="en">{"id": "3b55f0f1-434f-441e-9b87-f324b22ec69e", "value": "http://localhost:8000/cb2da35e-b1b6-455b-b178-821af4334f89"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "cba7f241-055b-49a2-bafa-ea53bc2a831e", "value": "Humic Plinthosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0252639c-ebda-4496-9f13-f8f569ee7181">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "0f26cb10-6e15-4c42-bf29-d23a5a94f2dd", "value": "Haplic Chernozems"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "c522d63b-6595-43f3-8b67-ec9958e76b08", "value": "http://localhost:8000/0252639c-ebda-4496-9f13-f8f569ee7181"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/070e8a9a-5ce2-4cbb-9660-99b647ac0b1c">
+    <skos:prefLabel xml:lang="en">{"id": "279c729e-ac61-4dd5-9476-44b5bc2135a4", "value": "Mollic Leptosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "ffdcdfcd-6771-4cfc-bc92-b621c20065d2", "value": "http://localhost:8000/070e8a9a-5ce2-4cbb-9660-99b647ac0b1c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9561c98f-edb1-44a6-9a36-7c1fab1a5217">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "cebfaac5-ce36-4e99-ab36-6e0c5ae87b92", "value": "http://localhost:8000/9561c98f-edb1-44a6-9a36-7c1fab1a5217"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "880c86a6-c953-4f52-afa5-77716b4ae31c", "value": "Arenosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/26479a70-a13f-44cf-b4d3-a305538b75f2">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "ac699459-20e2-4c1b-a55a-dcd204d0cb67", "value": "Eutric Planosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "483f0172-18d7-4bfa-97c4-328511211be6", "value": "http://localhost:8000/26479a70-a13f-44cf-b4d3-a305538b75f2"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/360f61ba-d737-4e4e-a019-49b5d0802377">
+    <skos:prefLabel xml:lang="en">{"id": "0653a56f-c8f3-4f4b-94d2-3ab187736173", "value": "Technosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "080f0005-87a8-4e4e-ac3c-00c4db4184d5", "value": "http://localhost:8000/360f61ba-d737-4e4e-a019-49b5d0802377"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f00c8231-9b91-43fc-9162-54c0cf57e94b">
+    <skos:prefLabel xml:lang="en">{"id": "43a88d01-465a-4a44-9243-816d46c57790", "value": "Calcic Vertisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "eb7dd088-4c0c-4cb8-aa35-2960f361dadf", "value": "http://localhost:8000/f00c8231-9b91-43fc-9162-54c0cf57e94b"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d2d98cc5-e9dc-4e64-b056-4de6f5b43baf">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "b6fcb29e-e75e-41ec-b797-f70cce7a164b", "value": "Eutric Plinthosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "cb561e39-0084-4f7b-bd8b-a362a50203cf", "value": "http://localhost:8000/d2d98cc5-e9dc-4e64-b056-4de6f5b43baf"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5def480c-b296-4b6e-9a4c-3d5610d89d07">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "e2ff58d5-095d-44bb-981a-69f1fab964d5", "value": "http://localhost:8000/5def480c-b296-4b6e-9a4c-3d5610d89d07"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "782d6011-7269-4436-ace0-c7dea5f4a410", "value": "Carbic Podzols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2a55fb5d-653c-4507-8ca8-d107893df188">
+    <dcterms:identifier xml:lang="en">{"id": "d5d4fad1-4b56-4df1-bc44-228330014ebb", "value": "http://localhost:8000/2a55fb5d-653c-4507-8ca8-d107893df188"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "49a92871-745e-4a13-a0e2-22aae5d681a7", "value": "Vertic Cambisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6bd80a32-3b09-4dd0-bfb0-fb116e2dac5a">
+    <skos:prefLabel xml:lang="en">{"id": "a9a3f0f2-d90b-4136-a1ef-445979f48b82", "value": "Dystric Cambisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "eb31b126-2b32-41b8-b854-74f3508b4b56", "value": "http://localhost:8000/6bd80a32-3b09-4dd0-bfb0-fb116e2dac5a"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/38f2739d-6b41-46ee-bf1f-05a7fbfdd6e7">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "bbd6376b-609e-4096-8f23-cd4b019fc5c7", "value": "http://localhost:8000/38f2739d-6b41-46ee-bf1f-05a7fbfdd6e7"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "066d6e83-5a5b-4962-8a76-b7c9d24de85d", "value": "Vertic Luvisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ee86f308-4a18-45bd-a2f4-e5a01e8fb762">
+    <dcterms:identifier xml:lang="en">{"id": "4ec3318e-7994-4046-a78e-07e4507efcee", "value": "http://localhost:8000/ee86f308-4a18-45bd-a2f4-e5a01e8fb762"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "6fd0c170-70fb-44b2-be6b-c1f528546e3e", "value": "Gleyic Acrisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3e0f17d2-29b4-4248-8039-2ec2a7a18a98">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "a1462efb-270b-43bd-bc6f-5285bddc84df", "value": "http://localhost:8000/3e0f17d2-29b4-4248-8039-2ec2a7a18a98"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "0d7d6fd9-da8a-480b-bc99-aea5cfc0bfab", "value": "Albic Plinthosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5dd40f70-93c8-4035-adfe-66d6cdacc3ce">
+    <dcterms:identifier xml:lang="en">{"id": "ae0b1eb0-9bdc-4c03-9eec-93e8b59e65b9", "value": "http://localhost:8000/5dd40f70-93c8-4035-adfe-66d6cdacc3ce"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "89e87ef1-e3f7-4a02-8b76-bb7bef0aab9a", "value": "Haplic Acrisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bff0a610-7933-4693-b019-982a38abbef7">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "a88f70b0-4092-47aa-acc9-4f7a9334bf8f", "value": "Cambic Umbrisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "2dd1aaf7-8fd2-4fb8-867c-55d2d7a27ab2", "value": "http://localhost:8000/bff0a610-7933-4693-b019-982a38abbef7"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b81dd66e-ad5b-4791-b2e6-ba9f6cff77f2">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "eeee5572-d500-4189-82c0-af6d8892a80a", "value": "http://localhost:8000/b81dd66e-ad5b-4791-b2e6-ba9f6cff77f2"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "40b9930f-8717-463e-9565-90b71bffdcd6", "value": "Eutric Fluvisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1b773080-2fe1-4e01-8991-8e54bb97047b">
+    <skos:prefLabel xml:lang="en">{"id": "c6bb436c-de3e-445d-9dc7-b79492fec1b5", "value": "Mollic Gleysols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "0cd51a0d-cdc0-4471-a574-5b8630cb3332", "value": "http://localhost:8000/1b773080-2fe1-4e01-8991-8e54bb97047b"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e5262854-365d-4a4c-b64b-d680d4f791e0">
+    <skos:prefLabel xml:lang="en">{"id": "57864dc4-37a2-41e4-9db1-0ce96fcd2cbc", "value": "Mollic Andosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "4a211a04-1e6e-4103-bf73-6e4fd8432bdf", "value": "http://localhost:8000/e5262854-365d-4a4c-b64b-d680d4f791e0"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6c08ffd6-03e1-47fd-b229-1bcc20c6bf14">
+    <dcterms:identifier xml:lang="en">{"id": "a8cdab0f-9dd2-4184-9ea8-fbcc95be6ab3", "value": "http://localhost:8000/6c08ffd6-03e1-47fd-b229-1bcc20c6bf14"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "f3ac324e-b699-41d5-80e3-25d01a1059bf", "value": "Haplic Solonetz"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b843a9d8-c35a-4082-b2eb-fc872fcb7f80">
+    <dcterms:identifier xml:lang="en">{"id": "25f2c7ad-cd62-43d8-8939-571801b66a1e", "value": "http://localhost:8000/b843a9d8-c35a-4082-b2eb-fc872fcb7f80"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "0b7fd07e-6f4f-4c46-a48c-30179c67d764", "value": "Haplic Umbrisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/78d0cd71-d3e0-4c34-835b-6a7c89d41070">
+    <dcterms:identifier xml:lang="en">{"id": "5e02c816-b47c-45cd-87c3-1960fcf73c9a", "value": "http://localhost:8000/78d0cd71-d3e0-4c34-835b-6a7c89d41070"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "b1f7c48a-c7f8-446f-bd03-b814247f660e", "value": "Haplic Solonchaks"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6eb95bbb-22c5-4eaa-bfb4-233ccc2cedf1">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "1a649bf7-0335-4c07-9b82-2e4125aacb82", "value": "Petric Calcisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "2b865f51-c501-4d88-b5f4-3fa29e3e0b24", "value": "http://localhost:8000/6eb95bbb-22c5-4eaa-bfb4-233ccc2cedf1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4b9ee041-6825-4c88-9f60-7f20e7bae263">
+    <skos:prefLabel xml:lang="en">{"id": "1ad8fe46-fa44-473c-9582-374829bb3af6", "value": "Ferric Acrisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "c9726b57-66ee-404c-aca5-4967d9715922", "value": "http://localhost:8000/4b9ee041-6825-4c88-9f60-7f20e7bae263"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5395eb82-023f-44b3-9216-fb7f9eb184f1">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "f39f0eab-bd93-496e-bd93-33832977a187", "value": "Eutric Gleysols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "1eca9fdb-7a06-4817-8ee2-7a94b698202f", "value": "http://localhost:8000/5395eb82-023f-44b3-9216-fb7f9eb184f1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ecf7f0f9-4510-4cb4-ab4e-a470fd322f39">
+    <skos:prefLabel xml:lang="en">{"id": "2acd9d8f-fe20-439b-bb12-c4c27fb82850", "value": "Haplic Gypsisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "93d91492-c709-4458-b991-45af5f559be0", "value": "http://localhost:8000/ecf7f0f9-4510-4cb4-ab4e-a470fd322f39"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d090c857-c5c0-4be3-9ff6-5cb45b92aceb">
+    <dcterms:identifier xml:lang="en">{"id": "ab98e968-f155-499e-a757-b89cf91c93d6", "value": "http://localhost:8000/d090c857-c5c0-4be3-9ff6-5cb45b92aceb"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "995c4fb6-a60a-4a19-84c7-fc5fc80fd829", "value": "Haplic Phaeozems"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6095e64c-9fb9-45a9-bcac-c55505fa74af">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "a8594ebf-4967-4418-87f2-661586d14212", "value": "Eutric Cambisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "d7e43aab-2a2d-4421-9799-fafa06401752", "value": "http://localhost:8000/6095e64c-9fb9-45a9-bcac-c55505fa74af"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4eb28a1a-9b97-4526-9674-0ab7da8e7256">
+    <dcterms:identifier xml:lang="en">{"id": "93694bd7-5ccb-4e72-bb23-064a1d108934", "value": "http://localhost:8000/4eb28a1a-9b97-4526-9674-0ab7da8e7256"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "5d788def-186a-41b5-8ef9-21fa994c3338", "value": "Albic Luvisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f3dac45c-b5e1-4318-b40b-69facfb0d4d7">
+    <skos:prefLabel xml:lang="en">{"id": "8a945529-0d21-4d41-8408-eedba315ac48", "value": "Calcic Solonetz"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "f723a29a-f5f8-4153-bf73-a3c0232ad97b", "value": "http://localhost:8000/f3dac45c-b5e1-4318-b40b-69facfb0d4d7"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/580266f7-3ab0-4894-aa8a-16a966db041a">
+    <skos:prefLabel xml:lang="en">{"id": "dd703e50-3ec6-4abd-ae12-25b325e7c86b", "value": "Geric Ferralsols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "ee51b63c-47cb-4970-91c1-545a0b18b5f9", "value": "http://localhost:8000/580266f7-3ab0-4894-aa8a-16a966db041a"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/896f288a-ec23-40fd-87f8-abac7e3f70c2">
+    <skos:prefLabel xml:lang="en">{"id": "3d61f26a-b2b5-4d90-97cc-d8f3066d3859", "value": "Umbric Leptosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "be97b0fc-677c-49e7-8f0f-c9f883dafe4a", "value": "http://localhost:8000/896f288a-ec23-40fd-87f8-abac7e3f70c2"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b78dd955-bfa5-49dd-b99a-edbb30f73977">
+    <dcterms:identifier xml:lang="en">{"id": "c0c2801a-b293-4123-ad94-9b57034eaad1", "value": "http://localhost:8000/b78dd955-bfa5-49dd-b99a-edbb30f73977"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "bb7eaee8-539e-45af-96ef-61746e6827e8", "value": "Fibric Histosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ac8f7143-9cc1-486a-b87b-07b4a713731b">
+    <dcterms:identifier xml:lang="en">{"id": "dcd50236-e32f-41e1-9b7a-8a27b143663d", "value": "http://localhost:8000/ac8f7143-9cc1-486a-b87b-07b4a713731b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "a53e757e-add4-48a4-ac9d-d45a3742dc1d", "value": "Umbric Andosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1697adc1-b5f6-45ea-9d1b-97b8fdcd92da">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "514a8df0-cfe8-4b6a-9c12-8372918c6899", "value": "Acric Umbrisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "bb60cc8d-3972-4bf8-af1c-bb6aeff66f56", "value": "http://localhost:8000/1697adc1-b5f6-45ea-9d1b-97b8fdcd92da"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/79e7ca08-772c-4cf6-ba62-de1f8b4bf44b">
+    <dcterms:identifier xml:lang="en">{"id": "670f45b8-32b3-4f91-8d5d-de245f0bba83", "value": "http://localhost:8000/79e7ca08-772c-4cf6-ba62-de1f8b4bf44b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "adde95e7-d039-47a7-b7d4-c25a02d387d5", "value": "Calcaric Fluvisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7d2373fe-720d-40e2-a8b4-0211d1c1b50b">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "792b51be-09da-4398-bd4e-b608bcd1f3d9", "value": "http://localhost:8000/7d2373fe-720d-40e2-a8b4-0211d1c1b50b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "13ebd773-6883-4e1b-8147-e670900cffd5", "value": "Ferric Alisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0d9be3fd-0cf2-4446-bc91-f1343531ff91">
+    <dcterms:identifier xml:lang="en">{"id": "777fab07-99f0-49e1-b347-f4f7873e60a9", "value": "http://localhost:8000/0d9be3fd-0cf2-4446-bc91-f1343531ff91"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "11564367-8ebf-4225-84fb-3e33a1f4d809", "value": "Sideralic Arenosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4ab2733e-6976-4fb2-a84c-24af55fe1b57">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "c40a23b6-383f-463b-8328-bdabc403eb7a", "value": "http://localhost:8000/4ab2733e-6976-4fb2-a84c-24af55fe1b57"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "d3b889d9-a142-4e3a-90f9-ef70f6ce95ba", "value": "Sodic Solonchaks"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b331b4d4-0da1-426f-a700-9c100ec3f858">
+    <dcterms:identifier xml:lang="en">{"id": "7a1563e7-fe0a-482b-8851-b538965b718c", "value": "http://localhost:8000/b331b4d4-0da1-426f-a700-9c100ec3f858"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "10e79355-1c79-47e0-8a68-03b61e906f0c", "value": "Vitric Andosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/851ff293-4bb8-45c9-ae51-36c2901a5ba8">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "67e4c784-69f3-4c81-9d52-dfacffd7353d", "value": "Open Water"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "503a1f32-c5df-45b6-b3b5-771232cb7564", "value": "http://localhost:8000/851ff293-4bb8-45c9-ae51-36c2901a5ba8"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/15e0c37c-755e-4c49-955a-71149974fa5d">
+    <dcterms:identifier xml:lang="en">{"id": "0d398d5e-df90-4738-93ba-693a0f83daaa", "value": "http://localhost:8000/15e0c37c-755e-4c49-955a-71149974fa5d"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "7119f42e-8f07-4980-8279-c794b4370d2b", "value": "Luvic Stagnosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/23f17f7f-67e4-40a4-b258-d287c41a34ba">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "0d7fc545-acf9-4fb1-8279-79f2eeeaa4a2", "value": "http://localhost:8000/23f17f7f-67e4-40a4-b258-d287c41a34ba"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "26c94abd-ec2a-47e4-bebc-769cb3a48c00", "value": "Haplic Ferrasols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/391f2c06-48f1-4c45-b779-830d5f835e1d">
+    <dcterms:identifier xml:lang="en">{"id": "afd7ea57-75bf-4e99-b748-1562abf00d73", "value": "http://localhost:8000/391f2c06-48f1-4c45-b779-830d5f835e1d"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "18bc3bd0-09fc-4de9-b65c-9baaf7fc490b", "value": "Luvic Phaeozems"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f38f9a5f-0ec9-47c0-b081-a906f96f6177">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "78258db2-c1e6-478c-897d-a75d7e18d95d", "value": "http://localhost:8000/f38f9a5f-0ec9-47c0-b081-a906f96f6177"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "1a101c14-0df6-495c-8b02-75819f34df58", "value": "Alic Umbrisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8aefb5b8-6c6b-48b7-bc25-25b4e5a62552">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "6a008072-229f-4c2e-8e56-1c683d4810f9", "value": "http://localhost:8000/8aefb5b8-6c6b-48b7-bc25-25b4e5a62552"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "c8066ddd-1680-4785-884a-e64d2b058b63", "value": "Gypsic Solonchaks"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ea7353c3-4c8d-47de-8e4d-082d8b6b8c92">
+    <skos:prefLabel xml:lang="en">{"id": "f140d7d4-a4b7-4522-8ee7-6693630daf18", "value": "Brunic Arenosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "69721083-e720-4197-8789-b35ffdc37553", "value": "http://localhost:8000/ea7353c3-4c8d-47de-8e4d-082d8b6b8c92"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/97f4185d-92ca-44a8-b51e-f5d629d07379">
+    <dcterms:identifier xml:lang="en">{"id": "ae7616f8-ccc0-442d-ab19-d555a5d156e1", "value": "http://localhost:8000/97f4185d-92ca-44a8-b51e-f5d629d07379"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "4aea37f5-da62-44d9-98b1-90e611177470", "value": "Ferric Luvisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b3778937-2840-4192-bbd3-3a0c56f04ca4">
+    <skos:prefLabel xml:lang="en">{"id": "97e8dda1-edc4-4612-8ffb-290f72b47afe", "value": "Rhodic Ferrasols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "f8986104-dc87-43dd-922c-8bd3470e41f4", "value": "http://localhost:8000/b3778937-2840-4192-bbd3-3a0c56f04ca4"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d5bbceea-debe-4881-a095-199824dc63d0">
+    <dcterms:identifier xml:lang="en">{"id": "82d3aa65-6f1c-4545-96db-b51b0628b4a0", "value": "http://localhost:8000/d5bbceea-debe-4881-a095-199824dc63d0"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e29912b6-53b3-49c2-be31-67a931f3fdeb", "value": "Fluvic Solonchaks"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0806c1c9-1c83-4dd7-8060-9437f132eff1">
+    <skos:prefLabel xml:lang="en">{"id": "2e124172-922a-419b-9f29-2a08f2f03805", "value": "Mollic Planosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "d84fa512-ff9f-4ec4-a577-95b5962bc9d0", "value": "http://localhost:8000/0806c1c9-1c83-4dd7-8060-9437f132eff1"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bfe2ebe9-0304-453e-8a0b-f6819193c88f">
+    <dcterms:identifier xml:lang="en">{"id": "cdb23796-bcfc-4068-a2f0-f677196c81cf", "value": "http://localhost:8000/bfe2ebe9-0304-453e-8a0b-f6819193c88f"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "89425b67-6cc5-4ffb-9295-b1332a2af88b", "value": "Chromic Luvisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c27ea8db-bd13-4906-96a4-6ce8581b7d1a">
+    <dcterms:identifier xml:lang="en">{"id": "174b0180-2937-4baa-94f8-c7dbd3e273ca", "value": "http://localhost:8000/c27ea8db-bd13-4906-96a4-6ce8581b7d1a"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "d4cc5a94-7903-47d6-9310-49a45e581211", "value": "Dystric Regosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d3146b7b-9edc-4311-9965-a5923e1c2228">
+    <dcterms:identifier xml:lang="en">{"id": "24016a26-c031-4eef-8990-918a4d0b1e71", "value": "http://localhost:8000/d3146b7b-9edc-4311-9965-a5923e1c2228"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "22106032-8cb5-4f0c-babf-c8f064bd875c", "value": "Haplic Plinthosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a4e79b6c-c94e-4707-87e6-4aff85715220">
+    <skos:prefLabel xml:lang="en">{"id": "a2911c06-b5cf-42b4-962c-8662b00192a9", "value": "Chromic Cambisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "703a43e1-741d-4ae0-bdfb-eec1ff5533f4", "value": "http://localhost:8000/a4e79b6c-c94e-4707-87e6-4aff85715220"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3e63f6ac-983b-4389-9704-06ac05d38c72">
+    <skos:prefLabel xml:lang="en">{"id": "838bcd60-d674-4da6-913c-7adb25ca6794", "value": "Mollic Solonetz"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "b3097e41-5018-46f8-9706-703203dc849e", "value": "http://localhost:8000/3e63f6ac-983b-4389-9704-06ac05d38c72"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6b83bcc9-5aab-4849-8e27-26c7d10579cd">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "6e81505d-f4c5-4d2c-b46c-4a713b88086a", "value": "http://localhost:8000/6b83bcc9-5aab-4849-8e27-26c7d10579cd"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "d32f08ec-9f00-488e-b3dc-08e52a68738c", "value": "Protoargic Arenosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a2b8313f-ecc4-438c-869e-99bcd995aa12">
+    <skos:prefLabel xml:lang="en">{"id": "a4d3ae74-605b-4c13-be19-783ea5cb3bc1", "value": "Luvic Calcisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "37e35959-a11c-41c5-9b16-3187abfe0df3", "value": "http://localhost:8000/a2b8313f-ecc4-438c-869e-99bcd995aa12"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3b374947-fec2-432c-92b1-9640f5f6d443">
+    <skos:prefLabel xml:lang="en">{"id": "7b05340c-17c6-434e-ac04-78b89b8efa51", "value": "Ferric Lixisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "d0a34174-0189-48b5-91db-64e32e212da5", "value": "http://localhost:8000/3b374947-fec2-432c-92b1-9640f5f6d443"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/982ef197-e260-4e04-866e-3da87e839907">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "4c19b792-cbe9-4502-86a4-201b64eb8b1c", "value": "Haplic Alisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "f8afb7d3-fd60-48e8-b367-d76829cdd2ca", "value": "http://localhost:8000/982ef197-e260-4e04-866e-3da87e839907"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e4389117-270d-4d7e-b0c6-9bca3c63e36a">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "9a010d42-f7fc-4b80-a8d5-5f7ff3e3a307", "value": "http://localhost:8000/e4389117-270d-4d7e-b0c6-9bca3c63e36a"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "64a3e7f7-2097-4546-b167-1ca61456a2d9", "value": "Dystric Gleysols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/91c1f5ce-f5b6-4c89-8b37-1f9a75e8ea61">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "0234c7a5-e07c-4480-8b55-06fa17596ac3", "value": "Haplic Lixisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "29b12b26-a21f-4468-8bca-70c4e731976e", "value": "http://localhost:8000/91c1f5ce-f5b6-4c89-8b37-1f9a75e8ea61"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/23384ed6-82d6-4749-8d19-b711bce66fa5">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "f4513877-276c-4de2-92c0-86c53e97473a", "value": "http://localhost:8000/23384ed6-82d6-4749-8d19-b711bce66fa5"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "96948ba8-7988-4f19-a4d1-9c953d1f0140", "value": "Rendzic Leptosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d8462aa0-a525-40c2-8978-07d8734f2175">
+    <dcterms:identifier xml:lang="en">{"id": "887770d2-45ff-4ed3-9817-f02888b857c3", "value": "http://localhost:8000/d8462aa0-a525-40c2-8978-07d8734f2175"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "df8cd42e-32e3-408b-bb4e-c4e614f8d854", "value": "Xanthic Ferrasols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ea2bfb09-913c-4f4f-b070-e514d094ec0f">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "967e0d45-f51b-4e5d-b52c-564f5f0e07bf", "value": "Calcaric Regosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "58b24c2f-99bf-4932-af28-7744d9d4232f", "value": "http://localhost:8000/ea2bfb09-913c-4f4f-b070-e514d094ec0f"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/aa6d39b7-2c7d-4d7d-8282-a366f38dc98f">
+    <dcterms:identifier xml:lang="en">{"id": "945bd0d7-c2d8-4d74-9e36-00be9889e05d", "value": "http://localhost:8000/aa6d39b7-2c7d-4d7d-8282-a366f38dc98f"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "2e6cade4-5bc1-4b8b-824a-bbc645ebfe84", "value": "Sapric Histosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/130490c0-e149-43c7-806f-5d5eb2576aca">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "50256d7a-c718-489e-8ec6-313643b5bf42", "value": "Eutric Regosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "e63f1b19-bba1-4fbf-9646-12101bdd3180", "value": "http://localhost:8000/130490c0-e149-43c7-806f-5d5eb2576aca"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f3a07ea2-35b0-49e0-96ce-c6a9babd0aed">
+    <skos:prefLabel xml:lang="en">{"id": "9f5f009f-0c53-42e8-8743-174eac80a58b", "value": "Andosols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "5efb05cc-e88b-4a76-a31d-33502e710da3", "value": "http://localhost:8000/f3a07ea2-35b0-49e0-96ce-c6a9babd0aed"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b3bbe35e-b989-4ff9-8554-cb275af9e49e">
+    <dcterms:identifier xml:lang="en">{"id": "d95c956e-97ef-47b4-99c4-0d143f4cfe54", "value": "http://localhost:8000/b3bbe35e-b989-4ff9-8554-cb275af9e49e"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "8b4c80f4-66c6-4954-a15a-2ed125e21003", "value": "Thionic Gleysols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7a494aff-dd1b-471a-84e7-8ff8ebbf27ac">
+    <dcterms:identifier xml:lang="en">{"id": "5013cec1-c1e3-4b52-b40d-5bfda86f3be4", "value": "http://localhost:8000/7a494aff-dd1b-471a-84e7-8ff8ebbf27ac"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "665bf14d-5f2a-47e6-96ea-672457816026", "value": "Haplic Calcisols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0168b98e-a942-43f8-a4d1-d6250ac91f5c">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "0124a551-ebba-4323-b4ef-8cbee93d0b0c", "value": "Glacier"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "fab0e342-095a-4219-af66-293899699b5c", "value": "http://localhost:8000/0168b98e-a942-43f8-a4d1-d6250ac91f5c"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0bc626b5-37b2-4db3-b8b0-509c00f274d3">
+    <dcterms:identifier xml:lang="en">{"id": "5685cc13-e04a-4195-bf03-5f085cf61396", "value": "http://localhost:8000/0bc626b5-37b2-4db3-b8b0-509c00f274d3"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "95295dbf-4037-4514-92ab-e9efd78e04da", "value": "Dystric Plinthosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6917ebda-5313-45ee-817d-4dde8c695dfa">
+    <skos:prefLabel xml:lang="en">{"id": "2e51873e-2d74-4462-a1cc-6ef8a788e914", "value": "Rhodic Nitisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "7beed776-33b2-4fe7-87b0-7822ee76f77d", "value": "http://localhost:8000/6917ebda-5313-45ee-817d-4dde8c695dfa"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d73ff357-e878-4402-a478-9e4319d43a38">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "b6ced041-f2d5-4ca4-b090-d8900480355f", "value": "Haplic Kastanozems"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "0e674b5e-ba6c-42b7-8021-06294fc2e054", "value": "http://localhost:8000/d73ff357-e878-4402-a478-9e4319d43a38"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9988229f-7a1a-4eb9-9b24-c71418a9ee6d">
+    <dcterms:identifier xml:lang="en">{"id": "eb0c4e3c-2f1a-4d98-949a-738b9e579b4f", "value": "http://localhost:8000/9988229f-7a1a-4eb9-9b24-c71418a9ee6d"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "17ba217c-b3ee-4eed-a7f4-0d557ff0f07b", "value": "Calcic Luvisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6097a536-172f-4286-b0f3-1b0523f8b316">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "8e74a3d3-f854-4f17-907a-0ca07d619d27", "value": "http://localhost:8000/6097a536-172f-4286-b0f3-1b0523f8b316"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "3d0dbeef-2517-47c6-8d25-494c1bf7c6b3", "value": "Dystric Leptosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/046cef20-cf0b-4be9-a104-b7fd544b4467">
+    <dcterms:identifier xml:lang="en">{"id": "bdd5fc4c-cdc3-4068-aeb9-47b7388ad640", "value": "http://localhost:8000/046cef20-cf0b-4be9-a104-b7fd544b4467"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "3fc921de-6149-4355-8d95-1eedb891157c", "value": "Nitisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/65882e8e-469e-419c-b165-db92addc15df">
+    <skos:prefLabel xml:lang="en">{"id": "a1404964-af6b-49aa-9495-fea797b10a17", "value": "Haplic Luvisols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "ebc86438-4c18-49f0-a3b7-d3db9fad4f1f", "value": "http://localhost:8000/65882e8e-469e-419c-b165-db92addc15df"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c23c1ada-77fd-4e6a-be14-cc0248892a27">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "8d92999b-b8fd-4c6b-9057-885df9b61fc1", "value": "http://localhost:8000/c23c1ada-77fd-4e6a-be14-cc0248892a27"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "2312182f-d939-4ea1-8158-53933e082c5d", "value": "Calcaric Arenosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3d8b6c13-0d11-44a1-8c20-ff71fd55908b">
+    <dcterms:identifier xml:lang="en">{"id": "d85cdbae-11d6-445a-9253-ca8d76e84e6f", "value": "http://localhost:8000/3d8b6c13-0d11-44a1-8c20-ff71fd55908b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "ea4dce7f-5d66-45a8-978b-aeabcb2289bf", "value": "Gleyic Phaeozems"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3345868e-1e08-4046-90bd-a40fdcbd9c3b">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "43289a81-76e9-417c-9cf8-7cea355b5315", "value": "http://localhost:8000/3345868e-1e08-4046-90bd-a40fdcbd9c3b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "dea5cdcf-5744-4190-a6b7-b7f58f021f74", "value": "Eutric Leptosols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/af823d4e-7239-4d33-823c-bee07a6440d6">
+    <dcterms:identifier xml:lang="en">{"id": "f3e3f7e1-cd80-42ac-a6e9-b4219b8a0aec", "value": "http://localhost:8000/af823d4e-7239-4d33-823c-bee07a6440d6"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "dfdd991c-014e-4c97-a0ad-ddbe4d16e6a1", "value": "Albic Podzols"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e058a7b9-ab08-4396-98f8-db383f43a427">
+    <skos:prefLabel xml:lang="en">{"id": "ecaef8fe-fc6a-49fa-a4ca-a8c96b290dbc", "value": "Umbric Gleysols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "1b52b529-ef4d-4434-83d2-ca8543225034", "value": "http://localhost:8000/e058a7b9-ab08-4396-98f8-db383f43a427"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4889a154-4f9c-48c9-bf61-8ffb72039fdf">
+    <skos:prefLabel xml:lang="en">{"id": "0abbcfb6-10ea-4686-be60-eac7e928c102", "value": "Dystric Fluvisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "5ecb1e28-1508-4d98-9b85-196c20ba8b5f", "value": "http://localhost:8000/4889a154-4f9c-48c9-bf61-8ffb72039fdf"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/655551f9-5a9c-4f8f-966c-3a4d34c25258">
+    <skos:prefLabel xml:lang="en">{"id": "95c75c36-329d-4c84-ba6f-6c66f3df0d28", "value": "Gleyic Cambisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "4f3dbc20-f3eb-4975-9a17-cdba6ed78e5c", "value": "http://localhost:8000/655551f9-5a9c-4f8f-966c-3a4d34c25258"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/dd7b47b8-acf1-42e2-9739-58f8fd5d4315">
+    <skos:prefLabel xml:lang="en">{"id": "d6b210a7-263c-4572-b3dc-0f0fc49c868c", "value": "Gleyic Solonetz"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "5da6fd11-1e66-41a6-8175-8059bef58f39", "value": "http://localhost:8000/dd7b47b8-acf1-42e2-9739-58f8fd5d4315"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f28a1c4f-8937-4cd4-8b26-9c7b68d8515e">
+    <skos:prefLabel xml:lang="en">{"id": "4183acaa-4617-4951-a328-9f555d37aad1", "value": "Humic Nitisols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "64a6787d-7ec3-422b-a787-8399879944d2", "value": "http://localhost:8000/f28a1c4f-8937-4cd4-8b26-9c7b68d8515e"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4cdfb135-84a7-45e6-8b71-9bac42133eae">
+    <skos:prefLabel xml:lang="en">{"id": "8a8fc136-5f3a-4fc4-99a6-ce5973086190", "value": "Dystric Planosols"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <dcterms:identifier xml:lang="en">{"id": "6ba20911-1ec6-4476-851c-acbf8194907e", "value": "http://localhost:8000/4cdfb135-84a7-45e6-8b71-9bac42133eae"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/479ca12d-5578-4a86-a1b7-25329f6bf2d8">
+    <skos:prefLabel xml:lang="en">{"id": "d75682b7-f76f-4e4e-8402-70b9bf94f8e7", "value": "Gleyic Podzols"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "7bafec02-2a2c-40d3-a817-c15dbe4b6785", "value": "http://localhost:8000/479ca12d-5578-4a86-a1b7-25329f6bf2d8"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c4d35f67-6f08-452b-9607-eae1f820b8b8">
+    <skos:inScheme rdf:resource="http://localhost:8000/4304fbcb-8d7b-40c6-a219-0446c1239cae"/>
+    <skos:prefLabel xml:lang="en">{"id": "c072c9d7-2794-4756-bae9-3eb294a565a9", "value": "Calcaric Phaeozems"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "d11083f4-ea50-4ab3-9c4d-03204dd5498a", "value": "http://localhost:8000/c4d35f67-6f08-452b-9607-eae1f820b8b8"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

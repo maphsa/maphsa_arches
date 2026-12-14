@@ -1,0 +1,3805 @@
+{
+    "graph": [
+        {
+            "author": " ",
+            "cards": [
+                {
+                    "active": true,
+                    "cardid": "010a14b3-09c7-4a2a-8143-bbd4d6fe807c",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location Composition"
+                    },
+                    "nodegroup_id": "bd6601fd-e3b7-11ef-8842-581122d0684f",
+                    "sortorder": 4,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "0a4edb03-5496-4849-add1-c60580c1754b",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Land Ownership Type"
+                    },
+                    "nodegroup_id": "78203b93-d978-11ef-a317-581122d0684f",
+                    "sortorder": 17,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "0f552382-e171-4308-ae13-669207890a69",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location Name"
+                    },
+                    "nodegroup_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                    "sortorder": 3,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "11b13cf3-e870-47fc-abe5-29c322b00bd8",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Damage"
+                    },
+                    "nodegroup_id": "82348ff8-3c9a-11f1-823b-581122d0684f",
+                    "sortorder": 21,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "11bfec57-10be-4332-a7b3-e7b50a22cc17",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Threat Type"
+                    },
+                    "nodegroup_id": "da3ba2f9-3cc9-11f1-a5b9-581122d0684f",
+                    "sortorder": 19,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "298eccdc-c84d-42f4-9943-af82796c50dd",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Dimension"
+                    },
+                    "nodegroup_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "sortorder": 13,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "3199b8f2-df5a-4ec6-94fb-334407a2608d",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Spatial Coordinates"
+                    },
+                    "nodegroup_id": "dece7481-d96f-11ef-acc0-581122d0684f",
+                    "sortorder": 11,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "37fb6eed-4f52-4682-b840-eabd3d2ede56",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location General Description"
+                    },
+                    "nodegroup_id": "a1775738-d972-11ef-a458-581122d0684f",
+                    "sortorder": 9,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "432fb791-df82-40ca-a3ab-59e7b1364a71",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "MAPHSA Grid Square"
+                    },
+                    "nodegroup_id": "9bf32049-3cc1-11f1-9a4d-581122d0684f",
+                    "sortorder": 2,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "483925df-a24a-43ed-aed0-18c9b292d6cb",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location Function"
+                    },
+                    "nodegroup_id": "6cfddc40-d973-11ef-be92-581122d0684f",
+                    "sortorder": 6,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "4bd0eb1b-4f5d-4da2-9681-d476e4d2a510",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Topography"
+                    },
+                    "nodegroup_id": "75c21b8b-d977-11ef-bef6-581122d0684f",
+                    "sortorder": 22,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "734a8660-7b15-4248-97ed-38f0d5ca5697",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Soil Classification"
+                    },
+                    "nodegroup_id": "55a299a7-3cc9-11f1-a237-581122d0684f",
+                    "sortorder": 24,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "7bed9350-f382-4659-8c59-77b57ac43b4d",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location Recorder"
+                    },
+                    "nodegroup_id": "eeec9821-d96e-11ef-bf44-581122d0684f",
+                    "sortorder": 30,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "825bfb6a-4ec1-46ee-962c-1e9150641ff6",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Elevation"
+                    },
+                    "nodegroup_id": "3d9b8605-d978-11ef-ab17-581122d0684f",
+                    "sortorder": 28,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "8281c2ab-4305-4d78-aef2-822063ff1380",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Country Name"
+                    },
+                    "nodegroup_id": "44ef84ff-399b-11f1-9cf1-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "86ddca68-00f2-483e-9e24-f0af968be761",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Level of Protection"
+                    },
+                    "nodegroup_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "sortorder": 18,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "8ebff1cf-dfc6-40c0-83e2-ecae721dfe53",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Geometry Extent"
+                    },
+                    "nodegroup_id": "bd738c15-d970-11ef-8c45-581122d0684f",
+                    "sortorder": 12,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "90b4ec93-4872-4744-b02f-8aef43d5a640",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Cultural Affiliation"
+                    },
+                    "nodegroup_id": "7854fecf-d975-11ef-af1f-581122d0684f",
+                    "sortorder": 7,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "925f3f08-e88f-41bb-bca7-6752d1370878",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Previous Research Activities"
+                    },
+                    "nodegroup_id": "ca958117-d972-11ef-b0be-581122d0684f",
+                    "sortorder": 10,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "98e04f2c-99bd-4b1a-87c6-480707e4b5f2",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Drainage Basin Name"
+                    },
+                    "nodegroup_id": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+                    "sortorder": 25,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "a1dd43f9-3b66-494e-bd32-bc266f25dc10",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Disturbance"
+                    },
+                    "nodegroup_id": "8813659e-3c9c-11f1-87db-581122d0684f",
+                    "sortorder": 20,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "a6a8eae1-ee73-4434-9cf3-dd0d051203c5",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location Type"
+                    },
+                    "nodegroup_id": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+                    "sortorder": 5,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "a8789811-e6f2-44d7-b597-d59e03dda6ad",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location Information Source"
+                    },
+                    "nodegroup_id": "843a1170-d96e-11ef-9a7c-581122d0684f",
+                    "sortorder": 29,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "a95dd411-9480-48eb-bbd2-7cb35d0b304d",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Bedrock Geology"
+                    },
+                    "nodegroup_id": "12dcbd25-3c9c-11f1-a278-581122d0684f",
+                    "sortorder": 23,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "abd33e61-9e13-442b-ae89-2cd929801abc",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Heritage Location Provider"
+                    },
+                    "nodegroup_id": "c0c6a194-4e03-11f1-9f76-581122d0684f",
+                    "sortorder": 31,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "aebc41d9-f908-4b6e-9bd7-00fd7dc0d8a5",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Administrative Division Name"
+                    },
+                    "nodegroup_id": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "c08eaf11-c8c4-4fd0-9ed0-574149699d66",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Land Cover"
+                    },
+                    "nodegroup_id": "4ffd7ee7-3ca3-11f1-808a-581122d0684f",
+                    "sortorder": 27,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "c62c2b8e-b200-40a6-a79a-bea036fb7651",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Waterway Name"
+                    },
+                    "nodegroup_id": "97be8a32-3a79-11f1-ba42-581122d0684f",
+                    "sortorder": 26,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "c6c6341f-7d3f-406b-b55b-5928f5f2f7fb",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Artefact Category"
+                    },
+                    "nodegroup_id": "27b6c142-d977-11ef-8609-581122d0684f",
+                    "sortorder": 8,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "cabac365-da4e-4c1b-8a79-2658c11369e7",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Radiocarbon Date"
+                    },
+                    "nodegroup_id": "369e3b16-d97a-11ef-8d0d-581122d0684f",
+                    "sortorder": 16,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "db31d846-b897-4478-a662-06e1bed7f974",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Orientation"
+                    },
+                    "nodegroup_id": "ef08579e-b36a-11f1-b4fd-581122d0684f",
+                    "sortorder": 15,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "f7e63f97-48bd-4341-9496-8a71ad59a514",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": false,
+                    "name": {
+                        "en": "Shape"
+                    },
+                    "nodegroup_id": "a4e6f813-3cc8-11f1-bb8b-581122d0684f",
+                    "sortorder": 14,
+                    "visible": true
+                }
+            ],
+            "cards_x_nodes_x_widgets": [
+                {
+                    "card_id": "db31d846-b897-4478-a662-06e1bed7f974",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Orientation",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "03ba66d2-8229-4772-b1e9-de015484f5ca",
+                    "label": {
+                        "en": "Orientation"
+                    },
+                    "node_id": "ef08579e-b36a-11f1-b4fd-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "298eccdc-c84d-42f4-9943-af82796c50dd",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Dimension",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "0b74d18a-0d3a-4124-a5f3-2c972c2b0acb",
+                    "label": {
+                        "en": "Dimension"
+                    },
+                    "node_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "aebc41d9-f908-4b6e-9bd7-00fd7dc0d8a5",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Administrative Division Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "0f0a70ce-17db-4f61-a123-18d9281ae1d2",
+                    "label": {
+                        "en": "Administrative Division Name"
+                    },
+                    "node_id": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "11bfec57-10be-4332-a7b3-e7b50a22cc17",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Threat Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "106d3380-a632-4fe7-a940-71fbd38e04d6",
+                    "label": {
+                        "en": "Threat Type"
+                    },
+                    "node_id": "da3ba2f9-3cc9-11f1-a5b9-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "825bfb6a-4ec1-46ee-962c-1e9150641ff6",
+                    "config": {
+                        "defaultValue": "",
+                        "format": "",
+                        "i18n_properties": [
+                            "placeholder",
+                            "prefix",
+                            "suffix"
+                        ],
+                        "label": "Elevation",
+                        "max": "",
+                        "min": "",
+                        "placeholder": {
+                            "en": "Enter number"
+                        },
+                        "precision": "",
+                        "prefix": {
+                            "en": ""
+                        },
+                        "step": "",
+                        "suffix": {
+                            "en": ""
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "14134449-23b2-40fd-b455-ccd70c327906",
+                    "label": {
+                        "en": "Elevation"
+                    },
+                    "node_id": "3d9b8605-d978-11ef-ab17-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000008"
+                },
+                {
+                    "card_id": "c62c2b8e-b200-40a6-a79a-bea036fb7651",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Waterway Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "15f12e71-93f0-43aa-9b6e-d60ff59080d7",
+                    "label": {
+                        "en": "Waterway Type"
+                    },
+                    "node_id": "2e175a2f-3a7a-11f1-acd1-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "483925df-a24a-43ed-aed0-18c9b292d6cb",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Function",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "22f485fb-6f09-474f-9312-a2f615e3cad5",
+                    "label": {
+                        "en": "Heritage Location Function"
+                    },
+                    "node_id": "6cfddc40-d973-11ef-be92-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "298eccdc-c84d-42f4-9943-af82796c50dd",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Measurement Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "23132777-c756-469a-971e-a4acd8cbaedb",
+                    "label": {
+                        "en": "Measurement Type"
+                    },
+                    "node_id": "5aa060fc-d975-11ef-9da8-581122d0684f",
+                    "sortorder": 3,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "010a14b3-09c7-4a2a-8143-bbd4d6fe807c",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Composition",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "25bdc2df-2e7f-4878-9c8f-2fa44378f777",
+                    "label": {
+                        "en": "Heritage Location Composition"
+                    },
+                    "node_id": "bd6601fd-e3b7-11ef-8842-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "90b4ec93-4872-4744-b02f-8aef43d5a640",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Cultural Affiliation",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "3792f9f3-9b6d-4b2b-9498-94c2d91af47d",
+                    "label": {
+                        "en": "Cultural Affiliation"
+                    },
+                    "node_id": "7854fecf-d975-11ef-af1f-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "37fb6eed-4f52-4682-b840-eabd3d2ede56",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location General Description",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "44268598-2cb4-4feb-b32d-4192165931da",
+                    "label": {
+                        "en": "Heritage Location General Description"
+                    },
+                    "node_id": "a1775738-d972-11ef-a458-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "abd33e61-9e13-442b-ae89-2cd929801abc",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Provider",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "44f6a557-f25e-41e0-8738-4a442bbdd766",
+                    "label": {
+                        "en": "Heritage Location Provider"
+                    },
+                    "node_id": "c0c6a194-4e03-11f1-9f76-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "a1dd43f9-3b66-494e-bd32-bc266f25dc10",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Disturbance Cause",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "4a2342b9-cf34-46bc-ae99-9c8ed6408c0d",
+                    "label": {
+                        "en": "Disturbance Cause"
+                    },
+                    "node_id": "8813659e-3c9c-11f1-87db-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "a1dd43f9-3b66-494e-bd32-bc266f25dc10",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Disturbance Effect",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "5d918aae-f1d8-454d-a08e-a924b8c5aba6",
+                    "label": {
+                        "en": "Disturbance Effect"
+                    },
+                    "node_id": "bb3d2d93-3c9c-11f1-8a40-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "cabac365-da4e-4c1b-8a79-2658c11369e7",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Radiocarbon Date",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "60668e5c-1f54-4ab7-8f70-ae7ee559512f",
+                    "label": {
+                        "en": "Radiocarbon Date"
+                    },
+                    "node_id": "369e3b16-d97a-11ef-8d0d-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                },
+                {
+                    "card_id": "c08eaf11-c8c4-4fd0-9ed0-574149699d66",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Land Cover",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "63b63ab1-d475-4901-97fb-423ceae6513a",
+                    "label": {
+                        "en": "Land Cover"
+                    },
+                    "node_id": "4ffd7ee7-3ca3-11f1-808a-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "98e04f2c-99bd-4b1a-87c6-480707e4b5f2",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Drainage Sub-Basin Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "6a9c8710-189e-4c83-8d9e-dd09a39115be",
+                    "label": {
+                        "en": "Drainage Sub-Basin Name"
+                    },
+                    "node_id": "9463f96b-3a58-11f1-84f1-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "298eccdc-c84d-42f4-9943-af82796c50dd",
+                    "config": {
+                        "defaultValue": "",
+                        "format": "",
+                        "i18n_properties": [
+                            "placeholder",
+                            "prefix",
+                            "suffix"
+                        ],
+                        "label": "Measurement Value",
+                        "max": "",
+                        "min": "",
+                        "placeholder": {
+                            "en": "Enter number"
+                        },
+                        "precision": "",
+                        "prefix": {
+                            "en": ""
+                        },
+                        "step": "",
+                        "suffix": {
+                            "en": ""
+                        },
+                        "uneditable": false,
+                        "width": "100%%"
+                    },
+                    "id": "6d5e2e2e-1a09-4432-b4a0-90a57e51bbf0",
+                    "label": {
+                        "en": "Measurement Value"
+                    },
+                    "node_id": "3b8168d8-d975-11ef-8f10-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000008"
+                },
+                {
+                    "card_id": "3199b8f2-df5a-4ec6-94fb-334407a2608d",
+                    "config": {
+                        "basemap": "streets",
+                        "bearing": 0,
+                        "centerX": 3,
+                        "centerY": 8.5,
+                        "defaultValue": "",
+                        "defaultValueType": "",
+                        "featureColor": "#FF0000",
+                        "featureLineWidth": 1,
+                        "featurePointSize": 3,
+                        "geocodePlaceholder": "Search",
+                        "geocodeProvider": "10000000-0000-0000-0000-010000000000",
+                        "geocoderVisible": true,
+                        "geometryTypes": [
+                            {
+                                "id": "Point",
+                                "text": "Point"
+                            }
+                        ],
+                        "label": "Spatial Coordinates",
+                        "maxZoom": 20,
+                        "minZoom": 0,
+                        "overlayConfigs": [],
+                        "overlayOpacity": 0,
+                        "pitch": 0,
+                        "rerender": true,
+                        "zoom": 0
+                    },
+                    "id": "6d65e5cd-f9ef-4204-92ba-5e518eaf47e1",
+                    "label": {
+                        "en": "Spatial Coordinates"
+                    },
+                    "node_id": "dece7481-d96f-11ef-acc0-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000007"
+                },
+                {
+                    "card_id": "0f552382-e171-4308-ae13-669207890a69",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "72762233-d6f0-4999-987f-92e50e90e9dc",
+                    "label": {
+                        "en": "Heritage Location Name"
+                    },
+                    "node_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "298eccdc-c84d-42f4-9943-af82796c50dd",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Measurement Unit",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "7778e644-78b9-4481-bea4-02b78634cf26",
+                    "label": {
+                        "en": "Measurement Unit"
+                    },
+                    "node_id": "091bd71c-d975-11ef-ac01-581122d0684f",
+                    "sortorder": 2,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "c6c6341f-7d3f-406b-b55b-5928f5f2f7fb",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Artifact Category",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "81b0be0d-e7db-49da-8b51-4cd103a8c921",
+                    "label": {
+                        "en": "Artifact Category"
+                    },
+                    "node_id": "27b6c142-d977-11ef-8609-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "86ddca68-00f2-483e-9e24-f0af968be761",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Protection from Date",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "918711d9-3359-4863-adfe-d6ea434a161c",
+                    "label": {
+                        "en": "Protection from Date"
+                    },
+                    "node_id": "41a2b920-3c9b-11f1-89c2-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "adfd15ce-dbab-11e7-86d1-0fcf08612b27"
+                },
+                {
+                    "card_id": "a6a8eae1-ee73-4434-9cf3-dd0d051203c5",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "926719dd-e6c1-43fd-a17f-5ea939b86d94",
+                    "label": {
+                        "en": "Heritage Location Type"
+                    },
+                    "node_id": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "c62c2b8e-b200-40a6-a79a-bea036fb7651",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Waterway Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "981ccda4-5b72-427b-9d75-dd9cfc079319",
+                    "label": {
+                        "en": "Waterway Name"
+                    },
+                    "node_id": "97be8a32-3a79-11f1-ba42-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "8ebff1cf-dfc6-40c0-83e2-ecae721dfe53",
+                    "config": {
+                        "basemap": "streets",
+                        "bearing": 0,
+                        "centerX": 3,
+                        "centerY": 8.5,
+                        "defaultValue": "",
+                        "defaultValueType": "",
+                        "featureColor": "#FF0000",
+                        "featureLineWidth": 1,
+                        "featurePointSize": 3,
+                        "geocodePlaceholder": "Search",
+                        "geocodeProvider": "10000000-0000-0000-0000-010000000000",
+                        "geocoderVisible": true,
+                        "geometryTypes": [
+                            {
+                                "id": "Line",
+                                "text": "Line"
+                            },
+                            {
+                                "id": "Polygon",
+                                "text": "Polygon"
+                            }
+                        ],
+                        "label": "Geometry Extent",
+                        "maxZoom": 20,
+                        "minZoom": 0,
+                        "overlayConfigs": [],
+                        "overlayOpacity": 0,
+                        "pitch": 0,
+                        "rerender": true,
+                        "zoom": 0
+                    },
+                    "id": "99441c12-66a0-478b-ae90-dd54bdc02748",
+                    "label": {
+                        "en": "Geometry Extent"
+                    },
+                    "node_id": "bd738c15-d970-11ef-8c45-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000007"
+                },
+                {
+                    "card_id": "a95dd411-9480-48eb-bbd2-7cb35d0b304d",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Bedrock Geology",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "afa3f3f4-25b4-4fcb-a502-fbdd6f54cc53",
+                    "label": {
+                        "en": "Bedrock Geology"
+                    },
+                    "node_id": "12dcbd25-3c9c-11f1-a278-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "98e04f2c-99bd-4b1a-87c6-480707e4b5f2",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Drainage Basin Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "b32f07df-a44b-494b-8b30-a7cf4454be5f",
+                    "label": {
+                        "en": "Drainage Basin Name"
+                    },
+                    "node_id": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "7bed9350-f382-4659-8c59-77b57ac43b4d",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Recorder",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "b75d6efe-be6f-4def-9a6d-89f0c4c164e0",
+                    "label": {
+                        "en": "Heritage Location Recorder"
+                    },
+                    "node_id": "eeec9821-d96e-11ef-bf44-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                },
+                {
+                    "card_id": "86ddca68-00f2-483e-9e24-f0af968be761",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Protection to Date",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "bc0639be-cd64-4373-9556-342ef53cb53d",
+                    "label": {
+                        "en": "Protection to Date"
+                    },
+                    "node_id": "76b087b4-3c9b-11f1-bcb4-581122d0684f",
+                    "sortorder": 2,
+                    "visible": true,
+                    "widget_id": "adfd15ce-dbab-11e7-86d1-0fcf08612b27"
+                },
+                {
+                    "card_id": "734a8660-7b15-4248-97ed-38f0d5ca5697",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Soil Classification",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "c15ddf34-8922-4dee-9a32-b191dde80d73",
+                    "label": {
+                        "en": "Soil Classification"
+                    },
+                    "node_id": "55a299a7-3cc9-11f1-a237-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "0a4edb03-5496-4849-add1-c60580c1754b",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Land Ownership Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "cb46adc9-a9f8-491d-bd6b-292437c56520",
+                    "label": {
+                        "en": "Land Ownership Type"
+                    },
+                    "node_id": "78203b93-d978-11ef-a317-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "432fb791-df82-40ca-a3ab-59e7b1364a71",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "MAPHSA Grid Square",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "d011d180-74fa-4a95-bbc1-6d1210bdb36a",
+                    "label": {
+                        "en": "MAPHSA Grid Square"
+                    },
+                    "node_id": "9bf32049-3cc1-11f1-9a4d-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "8ebff1cf-dfc6-40c0-83e2-ecae721dfe53",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Geometry Extent Certainty",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "d355b2f6-e7b0-4e66-9fd2-c49e771d894f",
+                    "label": {
+                        "en": "Geometry Extent Certainty"
+                    },
+                    "node_id": "f8023e2c-d970-11ef-bf2e-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "a6a8eae1-ee73-4434-9cf3-dd0d051203c5",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Type 2",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "d3c6b2b4-2a8b-443d-ab32-da793371ee84",
+                    "label": {
+                        "en": "Heritage Location Type 2"
+                    },
+                    "node_id": "c9105845-3a59-11f1-871f-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "4bd0eb1b-4f5d-4da2-9681-d476e4d2a510",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Topography",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "d8258b71-8948-44ca-91a3-bace07fa62b2",
+                    "label": {
+                        "en": "Topography"
+                    },
+                    "node_id": "75c21b8b-d977-11ef-bef6-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "a8789811-e6f2-44d7-b597-d59e03dda6ad",
+                    "config": {
+                        "defaultResourceInstance": [],
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Information Source",
+                        "placeholder": {
+                            "en": ""
+                        }
+                    },
+                    "id": "e26dae07-e60e-4880-b288-624325f826a4",
+                    "label": {
+                        "en": "Heritage Location Information Source"
+                    },
+                    "node_id": "843a1170-d96e-11ef-9a7c-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "ff3c400a-76ec-11e7-a793-784f435179ea"
+                },
+                {
+                    "card_id": "3199b8f2-df5a-4ec6-94fb-334407a2608d",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Certainty",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "e3508e81-1dbd-438f-951c-7c013a86c37c",
+                    "label": {
+                        "en": "Heritage Location Certainty"
+                    },
+                    "node_id": "2e543b5a-d970-11ef-bc88-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "f7e63f97-48bd-4341-9496-8a71ad59a514",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Shape",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "e78416b5-2ad5-47d4-859a-a820a5283c1e",
+                    "label": {
+                        "en": "Shape"
+                    },
+                    "node_id": "a4e6f813-3cc8-11f1-bb8b-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "0f552382-e171-4308-ae13-669207890a69",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Heritage Location Name Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "eae5bcc4-a9ed-4139-9c61-61945ae35bde",
+                    "label": {
+                        "en": "Heritage Location Name Type"
+                    },
+                    "node_id": "fc7fe38f-d971-11ef-9f7b-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "aebc41d9-f908-4b6e-9bd7-00fd7dc0d8a5",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Administrative Division Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "f0053826-1d81-4855-8a91-2299615eff60",
+                    "label": {
+                        "en": "Administrative Division Type"
+                    },
+                    "node_id": "6bdb1ec9-3a4b-11f1-95fb-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "925f3f08-e88f-41bb-bca7-6752d1370878",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Previous Research Activities",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "f9d9d4a5-9db4-403c-af63-63d145721d85",
+                    "label": {
+                        "en": "Previous Research Activities"
+                    },
+                    "node_id": "ca958117-d972-11ef-b0be-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "11b13cf3-e870-47fc-abe5-29c322b00bd8",
+                    "config": {
+                        "defaultValue": null,
+                        "label": "Damage"
+                    },
+                    "id": "fc2f489d-5c34-480b-95b2-6cc3e6f5b7b2",
+                    "label": {
+                        "en": "Damage"
+                    },
+                    "node_id": "82348ff8-3c9a-11f1-823b-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000006"
+                },
+                {
+                    "card_id": "8281c2ab-4305-4d78-aef2-822063ff1380",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Country Name",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "fca6aec9-3c31-465a-870e-37ed94301542",
+                    "label": {
+                        "en": "Country Name"
+                    },
+                    "node_id": "44ef84ff-399b-11f1-9cf1-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "86ddca68-00f2-483e-9e24-f0af968be761",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Level of Protection",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "fe178c5e-5817-44fa-9512-7f58ead21ea7",
+                    "label": {
+                        "en": "Level of Protection"
+                    },
+                    "node_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                }
+            ],
+            "color": null,
+            "config": {},
+            "deploymentdate": null,
+            "deploymentfile": null,
+            "description": {
+                "en": ""
+            },
+            "edges": [
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "0ad2a9b3-bef9-4df9-9d77-3394c8ee0468",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "4d60db48-3a58-11f1-ba9e-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "1a634c84-df20-4732-8cb8-51040e2bfd4c",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "bd6601fd-e3b7-11ef-8842-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+                    "edgeid": "1f21d699-57e3-4dcb-9ade-d14de02ace06",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "c9105845-3a59-11f1-871f-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "1fdd53b2-2373-4a02-8bc1-6b7483a6f737",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "44ef84ff-399b-11f1-9cf1-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "2c71f802-805a-4b36-99d6-44a358212231",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P10i_contains",
+                    "rangenode_id": "27b6c142-d977-11ef-8609-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "bd738c15-d970-11ef-8c45-581122d0684f",
+                    "edgeid": "2f76eff0-2c5e-4f3e-9391-b9e170526bfb",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
+                    "rangenode_id": "f8023e2c-d970-11ef-bf2e-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "30f6d1e7-9cbc-404c-8515-75e1ce886538",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P39i_was_measured_by",
+                    "rangenode_id": "3d9b8605-d978-11ef-ab17-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "31e47fd7-11fa-450f-aff1-587fb5f62ced",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "c0c6a194-4e03-11f1-9f76-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "399cce7f-b733-4c75-8fbb-0dc337ce170c",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "rangenode_id": "dece7481-d96f-11ef-acc0-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "4560b937-f15d-4093-bb82-346a27f27624",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "4ffd7ee7-3ca3-11f1-808a-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "edgeid": "45a69e45-951b-4113-b41e-34a9f052ff35",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "091bd71c-d975-11ef-ac01-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "51fb586d-2bb5-489b-a463-3c22018b4bdf",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "78203b93-d978-11ef-a317-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "58e028a5-98f9-4b62-bb2c-ad0d487ac655",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "7854fecf-d975-11ef-af1f-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "5a2b0659-4f2b-4b42-9d07-fc6df5b2cb09",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "da3ba2f9-3cc9-11f1-a5b9-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "5a316972-635a-46c6-ac1a-67754de815a8",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "8813659e-3c9c-11f1-87db-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "680918ca-46f5-428e-be65-65607152a3e1",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location",
+                    "rangenode_id": "9bf32049-3cc1-11f1-9a4d-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "dece7481-d96f-11ef-acc0-581122d0684f",
+                    "edgeid": "6f267d0b-e2c5-4ffc-a8af-203a055e2d66",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
+                    "rangenode_id": "2e543b5a-d970-11ef-bc88-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "6faf6758-74e7-4d5e-bac8-7f5b3effff66",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L33_has_maker",
+                    "rangenode_id": "eeec9821-d96e-11ef-bf44-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "72041fe8-deda-4b55-8852-d89acee60db1",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "38e8b0ec-3a59-11f1-b468-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "73985f36-2542-4b6d-8700-35027e541866",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "dfa01b29-d971-11ef-8d5a-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "edgeid": "786dfe0b-142a-4853-bba8-eceb3144b170",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "76b087b4-3c9b-11f1-bcb4-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "7cc0bce9-8b21-4c86-a917-67761e915cf9",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "55a299a7-3cc9-11f1-a237-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "97be8a32-3a79-11f1-ba42-581122d0684f",
+                    "edgeid": "81b1da2d-0cb9-4eae-8216-2e57ffbe6237",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "2e175a2f-3a7a-11f1-acd1-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "edgeid": "82664216-b8a6-42dd-bfdb-6455cb366ac2",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "5aa060fc-d975-11ef-9da8-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "8f5e499d-d197-4443-bcb8-f9b72adc2c5d",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "a1775738-d972-11ef-a458-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "9672b456-dddf-44f1-ba23-ac10de34ad76",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "97be8a32-3a79-11f1-ba42-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "a04af703-badc-472f-8b3e-4b31f460f982",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "75c21b8b-d977-11ef-bef6-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "edgeid": "a7619897-4140-4853-a71b-9fed887004d7",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P39i_was_measured_by",
+                    "rangenode_id": "3b8168d8-d975-11ef-8f10-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "b532a8f8-6a3e-4b03-9055-8593d10c9ef3",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P16i_was_used_for",
+                    "rangenode_id": "ca958117-d972-11ef-b0be-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+                    "edgeid": "c376f4f4-ec6a-417f-801e-e97ae44c431e",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "9463f96b-3a58-11f1-84f1-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                    "edgeid": "c70f1578-f653-43a6-a5d5-1c526d3abdfe",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "fc7fe38f-d971-11ef-9f7b-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "cb1d4b97-92a7-49c2-9217-91a2c2484d13",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "6cfddc40-d973-11ef-be92-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "d0dc1001-37e4-41f8-9190-4d4394101425",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "edgeid": "d43d2ab0-f2af-4ea4-9dc2-63c3c66b8fba",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "41a2b920-3c9b-11f1-89c2-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+                    "edgeid": "d5f71827-8fbb-4681-95bd-771ce660dff1",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "6bdb1ec9-3a4b-11f1-95fb-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "d860e1f3-41d0-481f-a7d3-59b1bc01da72",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "8813659e-3c9c-11f1-87db-581122d0684f",
+                    "edgeid": "dcc1b858-b5f8-48c4-8521-b17c110ce962",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "bb3d2d93-3c9c-11f1-8a40-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "dda5d883-930d-4565-9acb-9034d7f60d44",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P10_falls_within",
+                    "rangenode_id": "369e3b16-d97a-11ef-8d0d-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "e018ba88-23c7-48f6-900d-553ea08cf3e1",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P67i_is_referred_to_by",
+                    "rangenode_id": "843a1170-d96e-11ef-9a7c-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "e1e785cc-7c41-4cb6-be89-8c113c817a5e",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "ef08579e-b36a-11f1-b4fd-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "ec2d0e06-8203-41b4-bcc1-67a0b706ce05",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "82348ff8-3c9a-11f1-823b-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "f5723202-b9c2-46d6-b5fe-ddfac5ec5486",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "e1b86d29-d974-11ef-b6c6-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "f97c4ddd-2c3e-4147-8565-14a362a7c7b5",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "rangenode_id": "bd738c15-d970-11ef-8c45-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "fa37733b-db82-4702-bfa1-ba1ec44d35c9",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "a4e6f813-3cc8-11f1-bb8b-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "edgeid": "fea5e3e0-3bc1-45d3-b9f5-6551c40a95a6",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "12dcbd25-3c9c-11f1-a278-581122d0684f"
+                }
+            ],
+            "functions_x_graphs": [
+                {
+                    "config": {
+                        "descriptor_types": {
+                            "description": {
+                                "nodegroup_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                                "string_template": "<Heritage Location Name>, <Heritage Location Name Type>"
+                            },
+                            "map_popup": {
+                                "nodegroup_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                                "string_template": "<Heritage Location Name>, <Heritage Location Name Type>"
+                            },
+                            "name": {
+                                "nodegroup_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                                "string_template": "<Heritage Location Name>, <Heritage Location Name Type>"
+                            }
+                        },
+                        "triggering_nodegroups": []
+                    },
+                    "function_id": "60000000-0000-0000-0000-000000000001",
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "id": "c41badaa-2023-4310-8df3-bc549526e3b8"
+                }
+            ],
+            "graphid": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+            "iconclass": "fa fa-bank",
+            "is_editable": false,
+            "isresource": true,
+            "jsonldcontext": null,
+            "name": {
+                "en": "MAPHSA Heritage Location Resource Model v2"
+            },
+            "nodegroups": [
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "12dcbd25-3c9c-11f1-a278-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "27b6c142-d977-11ef-8609-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "369e3b16-d97a-11ef-8d0d-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "3d9b8605-d978-11ef-ab17-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "44ef84ff-399b-11f1-9cf1-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "4ffd7ee7-3ca3-11f1-808a-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "55a299a7-3cc9-11f1-a237-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "6cfddc40-d973-11ef-be92-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "75c21b8b-d977-11ef-bef6-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "78203b93-d978-11ef-a317-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "7854fecf-d975-11ef-af1f-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "82348ff8-3c9a-11f1-823b-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "843a1170-d96e-11ef-9a7c-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "8813659e-3c9c-11f1-87db-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "97be8a32-3a79-11f1-ba42-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "9bf32049-3cc1-11f1-9a4d-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "a1775738-d972-11ef-a458-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "a4e6f813-3cc8-11f1-bb8b-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "bd6601fd-e3b7-11ef-8842-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "bd738c15-d970-11ef-8c45-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "c0c6a194-4e03-11f1-9f76-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "ca958117-d972-11ef-b0be-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "da3ba2f9-3cc9-11f1-a5b9-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "dece7481-d96f-11ef-acc0-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "eeec9821-d96e-11ef-bf44-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "ef08579e-b36a-11f1-b4fd-581122d0684f",
+                    "parentnodegroup_id": null
+                }
+            ],
+            "nodes": [
+                {
+                    "alias": "level_of_protection",
+                    "config": {
+                        "rdmCollection": "1524d414-08b1-4172-8195-52a1bf9dd1f2"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Level of Protection",
+                    "nodegroup_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "nodeid": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 18,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "measurement_unit",
+                    "config": {
+                        "rdmCollection": "03008565-b537-4b1f-a237-ec6d140edb6e"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Measurement Unit",
+                    "nodegroup_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "nodeid": "091bd71c-d975-11ef-ac01-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E58_Measurement_Unit",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 1,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "bedrock_geology",
+                    "config": {
+                        "rdmCollection": "e16b6d19-0a48-4769-9fc9-acd5409d3160"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Bedrock Geology",
+                    "nodegroup_id": "12dcbd25-3c9c-11f1-a278-581122d0684f",
+                    "nodeid": "12dcbd25-3c9c-11f1-a278-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 23,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "artefact_category",
+                    "config": {
+                        "rdmCollection": "da7129b5-a47c-4aff-9016-fcc801fd0994"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Artefact Category",
+                    "nodegroup_id": "27b6c142-d977-11ef-8609-581122d0684f",
+                    "nodeid": "27b6c142-d977-11ef-8609-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E19_Physical_Object",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P10i_contains",
+                    "sortorder": 8,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "waterway_type",
+                    "config": {
+                        "rdmCollection": "d5714e89-cc63-4662-8a89-fe22144f73ee"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Waterway Type",
+                    "nodegroup_id": "97be8a32-3a79-11f1-ba42-581122d0684f",
+                    "nodeid": "2e175a2f-3a7a-11f1-acd1-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_certainty",
+                    "config": {
+                        "rdmCollection": "dc2a528a-e360-4ee9-b66b-30587677c8e5"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Certainty",
+                    "nodegroup_id": "dece7481-d96f-11ef-acc0-581122d0684f",
+                    "nodeid": "2e543b5a-d970-11ef-bc88-581122d0684f",
+                    "ontologyclass": "http://www.ics.forth.gr/isl/CRMsci/S4_Observation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "radiocarbon_dates",
+                    "config": {
+                        "graphs": [
+                            {
+                                "graphid": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+                                "inverseRelationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "name": "MAPHSA Radiocarbon Date Resource Model v1.1",
+                                "relationshipCollection": "00000000-0000-0000-0000-000000000005",
+                                "relationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "useOntologyRelationship": false
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Radiocarbon Dates",
+                    "nodegroup_id": "369e3b16-d97a-11ef-8d0d-581122d0684f",
+                    "nodeid": "369e3b16-d97a-11ef-8d0d-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E16_Measurement",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P10_falls_within",
+                    "sortorder": 16,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_type",
+                    "config": {
+                        "rdmCollection": "7702e031-2349-4a34-8d3e-ad15ca6f8ab2"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Type",
+                    "nodegroup_id": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+                    "nodeid": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 5,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "measurement_value",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "number",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Measurement Value",
+                    "nodegroup_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "nodeid": "3b8168d8-d975-11ef-8f10-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E16_Measurement",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P39i_was_measured_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "administrative_division_name",
+                    "config": {
+                        "rdmCollection": null
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Administrative Division Name",
+                    "nodegroup_id": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+                    "nodeid": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E44_Place_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 1,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "elevation",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "number",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Elevation",
+                    "nodegroup_id": "3d9b8605-d978-11ef-ab17-581122d0684f",
+                    "nodeid": "3d9b8605-d978-11ef-ab17-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E16_Measurement",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P39i_was_measured_by",
+                    "sortorder": 28,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "protection_from_date",
+                    "config": {
+                        "fuzzy_day_padding": 1,
+                        "fuzzy_month_padding": 1,
+                        "fuzzy_season_padding": 12,
+                        "fuzzy_year_padding": 1,
+                        "multiplier_if_approximate": 1,
+                        "multiplier_if_both": 1,
+                        "multiplier_if_uncertain": 1
+                    },
+                    "datatype": "edtf",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Protection from Date",
+                    "nodegroup_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "nodeid": "41a2b920-3c9b-11f1-89c2-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E61_Time_Primitive",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "country_name",
+                    "config": {
+                        "rdmCollection": "6d300134-ad60-4b70-be67-4caeb56656ea"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Country Name",
+                    "nodegroup_id": "44ef84ff-399b-11f1-9cf1-581122d0684f",
+                    "nodeid": "44ef84ff-399b-11f1-9cf1-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E44_Place_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "drainage_basin_name",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Drainage Basin Name",
+                    "nodegroup_id": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+                    "nodeid": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E41_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 25,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "land_cover",
+                    "config": {
+                        "rdmCollection": "3143ea18-2fc4-43ab-b3cb-29473995a763"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Land Cover",
+                    "nodegroup_id": "4ffd7ee7-3ca3-11f1-808a-581122d0684f",
+                    "nodeid": "4ffd7ee7-3ca3-11f1-808a-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 27,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "soil_classification",
+                    "config": {
+                        "rdmCollection": "ab53dfce-0008-4f3b-b3c4-f1b351a39948"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Soil Classification",
+                    "nodegroup_id": "55a299a7-3cc9-11f1-a237-581122d0684f",
+                    "nodeid": "55a299a7-3cc9-11f1-a237-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 24,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "measurement_type",
+                    "config": {
+                        "rdmCollection": "b926b343-67b6-49ae-af09-2a410804d6f7"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Measurement Type",
+                    "nodegroup_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "nodeid": "5aa060fc-d975-11ef-9da8-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 2,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "administrative_division_type",
+                    "config": {
+                        "rdmCollection": "9b444579-70d3-4a34-b8ad-b373e2513cbf"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Administrative Division Type",
+                    "nodegroup_id": "3bfb6c7f-3a4b-11f1-ade2-581122d0684f",
+                    "nodeid": "6bdb1ec9-3a4b-11f1-95fb-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_function",
+                    "config": {
+                        "rdmCollection": "b6fded70-258e-4eea-b05a-01804b05e5cb"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Function",
+                    "nodegroup_id": "6cfddc40-d973-11ef-be92-581122d0684f",
+                    "nodeid": "6cfddc40-d973-11ef-be92-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 6,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "topography",
+                    "config": {
+                        "rdmCollection": "af3ef19d-717b-4256-bdb3-d0b0dadd60e8"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Topography",
+                    "nodegroup_id": "75c21b8b-d977-11ef-bef6-581122d0684f",
+                    "nodeid": "75c21b8b-d977-11ef-bef6-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 22,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "protection_to_date",
+                    "config": {
+                        "fuzzy_day_padding": 1,
+                        "fuzzy_month_padding": 1,
+                        "fuzzy_season_padding": 12,
+                        "fuzzy_year_padding": 1,
+                        "multiplier_if_approximate": 1,
+                        "multiplier_if_both": 1,
+                        "multiplier_if_uncertain": 1
+                    },
+                    "datatype": "edtf",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Protection to Date",
+                    "nodegroup_id": "08453ddf-3c9b-11f1-9e1e-581122d0684f",
+                    "nodeid": "76b087b4-3c9b-11f1-bcb4-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E61_Time_Primitive",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "land_ownership_type",
+                    "config": {
+                        "rdmCollection": "3ca795c6-6132-4f92-88e2-833cb91b300d"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Land Ownership Type",
+                    "nodegroup_id": "78203b93-d978-11ef-a317-581122d0684f",
+                    "nodeid": "78203b93-d978-11ef-a317-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 17,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "cultural_affiliation",
+                    "config": {
+                        "rdmCollection": "8873e6df-81eb-45e4-9e2a-947f58035bc9"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Cultural Affiliation",
+                    "nodegroup_id": "7854fecf-d975-11ef-af1f-581122d0684f",
+                    "nodeid": "7854fecf-d975-11ef-af1f-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 7,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "damage",
+                    "config": {
+                        "falseLabel": {
+                            "en": "No"
+                        },
+                        "i18n_properties": [
+                            "trueLabel",
+                            "falseLabel"
+                        ],
+                        "trueLabel": {
+                            "en": "Yes"
+                        }
+                    },
+                    "datatype": "boolean",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Damage",
+                    "nodegroup_id": "82348ff8-3c9a-11f1-823b-581122d0684f",
+                    "nodeid": "82348ff8-3c9a-11f1-823b-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 21,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_information_source",
+                    "config": {
+                        "dateFormat": "YYYY-MM-DD",
+                        "graphs": [
+                            {
+                                "graphid": "ba5def39-b71f-4dbc-a2ab-78e52ad5e840",
+                                "inverseRelationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "name": "MAPHSA Information Resource Model v1.2",
+                                "relationshipCollection": "00000000-0000-0000-0000-000000000005",
+                                "relationshipConcept": "ac41d9be-79db-4256-b368-2f4559cfbe55",
+                                "useOntologyRelationship": false
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Information Source",
+                    "nodegroup_id": "843a1170-d96e-11ef-9a7c-581122d0684f",
+                    "nodeid": "843a1170-d96e-11ef-9a7c-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E73_Information_Object",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P67i_is_referred_to_by",
+                    "sortorder": 29,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": null,
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "semantic",
+                    "description": "",
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": true,
+                    "name": "MAPHSA Heritage Location Resource Model v2",
+                    "nodegroup_id": null,
+                    "nodeid": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing",
+                    "parentproperty": "",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "disturbance_cause",
+                    "config": {
+                        "rdmCollection": "c4cacbd7-ced3-44ea-8908-1bac073b2a4b"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Disturbance Cause",
+                    "nodegroup_id": "8813659e-3c9c-11f1-87db-581122d0684f",
+                    "nodeid": "8813659e-3c9c-11f1-87db-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 20,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "drainage_sub_basin_name",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Drainage Sub-Basin Name",
+                    "nodegroup_id": "4d60db48-3a58-11f1-ba9e-581122d0684f",
+                    "nodeid": "9463f96b-3a58-11f1-84f1-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E41_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "waterway_name",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Waterway Name",
+                    "nodegroup_id": "97be8a32-3a79-11f1-ba42-581122d0684f",
+                    "nodeid": "97be8a32-3a79-11f1-ba42-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E41_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 26,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "maphsa_grid_square",
+                    "config": {
+                        "rdmCollection": "6edbea24-6f1c-48db-aeaa-59c5a2923011"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "MAPHSA Grid Square",
+                    "nodegroup_id": "9bf32049-3cc1-11f1-9a4d-581122d0684f",
+                    "nodeid": "9bf32049-3cc1-11f1-9a4d-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P53_has_former_or_current_location",
+                    "sortorder": 2,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_general_description",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location General Description",
+                    "nodegroup_id": "a1775738-d972-11ef-a458-581122d0684f",
+                    "nodeid": "a1775738-d972-11ef-a458-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E62_String",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 9,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "shape",
+                    "config": {
+                        "rdmCollection": "61d06df8-36d5-4232-8423-9b2713847fa3"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Shape",
+                    "nodegroup_id": "a4e6f813-3cc8-11f1-bb8b-581122d0684f",
+                    "nodeid": "a4e6f813-3cc8-11f1-bb8b-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 14,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "disturbance_effect",
+                    "config": {
+                        "rdmCollection": "b65d3239-c961-4066-a919-2b218a4824a4"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Disturbance Effect",
+                    "nodegroup_id": "8813659e-3c9c-11f1-87db-581122d0684f",
+                    "nodeid": "bb3d2d93-3c9c-11f1-8a40-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_composition",
+                    "config": {
+                        "rdmCollection": "ac8ce621-1979-469f-ac1d-2d389973257c"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Composition",
+                    "nodegroup_id": "bd6601fd-e3b7-11ef-8842-581122d0684f",
+                    "nodeid": "bd6601fd-e3b7-11ef-8842-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 4,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "geometry_extent",
+                    "config": {
+                        "addToMap": true,
+                        "advancedStyle": "",
+                        "advancedStyling": false,
+                        "clusterDistance": 20,
+                        "clusterMaxZoom": 5,
+                        "clusterMinPoints": 3,
+                        "fillColor": "rgba(130, 130, 130, 0.5)",
+                        "haloRadius": 4,
+                        "haloWeight": 4,
+                        "layerActivated": true,
+                        "layerIcon": "fa fa-bank",
+                        "layerLegend": "",
+                        "layerName": "",
+                        "lineColor": "rgba(130, 130, 130, 0.7)",
+                        "lineHaloColor": "rgba(200, 200, 200, 0.5)",
+                        "outlineColor": "rgba(200, 200, 200, 0.7)",
+                        "outlineWeight": 2,
+                        "pointColor": "rgba(130, 130, 130, 0.7)",
+                        "pointHaloColor": "rgba(200, 200, 200, 0.5)",
+                        "radius": 2,
+                        "simplification": 0.3,
+                        "weight": 2
+                    },
+                    "datatype": "geojson-feature-collection",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Geometry Extent",
+                    "nodegroup_id": "bd738c15-d970-11ef-8c45-581122d0684f",
+                    "nodeid": "bd738c15-d970-11ef-8c45-581122d0684f",
+                    "ontologyclass": "http://www.ics.forth.gr/isl/CRMgeo/SP5_Geometric_Place_Expression",
+                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "sortorder": 12,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_provider",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Provider",
+                    "nodegroup_id": "c0c6a194-4e03-11f1-9f76-581122d0684f",
+                    "nodeid": "c0c6a194-4e03-11f1-9f76-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 31,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_type_2",
+                    "config": {
+                        "rdmCollection": "f180468f-cb41-4920-8434-73d14771ea5d"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Type 2",
+                    "nodegroup_id": "38e8b0ec-3a59-11f1-b468-581122d0684f",
+                    "nodeid": "c9105845-3a59-11f1-871f-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "previous_research_activities",
+                    "config": {
+                        "rdmCollection": "65ad67e1-487a-455b-9f8d-92d1ef898419"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Previous Research Activities",
+                    "nodegroup_id": "ca958117-d972-11ef-b0be-581122d0684f",
+                    "nodeid": "ca958117-d972-11ef-b0be-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E7_Activity",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P16i_was_used_for",
+                    "sortorder": 10,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "threat_type",
+                    "config": {
+                        "rdmCollection": "a7f5443d-cd2e-4ac6-8ff4-af8c71886c6f"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Threat Type",
+                    "nodegroup_id": "da3ba2f9-3cc9-11f1-a5b9-581122d0684f",
+                    "nodeid": "da3ba2f9-3cc9-11f1-a5b9-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 19,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "spatial_coordinates",
+                    "config": {
+                        "addToMap": true,
+                        "advancedStyle": "",
+                        "advancedStyling": false,
+                        "clusterDistance": 20,
+                        "clusterMaxZoom": 5,
+                        "clusterMinPoints": 3,
+                        "fillColor": "rgba(130, 130, 130, 0.5)",
+                        "haloRadius": 4,
+                        "haloWeight": 4,
+                        "layerActivated": true,
+                        "layerIcon": "fa fa-bank",
+                        "layerLegend": "",
+                        "layerName": "",
+                        "lineColor": "rgba(130, 130, 130, 0.7)",
+                        "lineHaloColor": "rgba(200, 200, 200, 0.5)",
+                        "outlineColor": "rgba(200, 200, 200, 0.7)",
+                        "outlineWeight": 2,
+                        "pointColor": "rgba(130, 130, 130, 0.7)",
+                        "pointHaloColor": "rgba(200, 200, 200, 0.5)",
+                        "radius": 2,
+                        "simplification": 0.3,
+                        "weight": 2
+                    },
+                    "datatype": "geojson-feature-collection",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Spatial Coordinates",
+                    "nodegroup_id": "dece7481-d96f-11ef-acc0-581122d0684f",
+                    "nodeid": "dece7481-d96f-11ef-acc0-581122d0684f",
+                    "ontologyclass": "http://www.ics.forth.gr/isl/CRMgeo/SP5_Geometric_Place_Expression",
+                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L54_is_same-as",
+                    "sortorder": 11,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_name",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Name",
+                    "nodegroup_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                    "nodeid": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E41_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 3,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "dimension",
+                    "config": {
+                        "rdmCollection": "57dd91e7-8014-4709-aac6-49c75d765775"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Dimension",
+                    "nodegroup_id": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "nodeid": "e1b86d29-d974-11ef-b6c6-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 13,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_recorder",
+                    "config": {
+                        "dateFormat": "YYYY-MM-DD",
+                        "graphs": [
+                            {
+                                "graphid": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                                "name": "MAPHSA Person Organization Resource Model v1.0"
+                            }
+                        ],
+                        "searchDsl": "",
+                        "searchString": ""
+                    },
+                    "datatype": "resource-instance-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Recorder",
+                    "nodegroup_id": "eeec9821-d96e-11ef-bf44-581122d0684f",
+                    "nodeid": "eeec9821-d96e-11ef-bf44-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                    "parentproperty": "http://www.ics.forth.gr/isl/CRMdig/L33_has_maker",
+                    "sortorder": 30,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "orientation",
+                    "config": {
+                        "rdmCollection": "91f8a489-281b-4267-b45d-072d7a972f44"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Orientation",
+                    "nodegroup_id": "ef08579e-b36a-11f1-b4fd-581122d0684f",
+                    "nodeid": "ef08579e-b36a-11f1-b4fd-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 15,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "geometry_extent_certainty",
+                    "config": {
+                        "rdmCollection": "8ac45008-5d31-42b4-ac40-1fd9c08075de"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Geometry Extent Certainty",
+                    "nodegroup_id": "bd738c15-d970-11ef-8c45-581122d0684f",
+                    "nodeid": "f8023e2c-d970-11ef-bf2e-581122d0684f",
+                    "ontologyclass": "http://www.ics.forth.gr/isl/CRMsci/S4_Observation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P140i_was_attributed_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "heritage_location_name_type",
+                    "config": {
+                        "rdmCollection": "1e5d7e7b-346a-4150-9b7b-af9057f2b1e2"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Heritage Location Name Type",
+                    "nodegroup_id": "dfa01b29-d971-11ef-8d5a-581122d0684f",
+                    "nodeid": "fc7fe38f-d971-11ef-9f7b-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                }
+            ],
+            "ontology_id": "e6e8db47-2ccf-11e6-927e-b8f6b115d7dd",
+            "publication": {
+                "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                "notes": null,
+                "publicationid": "fd8fb720-bcd6-11f1-a39d-dd7c3394f855",
+                "published_time": "2026-09-30T13:58:18.827Z"
+            },
+            "relatable_resource_model_ids": [],
+            "resource_2_resource_constraints": [],
+            "root": {
+                "alias": null,
+                "config": {
+                    "en": ""
+                },
+                "datatype": "semantic",
+                "description": "",
+                "exportable": false,
+                "fieldname": null,
+                "graph_id": "207a123b-2fdd-4693-9b7e-46c3ee17f80b",
+                "hascustomalias": false,
+                "is_collector": false,
+                "isrequired": false,
+                "issearchable": true,
+                "istopnode": true,
+                "name": "MAPHSA Heritage Location Resource Model v2",
+                "nodegroup_id": null,
+                "nodeid": "85b8e241-d96d-11ef-a4e2-581122d0684f",
+                "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E18_Physical_Thing",
+                "sortorder": 0,
+                "sourcebranchpublication_id": null
+            },
+            "slug": null,
+            "subtitle": {
+                "en": ""
+            },
+            "template_id": "50000000-0000-0000-0000-000000000001",
+            "version": ""
+        }
+    ],
+    "metadata": {
+        "db": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+        "git hash": "fatal: not a git repository (or any of the parent directories): .git",
+        "os": "Linux",
+        "os version": "5.15.0-174-generic"
+    }
+}

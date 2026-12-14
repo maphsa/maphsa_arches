@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/3f027c49-57cc-4f62-8404-0f6b28c97838">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/65bd421c-4c6f-4f6c-9145-f25a0b412c7c">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/03b440c8-20e4-4e6d-93fd-9bc084bce114"/>
+        <dcterms:identifier xml:lang="en">{"id": "6cb06fc1-7ea5-416b-b761-e903f02d71ba", "value": "http://localhost:8000/65bd421c-4c6f-4f6c-9145-f25a0b412c7c"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6bd456fd-8b43-4550-a931-222abb8d14bc"/>
+        <dcterms:title xml:lang="en">{"id": "30dedb69-6f22-4a03-84a2-63624f0251bb", "value": "Waterway Type"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3f027c49-57cc-4f62-8404-0f6b28c97838"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">{"id": "0cdee391-12be-42a8-a812-9762c816b63c", "value": "Tidal Channel"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "afebdd39-cc75-4b27-bfa5-b66854bccfa7", "value": "http://localhost:8000/3f027c49-57cc-4f62-8404-0f6b28c97838"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6bd456fd-8b43-4550-a931-222abb8d14bc">
+    <dcterms:identifier xml:lang="en">{"id": "80c40713-4c30-4c4a-90a5-c6569080a709", "value": "http://localhost:8000/6bd456fd-8b43-4550-a931-222abb8d14bc"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "4e146766-0d62-40b3-8145-7062e180c948", "value": "Stream"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/65bd421c-4c6f-4f6c-9145-f25a0b412c7c"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/03b440c8-20e4-4e6d-93fd-9bc084bce114">
+    <skos:inScheme rdf:resource="http://localhost:8000/65bd421c-4c6f-4f6c-9145-f25a0b412c7c"/>
+    <skos:prefLabel xml:lang="en">{"id": "53393ccd-afde-41bf-be77-9c0a597d6dca", "value": "River"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "1329a8b7-c6d5-4d3b-80fe-29a24dc0e3ec", "value": "http://localhost:8000/03b440c8-20e4-4e6d-93fd-9bc084bce114"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

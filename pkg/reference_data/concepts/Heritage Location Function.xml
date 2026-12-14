@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490">
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/f7642cdd-c1e8-4b3b-afc4-8263ca2e5364">
+        <dcterms:identifier xml:lang="en">{"id": "bc740c35-903d-425b-8933-f3c69a92cb53", "value": "http://localhost:8000/f7642cdd-c1e8-4b3b-afc4-8263ca2e5364"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "2104ae15-ed2e-40f3-833d-3203cb406971", "value": "Material Source"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/53ed94b9-47f8-4c5d-a9c3-328f0a8d6402">
+        <dcterms:identifier xml:lang="en">{"id": "265a0b89-81a7-4e98-b09d-4a3f3360c709", "value": "http://localhost:8000/53ed94b9-47f8-4c5d-a9c3-328f0a8d6402"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <skos:prefLabel xml:lang="en">{"id": "9a37d918-9060-47ec-b575-347b22c74e82", "value": "Other"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/375e5f20-864b-448f-9b2a-a909d2b7d8ea">
+        <skos:prefLabel xml:lang="en">{"id": "a0cc5048-2009-405c-b9b4-8c9b1db92c57", "value": "Domestic"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <dcterms:identifier xml:lang="en">{"id": "37b62059-a6e2-406d-96ed-3183e3820155", "value": "http://localhost:8000/375e5f20-864b-448f-9b2a-a909d2b7d8ea"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/2211a686-9c18-441a-b6d0-0c225aec8484">
+        <dcterms:identifier xml:lang="en">{"id": "28a4a493-187c-41e2-b207-ebeda2337f49", "value": "http://localhost:8000/2211a686-9c18-441a-b6d0-0c225aec8484"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <skos:prefLabel xml:lang="en">{"id": "e788af77-3658-4fa5-80d2-4811f3429fbb", "value": "Hunting/Fishing/Foraging"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/cb840828-5262-47ae-8ce3-e3c7394ed41b">
+        <skos:prefLabel xml:lang="en">{"id": "2288f8b8-e6f3-4889-bfe4-00a63a5d363f", "value": "Sociopolitical/Public"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "bdf53e60-3a01-44b5-a95e-49d6f2a6ad1c", "value": "http://localhost:8000/cb840828-5262-47ae-8ce3-e3c7394ed41b"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/2ce63d35-8d9a-4298-a3aa-79ab52684dba">
+        <skos:prefLabel xml:lang="en">{"id": "d1492d26-ab1f-424c-8bcf-9f6d0020c504", "value": "Pastoral"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <dcterms:identifier xml:lang="en">{"id": "c39b32e0-ad33-488a-abe6-e4c362f0f947", "value": "http://localhost:8000/2ce63d35-8d9a-4298-a3aa-79ab52684dba"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/f17a9346-ddf8-4f7f-8305-4f0fe035c2d9">
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <dcterms:identifier xml:lang="en">{"id": "29f8dab3-1a2e-4666-bffd-c3f5302c4a2c", "value": "http://localhost:8000/f17a9346-ddf8-4f7f-8305-4f0fe035c2d9"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "63449996-0cee-48fc-8e67-977c8940b45d", "value": "Infrastructural"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/9f841bed-48de-4d97-9465-328132fe1c8c">
+        <skos:prefLabel xml:lang="en">{"id": "8567e5c0-a765-4808-a122-6ae52a5c2cdd", "value": "Agricultural"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "049862a5-9fc5-420b-bcc8-178259b29a3e", "value": "http://localhost:8000/9f841bed-48de-4d97-9465-328132fe1c8c"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/e9c8678b-85fa-4065-a67d-cee6da1a1c0e">
+        <dcterms:identifier xml:lang="en">{"id": "a496af49-36e6-4437-a46c-97c72835f222", "value": "http://localhost:8000/e9c8678b-85fa-4065-a67d-cee6da1a1c0e"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <skos:prefLabel xml:lang="en">{"id": "444996b0-d526-4bf5-8fb8-01cfc6225209", "value": "Sacred/Ritualistic/Religious"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/6228c062-cda9-4a9b-95f2-2c8d5ad625e1">
+        <skos:prefLabel xml:lang="en">{"id": "c6360b23-1fae-48ec-9a81-c2529a230b82", "value": "Military"}</skos:prefLabel>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <dcterms:identifier xml:lang="en">{"id": "c18ad208-0dbd-4a8e-a5ac-7d823c96ecb3", "value": "http://localhost:8000/6228c062-cda9-4a9b-95f2-2c8d5ad625e1"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/311aaa42-f93d-4b0a-9e7f-cd006c80a677">
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <dcterms:identifier xml:lang="en">{"id": "378140f2-bf5a-48c3-baa4-50f611deb3c4", "value": "http://localhost:8000/311aaa42-f93d-4b0a-9e7f-cd006c80a677"}</dcterms:identifier>
+        <skos:prefLabel xml:lang="en">{"id": "1dfe6361-d78c-4eaa-b524-e57c53a44465", "value": "Exchange/Trade"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/7c8de1a9-6363-41df-909f-7855b95c2a93">
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <skos:prefLabel xml:lang="en">{"id": "cf1f540c-8cae-4c1d-a21f-603ffba7dd09", "value": "Crafting/Production"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "374fd50a-8875-44b4-bba0-8fd3535ad16b", "value": "http://localhost:8000/7c8de1a9-6363-41df-909f-7855b95c2a93"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/ae5e9e6c-8b95-4e31-8b14-448ea37b2d9e">
+        <dcterms:identifier xml:lang="en">{"id": "f77e3ffa-6c8a-4f73-8496-500b9d121a67", "value": "http://localhost:8000/ae5e9e6c-8b95-4e31-8b14-448ea37b2d9e"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"/>
+        <skos:prefLabel xml:lang="en">{"id": "97dd745b-024a-400d-b269-382811dc81b0", "value": "Funerary"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "ebe20e51-da26-454e-bca8-24bf58447463", "value": "Heritage Location Function"}</dcterms:title>
+    <dcterms:identifier xml:lang="en">{"id": "9d708b38-0797-4439-8793-39983769622f", "value": "http://localhost:8000/62ef33a2-2299-48f2-937d-62c826211490"}</dcterms:identifier>
+  </skos:ConceptScheme>
+</rdf:RDF>

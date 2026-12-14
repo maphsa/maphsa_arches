@@ -1,0 +1,112 @@
+{
+    "resource_model_id": "ba5def39-b71f-4dbc-a2ab-78e52ad5e840",
+    "resource_model_name": "MAPHSA Information Resource Model v2",
+    "nodes": [
+        {
+            "arches_nodeid": "2fb827c6-3cc0-11f1-819c-581122d0684f",
+            "arches_node_name": "Additional Information",
+            "file_field_name": "Additional Information",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "0de01961-d97f-11ef-aa75-581122d0684f",
+            "arches_node_name": "Author",
+            "file_field_name": "Author",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "7df51de0-d97f-11ef-9fda-581122d0684f",
+            "arches_node_name": "Date of Publication",
+            "file_field_name": "Date of Publication",
+            "data_type": "edtf",
+            "export": true
+        },
+        {
+            "arches_nodeid": "a2d4ce3b-d97f-11ef-8468-581122d0684f",
+            "arches_node_name": "Edition",
+            "file_field_name": "Edition",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "4abfcc7e-d97f-11ef-8281-581122d0684f",
+            "arches_node_name": "Editor",
+            "file_field_name": "Editor",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "c2204f28-b36b-11f1-8fc3-581122d0684f",
+            "arches_node_name": "Information Resource Recorder",
+            "file_field_name": "Information Resource Recorder",
+            "data_type": "resource-instance-list",
+            "export": true
+        },
+        {
+            "arches_nodeid": "1771f6b0-d980-11ef-9ab8-581122d0684f",
+            "arches_node_name": "Information Resource Type",
+            "file_field_name": "Information Resource Type",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "b3c27c20-d97f-11ef-9be8-581122d0684f",
+            "arches_node_name": "Issue",
+            "file_field_name": "Issue",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "c5314675-d97f-11ef-828c-581122d0684f",
+            "arches_node_name": "Journal Name",
+            "file_field_name": "Journal Name",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "056f2d8e-d980-11ef-8d6a-581122d0684f",
+            "arches_node_name": "Pages",
+            "file_field_name": "Pages",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "d7615e2c-d97f-11ef-a471-581122d0684f",
+            "arches_node_name": "Place of Publication",
+            "file_field_name": "Place of Publication",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "ee62350a-d97f-11ef-9443-581122d0684f",
+            "arches_node_name": "Publisher",
+            "file_field_name": "Publisher",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "6f453b45-d97f-11ef-a555-581122d0684f",
+            "arches_node_name": "Title",
+            "file_field_name": "Title",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "ef35a482-d97e-11ef-a9c8-581122d0684f",
+            "arches_node_name": "URL",
+            "file_field_name": "URL",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "0afd8586-3cc0-11f1-b0f6-581122d0684f",
+            "arches_node_name": "Volume",
+            "file_field_name": "Volume",
+            "data_type": "string",
+            "export": true
+        }
+    ]
+}

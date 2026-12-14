@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:ConceptScheme rdf:about="http://localhost:8000/6bf874e8-bd9c-418c-bf65-fc40313f10f8">
+    <dcterms:identifier xml:lang="en">{"id": "cd512bbd-72f6-46ce-8d9c-6bbcd74da835", "value": "http://localhost:8000/6bf874e8-bd9c-418c-bf65-fc40313f10f8"}</dcterms:identifier>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/c7c6db9e-6f25-4a2b-85c5-a2f85df52454">
+        <dcterms:identifier xml:lang="en">{"id": "96898843-7f3f-4b27-8d7d-ca99e0cdbc7f", "value": "http://localhost:8000/c7c6db9e-6f25-4a2b-85c5-a2f85df52454"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/6bf874e8-bd9c-418c-bf65-fc40313f10f8"/>
+        <skos:prefLabel xml:lang="en">{"id": "4cea2b3e-467d-4c5c-9239-4b17f778b45f", "value": "Government"}</skos:prefLabel>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/caeb4f84-e4e6-4c55-afe6-b11b95026a0f">
+        <skos:inScheme rdf:resource="http://localhost:8000/6bf874e8-bd9c-418c-bf65-fc40313f10f8"/>
+        <skos:prefLabel xml:lang="en">{"id": "4f6060c1-9ac5-41b8-a6a2-d447aeae53fd", "value": "Private/Other"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "ea69b983-cc39-4f77-a694-419731de10e8", "value": "http://localhost:8000/caeb4f84-e4e6-4c55-afe6-b11b95026a0f"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <dcterms:title xml:lang="en">{"id": "43fe026e-919c-4115-8e8d-c6828b0c213a", "value": "Land Ownership Type"}</dcterms:title>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/468e1319-42d3-47b6-858d-416c07b4b674">
+        <skos:inScheme rdf:resource="http://localhost:8000/6bf874e8-bd9c-418c-bf65-fc40313f10f8"/>
+        <skos:prefLabel xml:lang="en">{"id": "175f14cf-c143-4dfa-83f5-a96136689755", "value": "Protected Areas"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "4d4189c7-442b-4631-b7c2-9c022166c95f", "value": "http://localhost:8000/468e1319-42d3-47b6-858d-416c07b4b674"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="http://localhost:8000/bd502b71-3195-4bac-aa08-bcf7f4cd4326">
+        <skos:inScheme rdf:resource="http://localhost:8000/6bf874e8-bd9c-418c-bf65-fc40313f10f8"/>
+        <skos:prefLabel xml:lang="en">{"id": "97c392f7-ab37-492d-bb5f-2f107084758a", "value": "Indigenous Land"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "53a83c8b-af82-443a-9046-5438533a4086", "value": "http://localhost:8000/bd502b71-3195-4bac-aa08-bcf7f4cd4326"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+</rdf:RDF>

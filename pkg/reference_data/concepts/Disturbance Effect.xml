@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/e00af479-85e5-435d-ac6c-cabc77f06bcb">
+    <skos:prefLabel xml:lang="en">{"id": "6fec7f7d-7adf-486d-a979-c7aa1d106842", "value": "Covering/Burying/Concealing"}</skos:prefLabel>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/0adf2256-6ba2-4b73-855f-9241ea0cb89a">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e00af479-85e5-435d-ac6c-cabc77f06bcb"/>
+        <dcterms:title xml:lang="en">{"id": "6fcdfec3-2a13-4d4b-b3f0-51c99fc282b5", "value": "Disturbance Effect"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/201f7f79-c3b6-443d-b3da-90289c846bd4"/>
+        <dcterms:identifier xml:lang="en">{"id": "43770ccf-ac0a-4ed8-bdd2-5762a50d94bd", "value": "http://localhost:8000/0adf2256-6ba2-4b73-855f-9241ea0cb89a"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ac65a697-448c-4a72-bdf5-18d802a652d4"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "e1cee922-ef79-4021-aa0b-2c66593614e6", "value": "http://localhost:8000/e00af479-85e5-435d-ac6c-cabc77f06bcb"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ac65a697-448c-4a72-bdf5-18d802a652d4">
+    <skos:prefLabel xml:lang="en">{"id": "6a838078-b8ea-4825-bcfd-a7e13395a784", "value": "Collapse/Structural Damage"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "f25e5bea-34e5-433b-bec5-dd6cb81858d3", "value": "http://localhost:8000/ac65a697-448c-4a72-bdf5-18d802a652d4"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/0adf2256-6ba2-4b73-855f-9241ea0cb89a"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/201f7f79-c3b6-443d-b3da-90289c846bd4">
+    <skos:inScheme rdf:resource="http://localhost:8000/0adf2256-6ba2-4b73-855f-9241ea0cb89a"/>
+    <skos:prefLabel xml:lang="en">{"id": "0a2a08d7-7b7e-43dd-8b1b-a0bcb22281a3", "value": "Artefact or Feature Displacement/Damage"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "fd4e6688-f441-432e-a698-cb11b6cb8119", "value": "http://localhost:8000/201f7f79-c3b6-443d-b3da-90289c846bd4"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

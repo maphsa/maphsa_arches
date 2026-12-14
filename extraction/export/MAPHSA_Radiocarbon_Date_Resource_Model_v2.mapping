@@ -1,0 +1,77 @@
+{
+    "resource_model_id": "f9183658-af67-46bb-85ef-f56d9ba1dcbb",
+    "resource_model_name": "MAPHSA Radiocarbon Date Resource Model v2",
+    "nodes": [
+        {
+            "arches_nodeid": "086b1ed1-d97d-11ef-aeb6-581122d0684f",
+            "arches_node_name": "Analysis Method",
+            "file_field_name": "Analysis Method",
+            "data_type": "concept",
+            "concept_export_value": "label",
+            "export": true
+        },
+        {
+            "arches_nodeid": "b1ffb94b-d97c-11ef-815d-581122d0684f",
+            "arches_node_name": "Context Information",
+            "file_field_name": "Context Information",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "d222fc71-d97b-11ef-9262-581122d0684f",
+            "arches_node_name": "Conventional Radiocarbon Age",
+            "file_field_name": "Conventional Radiocarbon Age",
+            "data_type": "number",
+            "export": true
+        },
+        {
+            "arches_nodeid": "54185a2f-d97c-11ef-9dd3-581122d0684f",
+            "arches_node_name": "d13C",
+            "file_field_name": "d13C",
+            "data_type": "number",
+            "export": true
+        },
+        {
+            "arches_nodeid": "9a5b6704-d97c-11ef-bc40-581122d0684f",
+            "arches_node_name": "Laboratory Number",
+            "file_field_name": "Laboratory Number",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "c587e215-d97c-11ef-911f-581122d0684f",
+            "arches_node_name": "Material Dated",
+            "file_field_name": "Material Dated",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "e869afc7-d97c-11ef-aab4-581122d0684f",
+            "arches_node_name": "Radiocarbon Date Information Source",
+            "file_field_name": "Radiocarbon Date Information Source",
+            "data_type": "resource-instance-list",
+            "export": true
+        },
+        {
+            "arches_nodeid": "441c0e25-4e05-11f1-af7c-581122d0684f",
+            "arches_node_name": "Radiocarbon Date Provider",
+            "file_field_name": "Radiocarbon Date Provider",
+            "data_type": "string",
+            "export": true
+        },
+        {
+            "arches_nodeid": "e9fcf0fc-b36c-11f1-bc16-581122d0684f",
+            "arches_node_name": "Radiocarbon Date Recorder",
+            "file_field_name": "Radiocarbon Date Recorder",
+            "data_type": "resource-instance-list",
+            "export": true
+        },
+        {
+            "arches_nodeid": "2eb84af2-d97c-11ef-a643-581122d0684f",
+            "arches_node_name": "Standard Deviation",
+            "file_field_name": "Standard Deviation",
+            "data_type": "number",
+            "export": true
+        }
+    ]
+}
