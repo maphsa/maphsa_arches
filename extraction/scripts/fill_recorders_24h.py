@@ -12,7 +12,7 @@ Tiles are updated through Arches' Tile model, so validation, indexing, and
 edit logging are handled by Arches. Completely empty Heritage Location resources are deleted before
 Recorder enrichment. No resources are re-imported.
 
-Edits are saved without an associated user, as with the nightly CSV import,
+Edits are saved without an associated user, as with the daily CSV import,
 so they are ignored by the next run of filter_edits_24h.py.
 
 Configuration:

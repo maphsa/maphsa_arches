@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# MAPHSA Arches export and enrichment pipeline.
+# MAPHSA Arches data quality and enrichment process.
 # The script exports resource data, checks for missing fields, identifies
 # unlinked resources, filters recently updated resources, enriches the data,
 # imports the enriched file, and fills empty Recorder values.

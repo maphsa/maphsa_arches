@@ -6,8 +6,8 @@ This repository holds everything needed to install MAPHSA, except its records:
 
 - `maphsa_arches/`: the Arches project code (settings, templates, home page, frontend)
 - `pkg/`: the MAPHSA data model as an Arches package: CIDOC CRM 6.2 and extensions, thesauri, collections and the four resource models (Heritage Location, Information Resource, Person/Organization, Radiocarbon Date)
-- `extraction/`: the nightly export, quality control and enrichment pipeline
-- `extraction/datasets/`: the lookup tables and the MAPHSA grid used by the pipeline
+- `extraction/`: the daily data quality and enrichment process
+- `extraction/datasets/`: the lookup tables and the MAPHSA grid used by that process
 
 ## Requirements
 
@@ -102,11 +102,11 @@ python manage.py build_production
 
 This runs the production build and `collectstatic`. Then serve Arches with Apache or Nginx, and run Celery with Redis for background tasks such as large exports. The [Arches production guide](https://arches.readthedocs.io/en/7.6/deployment/arches-in-production/) covers each step.
 
-To keep the database checked and enriched, set up the [nightly pipeline](#nightly-pipeline) on the same server.
+To keep the database checked and enriched, set up the [daily data quality and enrichment](#daily-data-quality-and-enrichment) process on the same server.
 
 ## What this repository does not include
 
-These steps give you an empty MAPHSA: the same code, data model and pipeline, without any records. Not included:
+These steps give you an empty MAPHSA: the same code, data model and enrichment process, without any records. Not included:
 
 - Site records and other resources, which are not public.
 - User accounts and permissions.
@@ -114,7 +114,7 @@ These steps give you an empty MAPHSA: the same code, data model and pipeline, wi
 - Uploaded files.
 - Secrets and server-specific settings (`settings_local.py`), and the web server, SSL and Celery configuration.
 
-## Nightly pipeline
+## Daily data quality and enrichment
 
 `extraction/data_extraction_control_pipeline.sh` keeps the database checked and enriched. Each run:
 
@@ -126,7 +126,7 @@ These steps give you an empty MAPHSA: the same code, data model and pipeline, wi
 
 ### Where and when it runs
 
-The pipeline runs on the Arches server itself, as the user that owns the Arches project. It calls Arches' `manage.py` and reads the Arches database directly, so it cannot run from another computer.
+The process runs on the Arches server itself, as the user that owns the Arches project. It calls Arches' `manage.py` and reads the Arches database directly, so it cannot run from another computer.
 
 It must run every 24 hours, because each run only picks up the edits made in the previous 24 hours. If a run is skipped, the edits from that day are not enriched. MAPHSA runs it every night with cron. To schedule it, for example every day at 00:30, add this line to the crontab of the user that owns the Arches project:
 
@@ -139,7 +139,7 @@ Each run appends its output to `extraction/logs/extraction.log`. Enriched files 
 ### Setting it up
 
 1. Copy the `extraction/` folder to the server, to `/home/arches-admin/extraction`.
-2. Create the folders the pipeline writes to. Git cannot store empty folders, so they are not in this repository:
+2. Create the folders the process writes to. Git cannot store empty folders, so they are not in this repository:
    `mkdir -p /home/arches-admin/extraction/logs /home/arches-admin/extraction/export/filtered /home/arches-admin/extraction/export/files_backup`
 3. Install the Python dependencies in the Arches environment:
    `source /home/arches-admin/ENV/bin/activate && pip install -r /home/arches-admin/extraction/scripts/requirements.txt`
@@ -150,12 +150,12 @@ Each run appends its output to `extraction/logs/extraction.log`. Enriched files 
 The scripts are written for the MAPHSA server, so adapt these before running them elsewhere:
 
 - Paths: the Arches project is in `/home/arches-admin/maphsa_arches`, its Python environment in `/home/arches-admin/ENV`, the `extraction/` folder in `/home/arches-admin/extraction` and the spatial datasets in `/data/Datasets`.
-- Server address: `ARCHES_URL` in the pipeline script.
+- Server address: `ARCHES_URL` in `data_extraction_control_pipeline.sh`.
 - Recorders: `fill_recorders_24h.py` and `missing_data_po.py` map MAPHSA's Arches user IDs to their Person/Organization records (`USER_TO_PERSON`). Replace them with your own users.
 
 ### Spatial datasets
 
-Step 4 of the pipeline fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `enrichment_lookup_tables.xlsx` and `MAPHSA_Grid.gpkg` from `extraction/datasets/` in this repository into the same folder, because the script reads them from there too.
+Step 4 of the process fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `enrichment_lookup_tables.xlsx` and `MAPHSA_Grid.gpkg` from `extraction/datasets/` in this repository into the same folder, because the script reads them from there too.
 
 | Fields filled | Dataset | File |
 | --- | --- | --- |
