@@ -158,6 +158,14 @@ It must run every 24 hours, because each run only picks up the edits made in the
 30 0 * * * /home/arches-admin/extraction/data_extraction_control_pipeline.sh
 ```
 
+Heritage Locations whose last edit was made by the `admin` user are not enriched. To test the process, edit a Heritage Location with another user account. To enrich the ones edited by `admin` too, comment out this line (add a `#` at the start) in `extraction/scripts/filter_edits_24h.py`:
+
+```python
+and event_data["actor"] != "admin"
+```
+
+The Recorder field is never filled from `admin` edits, even with that line commented out.
+
 Each run appends its output to `extraction/logs/extraction.log`. Enriched files are moved to `extraction/export/files_backup/` and deleted after 180 days.
 
 ### Setting it up
