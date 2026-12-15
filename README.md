@@ -5,7 +5,7 @@ The Arches project behind the MAPHSA database (Mapping the Archaeological Pre-Co
 This repository holds everything needed to install MAPHSA, except its records:
 
 - `maphsa_arches/`: the Arches project code (settings, templates, home page, frontend)
-- `pkg/`: the MAPHSA data model as an Arches package: CIDOC CRM 6.2 and extensions, thesauri, collections and the four resource models (Heritage Location, Information Resource, Person/Organization, Radiocarbon Date)
+- `pkg/`: the MAPHSA data model as an Arches package: CIDOC CRM 6.2 and extensions, thesauri, collections, system settings and the four resource models (Heritage Location, Information Resource, Person/Organization, Radiocarbon Date)
 - `extraction/`: the daily data quality and enrichment process
 - `extraction/datasets/`: the lookup tables and the MAPHSA grid used by that process
 
@@ -77,7 +77,7 @@ You also need GDAL and Git. See the [Arches 7.6 requirements](https://arches.rea
    python manage.py setup_db
    ```
 
-6. Load the MAPHSA data model. This loads the ontology, thesauri, collections and resource models from `pkg/`, in the right order:
+6. Load the MAPHSA data model. This loads the system settings, ontology, thesauri, collections and resource models from `pkg/`, in the right order:
 
    ```
    python manage.py packages -o load_package -s pkg
@@ -91,6 +91,10 @@ You also need GDAL and Git. See the [Arches 7.6 requirements](https://arches.rea
    ```
 
    Then open `http://localhost:8000`.
+
+8. Log in as `admin` with the password `admin`, which Arches creates by default, and change that password before making the site public.
+
+9. Add your own Mapbox key, which the background maps need. Create an account at [mapbox.com](https://www.mapbox.com), then in Arches open **System Settings** and paste your public token (it starts with `pk.`) into **MapBox API Key**.
 
 ## Production
 
@@ -129,7 +133,8 @@ These steps give you an empty MAPHSA: the same code, data model and enrichment p
 
 - Site records and other resources, which are not public.
 - User accounts and permissions.
-- System settings and map layers, which are stored in the database. Arches' defaults are used instead.
+- MAPHSA's Mapbox key. Use your own (step 9 of the installation).
+- Extra map layers, which are stored in the database. Arches' default layers are used instead.
 - Uploaded files.
 - Secrets and server-specific settings (`settings_local.py`), and the web server, SSL and Celery configuration.
 
@@ -209,4 +214,4 @@ None of the layers was cut with the GADM country outlines. All sites are in Sout
 
 ## License
 
-The code is released under the [GNU AGPL v3](LICENSE). The MAPHSA data model in `pkg/` (thesauri, collections and resource models) and the files in `extraction/datasets/` are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); please credit the MAPHSA project. The ontology files and the spatial datasets keep their own terms.
+The code is released under the [GNU AGPL v3](LICENSE). The MAPHSA data model in `pkg/` (thesauri, collections and resource models) and the files in `extraction/datasets/` are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); please credit the MAPHSA project. The ontology files, the spatial datasets and the images in `maphsa_arches/media/img/` (logos, icons and photograph) are not covered by these licenses and keep their own terms.
