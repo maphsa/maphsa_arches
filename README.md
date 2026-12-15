@@ -100,7 +100,26 @@ For a public server, keep `DEBUG = False` (the default in `settings.py`) and bui
 python manage.py build_production
 ```
 
-This runs the production build and `collectstatic`. Then serve Arches with Apache or Nginx, and run Celery with Redis for background tasks such as large exports. The [Arches production guide](https://arches.readthedocs.io/en/7.6/deployment/arches-in-production/) covers each step.
+This runs the production build and `collectstatic`.
+
+Do not use `runserver` on a public server. MAPHSA runs these services together on one machine:
+
+```mermaid
+flowchart TD
+    A["User's browser"] --> B[Nginx]
+    B --> C[Arches, served by Gunicorn]
+    C --> D[Celery]
+    C --> E[(PostgreSQL + PostGIS)]
+    C --> F[(Elasticsearch)]
+```
+
+- **Nginx** receives the web traffic, passes it to Gunicorn and serves the static files (`/static/`) from `maphsa_arches/staticfiles/`.
+- **Gunicorn** runs the Arches application (`maphsa_arches.wsgi:application`). Install it in the Arches environment with `pip install gunicorn`, and register it as a system service so that it starts with the server.
+- **Celery** runs long tasks in the background, such as bulk imports and exports. It needs Redis. Start it with `python manage.py celery start`.
+- **PostgreSQL** stores all the data, including geometries.
+- **Elasticsearch** keeps a copy of the data for searching. It can be rebuilt from the database at any time with `python manage.py es reindex_database`.
+
+The [Arches production guide](https://arches.readthedocs.io/en/7.6/deployment/arches-in-production/) covers the setup in detail.
 
 To keep the database checked and enriched, set up the [daily data quality and enrichment](#daily-data-quality-and-enrichment) process on the same server.
 
