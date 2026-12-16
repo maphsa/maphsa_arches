@@ -90,7 +90,7 @@ Run all the commands in the same terminal. After step 2, run them from the `maph
    pip install -e .
    ```
 
-3. Create the file `maphsa_arches/settings_local.py` (next to `settings.py`) with your own values. This file contains passwords, so it must not be committed:
+3. Create the file that will contain your passwords. The general configuration is in `maphsa_arches/settings.py`, which is included in this repository. Your passwords and the values specific to your computer go in a separate file, `maphsa_arches/settings_local.py`, so that they are never published. Arches reads both files. Create `settings_local.py` next to `settings.py` with this content and your own values:
 
    ```python
    DEBUG = True  # for test installations only: delete this line on a public server
@@ -200,7 +200,8 @@ The installation creates an empty MAPHSA database, with the same data model but 
 - The Mapbox key of MAPHSA. Use your own (step 9 of the installation).
 - Extra map layers, which are stored in the database. The default Arches layers are used instead.
 - Uploaded files.
-- Secrets and server-specific settings (`settings_local.py`), and the web server, SSL and Celery configuration.
+- Passwords and secret keys. Add your own in `settings_local.py` (step 3 of the installation).
+- The web server, SSL and Celery configuration.
 
 ## Daily data quality and enrichment
 
