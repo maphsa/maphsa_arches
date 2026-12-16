@@ -1,8 +1,8 @@
 # MAPHSA Arches
 
-The Arches project behind the MAPHSA database (Mapping the Archaeological Pre-Columbian Heritage of South America), live at [maphsa.upf.edu](https://maphsa.upf.edu). [Arches](https://www.archesproject.org) is an open-source, web-based geospatial platform for cultural heritage inventory and management.
+This repository contains the Arches project of the MAPHSA database (Mapping the Archaeological Pre-Columbian Heritage of South America), available at [maphsa.upf.edu](https://maphsa.upf.edu). [Arches](https://www.archesproject.org) is an open-source, web-based geospatial platform for cultural heritage inventory and management.
 
-This repository holds everything needed to install MAPHSA, except its records:
+It includes everything needed to install MAPHSA, except its records:
 
 - `maphsa_arches/`: the Arches project code (settings, templates, home page, frontend)
 - `pkg/`: the MAPHSA data model as an Arches package: CIDOC CRM 6.2 and extensions, thesauri, collections, system settings and the four resource models (Heritage Location, Information Resource, Person/Organization, Radiocarbon Date)
@@ -43,7 +43,7 @@ sudo -u postgres psql -d template_postgis -c "CREATE EXTENSION postgis;"
 
 ### Prepare Elasticsearch
 
-Elasticsearch 8 turns on a password and HTTPS when it is installed. MAPHSA's settings expect neither. For a test install, open `/etc/elasticsearch/elasticsearch.yml` and change these two values to `false`:
+Elasticsearch 8 enables a password and HTTPS by default, but the MAPHSA settings use neither. For a test installation, open `/etc/elasticsearch/elasticsearch.yml` and change these two values to `false`:
 
 ```yaml
 xpack.security.enabled: false
@@ -52,14 +52,14 @@ xpack.security.http.ssl:
   enabled: false
 ```
 
-Restart it and check that it answers:
+Restart Elasticsearch and check that it responds:
 
 ```
 sudo systemctl restart elasticsearch
 curl http://localhost:9200
 ```
 
-Without a password, anyone who can reach port 9200 can read and delete the search data, so never open that port to other computers. To keep the password instead, leave the file as it is and add this to `settings_local.py` in step 3:
+Without a password, anyone who can reach port 9200 can read and delete the search data, so this port must not be accessible from other computers. To keep the password, leave the file unchanged and add this to `settings_local.py` in step 3:
 
 ```python
 ELASTICSEARCH_HOSTS = [{"scheme": "https", "host": "localhost", "port": 9200}]
@@ -72,7 +72,7 @@ ELASTICSEARCH_CONNECTION_OPTIONS = {
 
 ## Installation
 
-Run all the commands in the same terminal. From step 2 on, they are run from the `maphsa_arches` folder that contains `manage.py`.
+Run all the commands in the same terminal. After step 2, run them from the `maphsa_arches` folder that contains `manage.py`.
 
 1. Create and activate a Python environment:
 
@@ -90,10 +90,10 @@ Run all the commands in the same terminal. From step 2 on, they are run from the
    pip install -e .
    ```
 
-3. Create the file `maphsa_arches/settings_local.py` (next to `settings.py`) with your own values. It contains passwords, so never commit it:
+3. Create the file `maphsa_arches/settings_local.py` (next to `settings.py`) with your own values. This file contains passwords, so it must not be committed:
 
    ```python
-   DEBUG = True  # only for a test install: delete this line on a public server
+   DEBUG = True  # for test installations only: delete this line on a public server
    SECRET_KEY = "a long random string"
    DATABASES = {
        "default": {
@@ -121,13 +121,13 @@ Run all the commands in the same terminal. From step 2 on, they are run from the
    npm install
    ```
 
-5. Create the database. **This deletes any existing database called `maphsa_arches`**, so it asks for confirmation; answer `y`:
+5. Create the database. This deletes any existing database called `maphsa_arches`. Answer `y` when asked for confirmation:
 
    ```
    python manage.py setup_db
    ```
 
-6. Load the MAPHSA data model: system settings, ontology, thesauri, collections and resource models. If it asks whether to overwrite the current system settings, answer `y`:
+6. Load the MAPHSA data model: system settings, ontology, thesauri, collections and resource models. Answer `y` if asked whether to overwrite the current system settings:
 
    ```
    python manage.py packages -o load_package -s pkg
@@ -140,13 +140,13 @@ Run all the commands in the same terminal. From step 2 on, they are run from the
    python manage.py runserver
    ```
 
-   Then open `http://localhost:8000`. You should see the MAPHSA home page.
+   Open `http://localhost:8000` to see the MAPHSA home page.
 
 8. Log in as `admin` with the password `admin`, which Arches creates by default. Change that password before making the site public.
 
-9. Add your own Mapbox key, which the background maps need. Create an account at [mapbox.com](https://www.mapbox.com), then in Arches open **System Settings** and paste your public token (it starts with `pk.`) into **MapBox API Key**.
+9. Add your own Mapbox key, which is required for the background maps. Create an account at [mapbox.com](https://www.mapbox.com), open System Settings in Arches and paste your public token (it starts with `pk.`) into the MapBox API Key field.
 
-Bulk uploads also need Celery, which runs tasks in the background. Start it in a second terminal, from the same folder and with the same environment active:
+Bulk uploads also require Celery, which runs tasks in the background. Start it in a second terminal, from the same folder and with the same environment active:
 
 ```
 python manage.py celery start
@@ -181,11 +181,11 @@ flowchart TD
     C --> F[(Elasticsearch)]
 ```
 
-- **Nginx** receives the web traffic, passes it to Gunicorn and serves the static files (`/static/`) from `maphsa_arches/staticfiles/`.
-- **Gunicorn** runs the Arches application (`maphsa_arches.wsgi:application`). Install it in the Arches environment with `pip install gunicorn`, and register it as a system service so that it starts with the server.
-- **Celery** runs long tasks in the background, such as bulk imports and exports. It needs Redis. Start it with `python manage.py celery start`.
-- **PostgreSQL** stores all the data, including geometries.
-- **Elasticsearch** keeps a copy of the data for searching. It can be rebuilt from the database at any time with `python manage.py es reindex_database`.
+- Nginx receives the web traffic, passes it to Gunicorn and serves the static files (`/static/`) from `maphsa_arches/staticfiles/`.
+- Gunicorn runs the Arches application (`maphsa_arches.wsgi:application`). Install it in the Arches environment with `pip install gunicorn`, and register it as a system service so that it starts with the server.
+- Celery runs long tasks in the background, such as bulk imports and exports. It needs Redis. Start it with `python manage.py celery start`.
+- PostgreSQL stores all the data, including geometries.
+- Elasticsearch keeps a copy of the data for searching. It can be rebuilt from the database at any time with `python manage.py es reindex_database`.
 
 The [Arches production guide](https://arches.readthedocs.io/en/7.6/deployment/arches-in-production/) covers the setup in detail.
 
@@ -193,12 +193,12 @@ To keep the database checked and enriched, set up the [daily data quality and en
 
 ## What this repository does not include
 
-These steps give you an empty MAPHSA: the same code, data model and enrichment process, without any records. Not included:
+The installation creates an empty MAPHSA database, with the same data model but without records. This repository does not include:
 
 - Site records and other resources, which are not public.
 - User accounts and permissions.
-- MAPHSA's Mapbox key. Use your own (step 9 of the installation).
-- Extra map layers, which are stored in the database. Arches' default layers are used instead.
+- The Mapbox key of MAPHSA. Use your own (step 9 of the installation).
+- Extra map layers, which are stored in the database. The default Arches layers are used instead.
 - Uploaded files.
 - Secrets and server-specific settings (`settings_local.py`), and the web server, SSL and Celery configuration.
 
@@ -210,19 +210,19 @@ These steps give you an empty MAPHSA: the same code, data model and enrichment p
 2. Writes reports of missing fields and of unlinked Information Resource and Radiocarbon Date records (`missing_data_*.csv` and `unlinked_data_*.csv` in `extraction/export/`).
 3. Keeps the Heritage Locations edited in the last 24 hours, using the Arches edit history.
 4. Enriches them with the spatial datasets below and imports them back into Arches.
-5. Fills empty Recorder fields with the person who last edited the record.
+5. Checks the records edited in the last 24 hours: deletes Heritage Locations that are completely empty, and fills empty Recorder fields with the person who last edited the record.
 
 ### Where and when it runs
 
-The process runs on the Arches server itself, as the user that owns the Arches project. It calls Arches' `manage.py` and reads the Arches database directly, so it cannot run from another computer.
+The process runs on the Arches server itself, as the user that owns the Arches project. It uses the `manage.py` file of the project and reads the Arches database directly, so it cannot run from another computer.
 
-It must run every 24 hours, because each run only picks up the edits made in the previous 24 hours. If a run is skipped, the edits from that day are not enriched. MAPHSA runs it every night with cron. To schedule it, for example every day at 00:30, add this line to the crontab of the user that owns the Arches project:
+It must run every 24 hours, because each run only processes the edits made in the previous 24 hours. If a run is skipped, the edits from that day are not enriched. MAPHSA runs it every night with cron. To schedule it, for example every day at 00:30, add this line to the crontab of the user that owns the Arches project:
 
 ```
 30 0 * * * /home/arches-admin/extraction/data_extraction_control_pipeline.sh
 ```
 
-Heritage Locations whose last edit was made by the `admin` user are not enriched. So, to test the process, edit a Heritage Location with another user account. To enrich the ones edited by `admin` too, comment out this line (add a `#` at the start) in `extraction/scripts/filter_edits_24h.py`:
+Heritage Locations whose last edit was made by the `admin` user are not enriched. To test the process, use another user account. To include the edits made by `admin`, comment out this line (add a `#` at the start) in `extraction/scripts/filter_edits_24h.py`:
 
 ```python
 and event_data["actor"] != "admin"
@@ -235,7 +235,7 @@ Each run appends its output to `extraction/logs/extraction.log`. Enriched files 
 ### Setting it up
 
 1. Copy the `extraction/` folder to the server, to `/home/arches-admin/extraction`.
-2. Create the folders the process writes to. Git cannot store empty folders, so they are not in this repository:
+2. Create the output folders, which are not included in this repository:
    `mkdir -p /home/arches-admin/extraction/logs /home/arches-admin/extraction/export/filtered /home/arches-admin/extraction/export/files_backup`
 3. Install the Python dependencies in the Arches environment:
    `source /home/arches-admin/ENV/bin/activate && pip install -r /home/arches-admin/extraction/scripts/requirements.txt`
@@ -243,17 +243,17 @@ Each run appends its output to `extraction/logs/extraction.log`. Enriched files 
 5. Adapt the scripts to your server, as described below.
 6. Make the main script executable:
    `chmod +x /home/arches-admin/extraction/data_extraction_control_pipeline.sh`
-7. Edit a Heritage Location, run the main script once by hand and check that the record was filled. Any error is in `extraction/logs/extraction.log`.
+7. Edit a Heritage Location, run the main script manually and check that the record was filled. Errors are recorded in `extraction/logs/extraction.log`.
 8. Add the script to cron, as shown above.
 
-The scripts are written for the MAPHSA server. Change these if yours is different:
+The scripts are configured for the MAPHSA server. Change the following values if your server is different:
 
 - Paths: the Arches project is in `/home/arches-admin/maphsa_arches`, its Python environment in `/home/arches-admin/ENV`, the `extraction/` folder in `/home/arches-admin/extraction` and the spatial datasets in `/data/Datasets`.
-- Recorders: `fill_recorders_24h.py` and `missing_data_po.py` map MAPHSA's Arches user IDs to their Person/Organization records (`USER_TO_PERSON`). Replace them with your own users.
+- Recorders: `fill_recorders_24h.py` and `missing_data_po.py` link the Arches user IDs of the MAPHSA team to their Person/Organization records (`USER_TO_PERSON`). Replace them with your own users.
 
 ### Spatial datasets
 
-Step 4 of the process fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `enrichment_lookup_tables.xlsx` and `MAPHSA_Grid.gpkg` from `extraction/datasets/` in this repository into the same folder, because the script reads them from there too.
+Step 4 of the process fills these Heritage Location fields from the coordinates of each site. The datasets are too large to include in this repository. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `enrichment_lookup_tables.xlsx` and `MAPHSA_Grid.gpkg` from `extraction/datasets/` in this repository into the same folder.
 
 | Fields filled | Dataset | File |
 | --- | --- | --- |
@@ -265,7 +265,7 @@ Step 4 of the process fills these Heritage Location fields from each site's coor
 | Bedrock Geology | [Geological Map of South America 2019](https://www2.sgc.gov.co/MGC/Paginas/gmsa5M2019.aspx) (CGMW, [DOI](https://doi.org/10.32685/10.143.2019.929)), chronostratigraphic units | `GMSA_Chronostratigraphic_Units.gpkg` |
 | Waterway Name and Type | [OpenStreetMap](https://www.openstreetmap.org) waterways from the [Geofabrik South America extract](https://download.geofabrik.de/south-america.html), edited (see below) | `OSM_Hydrology_South_America_Waterways.gpkg` |
 | Drainage Basin Name, Drainage Sub-basin Name | [SDG 6 Basin Map](https://www.fao.org/agroinformatics/training-and-resources/data-sets/data-set-detail/hydrological-basins-new-release/en) (FAO, 2025): 25 major basins and 1,361 sub-basins | `SDG6_Basin_Map_South_America.gpkg` |
-| MAPHSA Grid Square | MAPHSA's own grid, included in this repository | `MAPHSA_Grid.gpkg` |
+| MAPHSA Grid Square | MAPHSA grid, included in this repository | `MAPHSA_Grid.gpkg` |
 
 Notes:
 
@@ -276,11 +276,11 @@ Notes:
 How each file was prepared:
 
 - MapBiomas: one map per country, as downloaded, with no clipping or merging.
-- ESA WorldCover: one map per country, cut to that country's area.
+- ESA WorldCover: one map per country, clipped to the area of that country.
 - SRTM: 1 arc-second tiles merged into one rectangle (110° W to 28° W, 56° S to 21° N) and resampled to 3 arc-seconds.
 - GADM: only the 13 South American countries are kept. Boundaries are unchanged.
-- HWSD: cut to the rectangle that contains the GADM file, so it also covers Central America, the Caribbean and the Falklands.
-- GMSA: as downloaded. The map already covers only South America.
+- HWSD: clipped to the rectangle that contains the GADM file, so it also covers Central America, the Caribbean and the Falklands.
+- GMSA: as downloaded. This map covers only South America.
 - OpenStreetMap: the Geofabrik South America extract (which includes the Falklands), filtered as described above.
 - SDG 6 Basin Map: the South American basins, which reach into Panama and include the Falklands.
 
