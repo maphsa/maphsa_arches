@@ -284,8 +284,6 @@ How each file was prepared:
 - OpenStreetMap: the Geofabrik South America extract (which includes the Falklands), filtered as described above.
 - SDG 6 Basin Map: the South American basins, which reach into Panama and include the Falklands.
 
-Some of these files extend beyond South America. This does not affect the results, because all MAPHSA sites are in South America.
-
 ## License
 
 The code is released under the [GNU AGPL v3](LICENSE). The MAPHSA data model in `pkg/` (thesauri, collections and resource models) and the files in `extraction/datasets/` are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); please credit the MAPHSA project. The ontology files, the spatial datasets and the images in `maphsa_arches/media/img/` (logos, icons and photograph) are not covered by these licenses and keep their own terms.
