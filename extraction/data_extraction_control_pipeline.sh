@@ -5,15 +5,6 @@
 # unlinked resources, filters recently updated resources, enriches the data,
 # imports the enriched file, and fills empty Recorder values.
 
-# Arches server used for the API token and edit history.
-ARCHES_URL="https://maphsa.upf.edu"
-# Credentials live in credentials.env, next to this script (not in Git).
-CREDENTIALS="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/credentials.env"
-[ -f "$CREDENTIALS" ] || { echo "ERROR: $CREDENTIALS not found (see credentials.env.example)"; exit 1; }
-source "$CREDENTIALS"
-ARCHES_URL="${ARCHES_URL%/}"
-export ARCHES_URL
-
 LOGFILE="/home/arches-admin/extraction/logs/extraction.log"
 exec > >(tee -a "$LOGFILE") 2>&1
 
@@ -21,9 +12,6 @@ cd /home/arches-admin/extraction/export || exit 1
 
 # Remove previous export files.
 rm -f *.csv *.relations
-
-# Remove history files older than 30 days.
-find /home/arches-admin/extraction/logs -maxdepth 1 -name "history_*.json" -mtime +30 -delete
 
 # Activate the Python environment.
 source /home/arches-admin/ENV/bin/activate
@@ -85,24 +73,7 @@ python3 /home/arches-admin/extraction/scripts/missing_data_rd.py
 python3 /home/arches-admin/extraction/scripts/unlinked_data_i.py
 python3 /home/arches-admin/extraction/scripts/unlinked_data_rd.py
 
-# 3. Get an Arches access token and keep only recently updated resources.
-
-TOKEN_RESPONSE=$(curl -s -X POST "$ARCHES_URL/o/token/" \
-  --data-urlencode "username=$ARCHES_USERNAME" \
-  --data-urlencode "password=$ARCHES_PASSWORD" \
-  --data-urlencode "grant_type=password" \
-  --data-urlencode "client_id=$ARCHES_CLIENT_ID")
-TOKEN=$(echo "$TOKEN_RESPONSE" \
-  | python3 -c "import sys, json; print(json.load(sys.stdin).get('access_token', ''))" 2>/dev/null)
-
-if [ -z "$TOKEN" ]; then
-    echo "ERROR: could not get an access token from $ARCHES_URL/o/token/"
-    echo "Response: $TOKEN_RESPONSE"
-    fill_recorders
-    exit 1
-fi
-
-export ARCHES_TOKEN="$TOKEN"
+# 3. Keep only recently updated resources.
 
 python3 /home/arches-admin/extraction/scripts/filter_edits_24h.py
 FILTER_STATUS=$?
