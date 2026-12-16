@@ -9,16 +9,6 @@ This repository holds everything needed to install MAPHSA, except its records:
 - `extraction/`: the daily data quality and enrichment process
 - `extraction/datasets/`: the lookup tables and the MAPHSA grid used by that process
 
-## Where to start
-
-| You want to | Follow |
-| --- | --- |
-| Try MAPHSA on a computer or test server with Ubuntu 22.04 | [Requirements](#requirements) and [Installation](#installation) |
-| Run it as a public website | The same, then [Production](#production) |
-| Fill in land cover, soils, elevation and other fields automatically | [Daily data quality and enrichment](#daily-data-quality-and-enrichment) |
-
-You get an empty MAPHSA, ready for your own records. See [what is not included](#what-this-repository-does-not-include).
-
 ## Requirements
 
 MAPHSA runs on Ubuntu 22.04 with these versions:
