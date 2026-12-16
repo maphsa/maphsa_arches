@@ -9,6 +9,16 @@ This repository holds everything needed to install MAPHSA, except its records:
 - `extraction/`: the daily data quality and enrichment process
 - `extraction/datasets/`: the lookup tables and the MAPHSA grid used by that process
 
+## Where to start
+
+| You want to | Follow |
+| --- | --- |
+| Try MAPHSA on a computer or test server with Ubuntu 22.04 | [Requirements](#requirements) and [Installation](#installation) |
+| Run it as a public website | The same, then [Production](#production) |
+| Fill in land cover, soils, elevation and other fields automatically | [Daily data quality and enrichment](#daily-data-quality-and-enrichment) |
+
+You get an empty MAPHSA, ready for your own records. See [what is not included](#what-this-repository-does-not-include).
+
 ## Requirements
 
 MAPHSA runs on Ubuntu 22.04 with these versions:
@@ -20,11 +30,59 @@ MAPHSA runs on Ubuntu 22.04 with these versions:
 | PostgreSQL / PostGIS | 14.25 / 3.5.2 |
 | Elasticsearch | 8.17.1 |
 | Node.js / npm | 18.20.5 / 10.8.2 |
-| Redis | for Celery background tasks |
+| Redis | for background tasks, such as bulk uploads |
 
-You also need GDAL and Git. See the [Arches 7.6 requirements](https://arches.readthedocs.io/en/7.6/installing/requirements-and-dependencies/) for how to install them.
+On Ubuntu 22.04, this installs everything except Elasticsearch and Node.js:
+
+```
+sudo apt update
+sudo apt install git build-essential python3-dev python3-venv libpq-dev libgdal-dev libxml2-dev libproj-dev postgresql-14 postgresql-14-postgis-3 redis-server
+```
+
+Install [Elasticsearch 8](https://www.elastic.co/guide/en/elasticsearch/reference/8.17/deb.html) and [Node.js 18](https://github.com/nodesource/distributions) from their own pages. The [Arches 7.6 requirements](https://arches.readthedocs.io/en/7.6/installing/requirements-and-dependencies/) give more detail, also for other systems.
+
+### Prepare the database
+
+Choose a password for the `postgres` user, and create the template database that Arches copies:
+
+```
+sudo -u postgres psql -c "ALTER USER postgres PASSWORD 'your database password';"
+sudo -u postgres createdb -E UTF8 -T template0 template_postgis
+sudo -u postgres psql -d template_postgis -c "CREATE EXTENSION postgis;"
+```
+
+### Prepare Elasticsearch
+
+Elasticsearch 8 turns on a password and HTTPS when it is installed. MAPHSA's settings expect neither. For a test install, open `/etc/elasticsearch/elasticsearch.yml` and change these two values to `false`:
+
+```yaml
+xpack.security.enabled: false
+
+xpack.security.http.ssl:
+  enabled: false
+```
+
+Restart it and check that it answers:
+
+```
+sudo systemctl restart elasticsearch
+curl http://localhost:9200
+```
+
+Without a password, anyone who can reach port 9200 can read and delete the search data, so never open that port to other computers. To keep the password instead, leave the file as it is and add this to `settings_local.py` in step 3:
+
+```python
+ELASTICSEARCH_HOSTS = [{"scheme": "https", "host": "localhost", "port": 9200}]
+ELASTICSEARCH_CONNECTION_OPTIONS = {
+    "request_timeout": 300,
+    "verify_certs": False,
+    "basic_auth": ("elastic", "your Elasticsearch password"),
+}
+```
 
 ## Installation
+
+Run all the commands in the same terminal. From step 2 on, they are run from the `maphsa_arches` folder that contains `manage.py`.
 
 1. Create and activate a Python environment:
 
@@ -34,7 +92,7 @@ You also need GDAL and Git. See the [Arches 7.6 requirements](https://arches.rea
    python -m pip install --upgrade pip
    ```
 
-2. Get the code and install Arches 7.6.5 with it:
+2. Get the code and install it. This also installs Arches 7.6.5:
 
    ```
    git clone https://github.com/maphsa/maphsa_arches.git
@@ -42,9 +100,10 @@ You also need GDAL and Git. See the [Arches 7.6 requirements](https://arches.rea
    pip install -e .
    ```
 
-3. Create `maphsa_arches/settings_local.py` with your own values. Never commit this file. `settings.py` has no secret key or database password; it loads them from this file:
+3. Create the file `maphsa_arches/settings_local.py` (next to `settings.py`) with your own values. It contains passwords, so never commit it:
 
    ```python
+   DEBUG = True  # only for a test install: delete this line on a public server
    SECRET_KEY = "a long random string"
    DATABASES = {
        "default": {
@@ -55,58 +114,73 @@ You also need GDAL and Git. See the [Arches 7.6 requirements](https://arches.rea
            "USER": "postgres",
            "PASSWORD": "your database password",
            "POSTGIS_TEMPLATE": "template_postgis",
-           "OPTIONS": {"sslmode": "require"},
        }
    }
-   ALLOWED_HOSTS = ["your.domain", "localhost"]
-   CSRF_TRUSTED_ORIGINS = ["https://your.domain"]
-   ARCHES_NAMESPACE_FOR_DATA_EXPORT = "https://your.domain/"
+   ALLOWED_HOSTS = ["localhost"]
    ```
 
-   To generate a secret key: `python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"`. MAPHSA's database requires SSL. If yours does not, for example on a local test install, use `"OPTIONS": {}`.
+   To generate the secret key:
 
-4. Install the frontend dependencies, from the folder that contains `package.json`:
+   ```
+   python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
+   ```
+
+4. Install the frontend dependencies:
 
    ```
    npm install
    ```
 
-5. Start Elasticsearch, then create the database. This deletes any existing database with the same name:
+5. Create the database. **This deletes any existing database called `maphsa_arches`**, so it asks for confirmation; answer `y`:
 
    ```
    python manage.py setup_db
    ```
 
-6. Load the MAPHSA data model. This loads the system settings, ontology, thesauri, collections and resource models from `pkg/`, in the right order:
+6. Load the MAPHSA data model: system settings, ontology, thesauri, collections and resource models. If it asks whether to overwrite the current system settings, answer `y`:
 
    ```
    python manage.py packages -o load_package -s pkg
    ```
 
-7. Build the frontend and start Arches. For a test install:
+7. Build the frontend and start Arches:
 
    ```
    npm run build_development
    python manage.py runserver
    ```
 
-   Then open `http://localhost:8000`.
+   Then open `http://localhost:8000`. You should see the MAPHSA home page.
 
-8. Log in as `admin` with the password `admin`, which Arches creates by default, and change that password before making the site public.
+8. Log in as `admin` with the password `admin`, which Arches creates by default. Change that password before making the site public.
 
 9. Add your own Mapbox key, which the background maps need. Create an account at [mapbox.com](https://www.mapbox.com), then in Arches open **System Settings** and paste your public token (it starts with `pk.`) into **MapBox API Key**.
 
+Bulk uploads also need Celery, which runs tasks in the background. Start it in a second terminal, from the same folder and with the same environment active:
+
+```
+python manage.py celery start
+```
+
 ## Production
 
-For a public server, keep `DEBUG = False` (the default in `settings.py`) and build the frontend with:
+`runserver` (step 7) is only for testing: it is not secure or fast enough for a public website. To make the site public:
 
-```
-python manage.py build_production
-```
+1. In `settings_local.py`, delete the `DEBUG = True` line and add your own address:
 
-This runs the production build and `collectstatic`.
+   ```python
+   ALLOWED_HOSTS = ["your.domain", "localhost"]
+   CSRF_TRUSTED_ORIGINS = ["https://your.domain"]
+   ARCHES_NAMESPACE_FOR_DATA_EXPORT = "https://your.domain/"
+   ```
 
-Do not use `runserver` on a public server. MAPHSA runs these services together on one machine:
+2. Build the frontend for production. This also collects the static files:
+
+   ```
+   python manage.py build_production
+   ```
+
+3. Set up the services below. MAPHSA runs them together on one machine:
 
 ```mermaid
 flowchart TD
@@ -158,7 +232,7 @@ It must run every 24 hours, because each run only picks up the edits made in the
 30 0 * * * /home/arches-admin/extraction/data_extraction_control_pipeline.sh
 ```
 
-Heritage Locations whose last edit was made by the `admin` user are not enriched. To test the process, edit a Heritage Location with another user account. To enrich the ones edited by `admin` too, comment out this line (add a `#` at the start) in `extraction/scripts/filter_edits_24h.py`:
+Heritage Locations whose last edit was made by the `admin` user are not enriched. So, to test the process, edit a Heritage Location with another user account. To enrich the ones edited by `admin` too, comment out this line (add a `#` at the start) in `extraction/scripts/filter_edits_24h.py`:
 
 ```python
 and event_data["actor"] != "admin"
@@ -176,9 +250,13 @@ Each run appends its output to `extraction/logs/extraction.log`. Enriched files 
 3. Install the Python dependencies in the Arches environment:
    `source /home/arches-admin/ENV/bin/activate && pip install -r /home/arches-admin/extraction/scripts/requirements.txt`
 4. Download the [spatial datasets](#spatial-datasets).
-5. Make the script executable (`chmod +x data_extraction_control_pipeline.sh`) and add it to cron.
+5. Adapt the scripts to your server, as described below.
+6. Make the main script executable:
+   `chmod +x /home/arches-admin/extraction/data_extraction_control_pipeline.sh`
+7. Edit a Heritage Location, run the main script once by hand and check that the record was filled. Any error is in `extraction/logs/extraction.log`.
+8. Add the script to cron, as shown above.
 
-The scripts are written for the MAPHSA server, so adapt these before running them elsewhere:
+The scripts are written for the MAPHSA server. Change these if yours is different:
 
 - Paths: the Arches project is in `/home/arches-admin/maphsa_arches`, its Python environment in `/home/arches-admin/ENV`, the `extraction/` folder in `/home/arches-admin/extraction` and the spatial datasets in `/data/Datasets`.
 - Recorders: `fill_recorders_24h.py` and `missing_data_po.py` map MAPHSA's Arches user IDs to their Person/Organization records (`USER_TO_PERSON`). Replace them with your own users.

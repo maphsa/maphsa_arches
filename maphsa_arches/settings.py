@@ -194,6 +194,7 @@ TEMPLATES = build_templates_config(
 )
 
 ALLOWED_HOSTS = ['maphsa.upf.edu', 'localhost']
+CSRF_TRUSTED_ORIGINS = ['https://maphsa.upf.edu']
 
 SYSTEM_SETTINGS_LOCAL_PATH = os.path.join(APP_ROOT, 'system_settings', 'System_Settings.json')
 WSGI_APPLICATION = 'maphsa_arches.wsgi.application'
@@ -444,5 +445,3 @@ except ImportError as e:
         from settings_local import *
     except ImportError as e:
         pass
-
-CSRF_TRUSTED_ORIGINS = ['https://maphsa.upf.edu']
