@@ -127,7 +127,7 @@ module.exports = () => {
                 let archesApplicationJSONFilepath;
 
                 if (!ARCHES_APPLICATIONS_PATHS[archesApplication].includes('site-packages')) {
-                    // if the path does not include site-packages then we can assume it is linked via egg/wheel
+                    // if the path doesn't include site-packages then we can assume it's linked via egg/wheel
                     archesApplicationJSONFilepath = Path.resolve(__dirname, ARCHES_APPLICATIONS_PATHS[archesApplication], '..', 'package.json');
                 }
                 else {
