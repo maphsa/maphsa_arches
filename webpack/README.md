@@ -12,7 +12,7 @@ To avoid losing your customizations or changes, we recommend following these bes
 
 1. **Backup Your Modifications:** Before initiating a software upgrade, make sure to create backups of any files you have modified within this directory. This will allow you to restore your changes after the upgrade.
 
-2. **Document Your Changes:** Keep a record of the changes you've made to the files. This documentation will be invaluable when you need to reapply your modifications after an upgrade.
+2. **Document Your Changes:** Keep a record of the changes you have made to the files. This documentation will be invaluable when you need to reapply your modifications after an upgrade.
 
 3. **Check Release Notes:** Before upgrading, review the software's release notes or upgrade documentation. This information will often highlight any specific changes that might impact your customizations.
 
@@ -20,4 +20,4 @@ To avoid losing your customizations or changes, we recommend following these bes
 
 ## Contact and Support
 
-If you have any questions, concerns, or need assistance, don't hesitate to reach out to us [on our project forums](https://community.archesproject.org/). We are here to help you navigate the upgrade process and address any challenges you might encounter.
+If you have any questions, concerns, or need assistance, do not hesitate to reach out to us [on our project forums](https://community.archesproject.org/). We are here to help you navigate the upgrade process and address any challenges you might encounter.

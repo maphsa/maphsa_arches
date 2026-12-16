@@ -53,7 +53,7 @@ UPLOADED_FILES_DIR = "uploadedfiles"
 # SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = ' '
 
-# SECURITY WARNING: don't run with debug turned on in production!
+# SECURITY WARNING: do not run with debug turned on in production!
 DEBUG = False
 
 ROOT_URLCONF = "maphsa_arches.urls"
@@ -211,7 +211,7 @@ MEDIA_ROOT =  os.path.join(APP_ROOT)
 STATIC_URL = '/static/'
 
 # Absolute path to the directory static files should be collected to.
-# Don't put anything in this directory yourself; store your static files
+# Do not put anything in this directory yourself; store your static files
 # in apps' "static/" subdirectories and in STATICFILES_DIRS.
 # Example: "/home/media/media.lawrence.com/static/"
 STATIC_ROOT = os.path.join(APP_ROOT, "staticfiles")
@@ -412,7 +412,7 @@ EXTRA_EMAIL_CONTEXT = {
 LANGUAGE_CODE = "en"
 
 # list of languages to display in the language switcher,
-# if left empty or with a single entry then the switch won't be displayed
+# if left empty or with a single entry then the switch will not be displayed
 # language codes need to be all lower case with the form:
 # {langcode}-{regioncode} eg: en, en-gb ....
 # a list of language codes can be found here http://www.i18nguy.com/unicode/language-identifiers.html

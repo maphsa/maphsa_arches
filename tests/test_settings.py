@@ -28,7 +28,7 @@ MEDIA_ROOT = os.path.join(PROJECT_TEST_ROOT, "fixtures", "data")
 BUSINESS_DATA_FILES = (
     # Put strings here, like "/home/html/django_templates" or "C:/www/django/templates".
     # Always use forward slashes, even on Windows.
-    # Don't forget to use absolute paths, not relative paths.
+    # Do not forget to use absolute paths, not relative paths.
 )
 
 DATABASES = {

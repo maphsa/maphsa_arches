@@ -284,7 +284,7 @@ How each file was prepared:
 - OpenStreetMap: the Geofabrik South America extract (which includes the Falklands), filtered as described above.
 - SDG 6 Basin Map: the South American basins, which reach into Panama and include the Falklands.
 
-None of the layers was cut with the GADM country outlines. All sites are in South America, so the extra areas don't affect the results.
+Some of these files extend beyond South America. This does not affect the results, because all MAPHSA sites are in South America.
 
 ## License
 
